@@ -281,7 +281,7 @@ Allemagne
 Bahreïn
 Arabie saoudite
 
-# L5 · Your plans (next lesson)
+# L5 · Your plans
 # Mes projets: futur proche, work, studies, immigration, goals
 projet
 avenir
@@ -317,3 +317,16 @@ nouveau
 prochain
 bientôt
 demain
+vouloir
+espérer
+rêver
+intention
+poste
+entreprise
+entretien
+études
+inscrire
+passer
+demander
+résidence
+compte
