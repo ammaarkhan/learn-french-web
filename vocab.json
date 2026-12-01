@@ -14033,6 +14033,196 @@
         ],
         "src": "hand"
       }
+    },
+    {
+      "id": "w763",
+      "fr": "le Canada",
+      "pos": "n.m.",
+      "en": "Canada",
+      "note": "au Canada = in, to Canada · du Canada = from Canada",
+      "ipa": "/kanada/",
+      "added": "2026-12-01",
+      "ex": {
+        "fr": "Je veux habiter au Canada.",
+        "en": "I want to live in Canada.",
+        "hl": [
+          19,
+          25
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w764",
+      "fr": "les États-Unis",
+      "pos": "n.m.pl.",
+      "en": "the United States",
+      "note": "aux États-Unis · des États-Unis = from the US",
+      "ipa": "",
+      "added": "2026-12-01",
+      "ex": {
+        "fr": "Ma sœur habite aux États-Unis.",
+        "en": "My sister lives in the United States.",
+        "hl": [
+          19,
+          29
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w765",
+      "fr": "les Émirats arabes unis",
+      "pos": "n.m.pl.",
+      "en": "the United Arab Emirates",
+      "note": "aux Émirats arabes unis · des Émirats = from the UAE",
+      "ipa": "",
+      "added": "2026-12-01",
+      "ex": {
+        "fr": "J'habite aux Émirats arabes unis.",
+        "en": "I live in the United Arab Emirates.",
+        "hl": [
+          13,
+          32
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w766",
+      "fr": "la France",
+      "pos": "n.f.",
+      "en": "France",
+      "note": "en France = in, to France · de France = from France",
+      "ipa": "",
+      "added": "2026-12-01",
+      "ex": {
+        "fr": "Il est allé en France en été.",
+        "en": "He went to France in the summer.",
+        "hl": [
+          15,
+          21
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w767",
+      "fr": "Allemagne",
+      "pos": "n.f.",
+      "en": "Germany",
+      "note": "l'Allemagne · en Allemagne · d'Allemagne; allemand = German",
+      "ipa": "/aləmaɲ/",
+      "added": "2026-12-01",
+      "ex": {
+        "fr": "Mon ami vient d'Allemagne.",
+        "en": "My friend comes from Germany.",
+        "hl": [
+          16,
+          25
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w768",
+      "fr": "Inde",
+      "pos": "n.f.",
+      "en": "India",
+      "note": "l'Inde · en Inde · d'Inde = from India",
+      "ipa": "/ɛ̃d/",
+      "added": "2026-12-01",
+      "ex": {
+        "fr": "Ma collègue vient d'Inde.",
+        "en": "My colleague comes from India.",
+        "hl": [
+          20,
+          24
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w769",
+      "fr": "le Mexique",
+      "pos": "n.m.",
+      "en": "Mexico",
+      "note": "ends in -e but masculine: au Mexique · Mexico = Mexico City",
+      "ipa": "",
+      "added": "2026-12-01",
+      "ex": {
+        "fr": "Nous sommes allés au Mexique en avion.",
+        "en": "We went to Mexico by plane.",
+        "hl": [
+          21,
+          28
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w770",
+      "fr": "Bahreïn",
+      "pos": "n.m.",
+      "en": "Bahrain",
+      "note": "usually no article: à Bahreïn, de Bahreïn",
+      "ipa": "",
+      "added": "2026-12-01",
+      "ex": {
+        "fr": "Je suis allé à Bahreïn en avion.",
+        "en": "I went to Bahrain by plane.",
+        "hl": [
+          15,
+          22
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w771",
+      "fr": "Arabie saoudite",
+      "pos": "n.f.",
+      "en": "Saudi Arabia",
+      "note": "l'Arabie saoudite · en Arabie saoudite",
+      "ipa": "",
+      "added": "2026-12-01",
+      "ex": {
+        "fr": "Mon frère travaille en Arabie saoudite.",
+        "en": "My brother works in Saudi Arabia.",
+        "hl": [
+          23,
+          38
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w772",
+      "fr": "embarquement",
+      "pos": "n.m.",
+      "en": "boarding",
+      "note": "l'embarquement · la porte d'embarquement = the gate",
+      "ipa": "/ɑ̃baʁkəmɑ̃/",
+      "added": "2026-12-01",
+      "ex": {
+        "fr": "L'embarquement commence à seize heures.",
+        "en": "Boarding starts at four p.m.",
+        "hl": [
+          2,
+          14
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
     }
   ]
 }
