@@ -14223,6 +14223,177 @@
         "src": "hand"
       },
       "en_src": "hand"
+    },
+    {
+      "id": "w773",
+      "fr": "le centre commercial",
+      "pos": "n.m.",
+      "en": "the mall, shopping centre",
+      "note": "au centre commercial",
+      "ipa": "",
+      "added": "2026-12-09",
+      "ex": {
+        "fr": "Le samedi, je vais au centre commercial.",
+        "en": "On Saturdays, I go to the mall.",
+        "hl": [
+          22,
+          39
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w774",
+      "fr": "la pharmacie",
+      "pos": "n.f.",
+      "en": "the pharmacy",
+      "note": "à la pharmacie",
+      "ipa": "/faʁmasi/",
+      "added": "2026-12-09",
+      "ex": {
+        "fr": "La pharmacie est à côté de la banque.",
+        "en": "The pharmacy is next to the bank.",
+        "hl": [
+          3,
+          12
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w775",
+      "fr": "arrêt de bus",
+      "pos": "n.m.",
+      "en": "the bus stop",
+      "note": "l'arrêt de bus · à l'arrêt de bus",
+      "ipa": "",
+      "added": "2026-12-09",
+      "ex": {
+        "fr": "L'arrêt de bus est près de ma maison.",
+        "en": "The bus stop is near my house.",
+        "hl": [
+          2,
+          14
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w776",
+      "fr": "le centre-ville",
+      "pos": "n.m.",
+      "en": "downtown, the city centre",
+      "note": "dans le centre-ville",
+      "ipa": "/sɑ̃tʁəvil/",
+      "added": "2026-12-09",
+      "ex": {
+        "fr": "J'habite dans le centre-ville.",
+        "en": "I live downtown.",
+        "hl": [
+          17,
+          29
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w777",
+      "fr": "bruyant",
+      "pos": "adj.",
+      "en": "noisy",
+      "note": "f. bruyante",
+      "ipa": "/bʁɥijɑ̃/",
+      "added": "2026-12-09",
+      "ex": {
+        "fr": "Mon quartier est bruyant le soir.",
+        "en": "My neighbourhood is noisy in the evening.",
+        "hl": [
+          17,
+          24
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w778",
+      "fr": "animé",
+      "pos": "adj.",
+      "en": "lively, busy",
+      "note": "f. animée",
+      "ipa": "/anime/",
+      "added": "2026-12-09",
+      "ex": {
+        "fr": "Le centre-ville est très animé.",
+        "en": "Downtown is very lively.",
+        "hl": [
+          25,
+          30
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w779",
+      "fr": "pratique",
+      "pos": "adj.",
+      "en": "convenient, practical",
+      "note": "same for m. and f.",
+      "ipa": "/pʁatik/",
+      "added": "2026-12-09",
+      "ex": {
+        "fr": "Mon quartier est calme et pratique.",
+        "en": "My neighbourhood is quiet and convenient.",
+        "hl": [
+          26,
+          34
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w780",
+      "fr": "la circulation",
+      "pos": "n.f.",
+      "en": "the traffic",
+      "note": "beaucoup de circulation = a lot of traffic",
+      "ipa": "/siʁkylasjɔ̃/",
+      "added": "2026-12-09",
+      "ex": {
+        "fr": "Il y a beaucoup de circulation le matin.",
+        "en": "There is a lot of traffic in the morning.",
+        "hl": [
+          19,
+          30
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w781",
+      "fr": "en face de",
+      "pos": "prep.",
+      "en": "opposite, across from",
+      "note": "en face du parc · en face de la gare",
+      "ipa": "",
+      "added": "2026-12-09",
+      "ex": {
+        "fr": "La mosquée est en face de la gare.",
+        "en": "The mosque is opposite the station.",
+        "hl": [
+          15,
+          25
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
     }
   ]
 }

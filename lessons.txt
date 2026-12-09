@@ -330,3 +330,66 @@ passer
 demander
 résidence
 compte
+
+# L6 · Your neighbourhood
+# Ma ville, mon logement: places with au / à la / à l', il y a, près de, adjectives, renting a flat
+parc
+musée
+supermarché
+marché
+centre commercial
+cinéma
+restaurant
+bureau
+gare
+poste
+banque
+pharmacie
+bibliothèque
+piscine
+mosquée
+plage
+hôpital
+école
+université
+aéroport
+arrêt de bus
+église
+quartier
+centre-ville
+immeuble
+rue
+magasin
+salle de sport
+grand
+petit
+joli
+beau
+calme
+moderne
+propre
+bruyant
+cher
+lumineux
+ancien
+nouveau
+animé
+pratique
+il y a
+près de
+loin de
+à côté de
+en face de
+près
+loin
+côté
+face
+loyer
+chauffage
+louer
+déménager
+emménager
+adresse
+inclus
+circulation
+bruit
