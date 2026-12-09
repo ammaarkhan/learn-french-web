@@ -14394,6 +14394,82 @@
         "src": "hand"
       },
       "en_src": "hand"
+    },
+    {
+      "id": "w782",
+      "fr": "le loyer",
+      "pos": "n.m.",
+      "en": "the rent",
+      "note": "payer le loyer · le loyer est de 1 400 $ par mois",
+      "ipa": "/lwaje/",
+      "added": "2026-12-09",
+      "ex": {
+        "fr": "Je paie le loyer chaque mois.",
+        "en": "I pay the rent every month.",
+        "hl": [
+          11,
+          16
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w783",
+      "fr": "le chauffage",
+      "pos": "n.m.",
+      "en": "the heating",
+      "note": "le chauffage est inclus",
+      "ipa": "/ʃofaʒ/",
+      "added": "2026-12-09",
+      "ex": {
+        "fr": "Le chauffage est inclus dans le loyer.",
+        "en": "The heating is included in the rent.",
+        "hl": [
+          3,
+          12
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w784",
+      "fr": "emménager",
+      "pos": "v.",
+      "en": "to move in",
+      "note": "move in; déménager = move house",
+      "ipa": "/ɑ̃menaʒe/",
+      "added": "2026-12-09",
+      "ex": {
+        "fr": "Nous avons emménagé dans un nouvel appartement.",
+        "en": "We moved into a new flat.",
+        "hl": [
+          11,
+          19
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w785",
+      "fr": "inclus",
+      "pos": "adj.",
+      "en": "included",
+      "note": "f. incluse · inclus dans le loyer",
+      "ipa": "/ɛ̃kly/",
+      "added": "2026-12-09",
+      "ex": {
+        "fr": "L'électricité n'est pas incluse.",
+        "en": "The electricity is not included.",
+        "hl": [
+          24,
+          31
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
     }
   ]
 }
