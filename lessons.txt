@@ -393,3 +393,83 @@ adresse
 inclus
 circulation
 bruit
+
+# L7 · Shopping and services
+# Les achats et les services: numbers 60–1 000 and prices, du / de la / des, quantities, shops, booking an appointment
+soixante
+soixante-dix
+soixante et onze
+soixante-quinze
+quatre-vingts
+quatre-vingt-un
+quatre-vingt-dix
+quatre-vingt-dix-neuf
+cent
+mille
+dollar
+kilo
+gramme
+litre
+bouteille
+paquet
+boîte
+douzaine
+morceau
+pain
+soupe
+eau
+oeuf
+viande
+fromage
+pizza
+fruit
+tomate
+huile
+sucre
+riz
+lait
+chocolat
+légume
+pomme
+baguette
+croissant
+boulangerie
+boucherie
+épicerie
+pharmacie
+je voudrais
+c'est combien ?
+ça fait
+c'est tout
+et avec ça ?
+par carte
+en espèces
+monnaie
+promotion
+livraison
+gratuit
+achat
+horaires
+valable
+client
+dépenser
+faire les courses
+rendez-vous
+disponible
+disponibilité
+consultation
+dentiste
+clinique
+apporter
+carte d'assurance
+quelque chose
+convenir
+oublier
+en fin de journée
+avoir mal à
+dent
+devoir
+courriel
+cordialement
+je vous remercie d'avance
+remercier

@@ -14470,6 +14470,633 @@
         "src": "hand"
       },
       "en_src": "hand"
+    },
+    {
+      "id": "w786",
+      "fr": "soixante",
+      "pos": "num.",
+      "en": "sixty",
+      "note": "",
+      "ipa": "/swasɑ̃t/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Mon grand-père a soixante ans.",
+        "en": "My grandfather is sixty.",
+        "hl": [
+          17,
+          25
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w787",
+      "fr": "soixante-dix",
+      "pos": "num.",
+      "en": "seventy",
+      "note": "60 + 10",
+      "ipa": "/swasɑ̃tdis/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Le billet coûte soixante-dix dollars.",
+        "en": "The ticket costs seventy dollars.",
+        "hl": [
+          16,
+          28
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w788",
+      "fr": "soixante et onze",
+      "pos": "num.",
+      "en": "seventy-one",
+      "note": "60 + 11; only 71 takes et",
+      "ipa": "",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Ma grand-mère a soixante et onze ans.",
+        "en": "My grandmother is seventy-one.",
+        "hl": [
+          16,
+          32
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w789",
+      "fr": "soixante-quinze",
+      "pos": "num.",
+      "en": "seventy-five",
+      "note": "60 + 15",
+      "ipa": "/swasɑ̃tkɛ̃z/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Le manteau coûte soixante-quinze dollars.",
+        "en": "The coat costs seventy-five dollars.",
+        "hl": [
+          17,
+          32
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w790",
+      "fr": "quatre-vingts",
+      "pos": "num.",
+      "en": "eighty",
+      "note": "4 × 20; the s drops when a number follows: quatre-vingt-un",
+      "ipa": "/katʁəvɛ̃/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "J'ai payé quatre-vingts dollars.",
+        "en": "I paid eighty dollars.",
+        "hl": [
+          10,
+          23
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w791",
+      "fr": "quatre-vingt-un",
+      "pos": "num.",
+      "en": "eighty-one",
+      "note": "no et, no s",
+      "ipa": "/katʁəvɛ̃œ̃/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Il habite au numéro quatre-vingt-un.",
+        "en": "He lives at number eighty-one.",
+        "hl": [
+          20,
+          35
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w792",
+      "fr": "quatre-vingt-dix",
+      "pos": "num.",
+      "en": "ninety",
+      "note": "80 + 10",
+      "ipa": "/katʁəvɛ̃dis/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Ça fait quatre-vingt-dix dollars.",
+        "en": "That comes to ninety dollars.",
+        "hl": [
+          8,
+          24
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w793",
+      "fr": "quatre-vingt-dix-neuf",
+      "pos": "num.",
+      "en": "ninety-nine",
+      "note": "80 + 19",
+      "ipa": "/katʁəvɛ̃diznœf/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Ce téléphone coûte quatre-vingt-dix-neuf dollars.",
+        "en": "This phone costs ninety-nine dollars.",
+        "hl": [
+          19,
+          40
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w794",
+      "fr": "la boucherie",
+      "pos": "n.f.",
+      "en": "the butcher's (shop)",
+      "note": "le boucher = the butcher",
+      "ipa": "/buʃəʁi/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "J'achète de la viande à la boucherie.",
+        "en": "I buy meat at the butcher's.",
+        "hl": [
+          27,
+          36
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w795",
+      "fr": "épicerie",
+      "pos": "n.f.",
+      "en": "grocery store",
+      "note": "l'épicerie",
+      "ipa": "/episəʁi/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "L'épicerie est en face de la banque.",
+        "en": "The grocery store is opposite the bank.",
+        "hl": [
+          2,
+          10
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w796",
+      "fr": "le gramme",
+      "pos": "n.m.",
+      "en": "gram",
+      "note": "500 grammes de…",
+      "ipa": "/ɡʁam/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Je voudrais cinq cents grammes de fromage.",
+        "en": "I'd like five hundred grams of cheese.",
+        "hl": [
+          23,
+          30
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w797",
+      "fr": "le litre",
+      "pos": "n.m.",
+      "en": "litre",
+      "note": "un litre de lait",
+      "ipa": "/litʁ/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "J'ai acheté un litre de lait.",
+        "en": "I bought a litre of milk.",
+        "hl": [
+          15,
+          20
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w798",
+      "fr": "c'est combien ?",
+      "pos": "phr.",
+      "en": "how much is it?",
+      "note": "",
+      "ipa": "",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Ces pommes, c'est combien ?",
+        "en": "How much are these apples?",
+        "hl": [
+          12,
+          25
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w799",
+      "fr": "ça fait",
+      "pos": "phr.",
+      "en": "that comes to (a total)",
+      "note": "at the till: Ça fait 12,50 $",
+      "ipa": "",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Ça fait douze dollars, s'il vous plaît.",
+        "en": "That comes to twelve dollars, please.",
+        "hl": [
+          0,
+          7
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w800",
+      "fr": "c'est tout",
+      "pos": "phr.",
+      "en": "that's all",
+      "note": "C'est tout, merci.",
+      "ipa": "",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Non merci, c'est tout pour aujourd'hui.",
+        "en": "No thanks, that's all for today.",
+        "hl": [
+          11,
+          21
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w801",
+      "fr": "et avec ça ?",
+      "pos": "phr.",
+      "en": "anything else?",
+      "note": "what the seller asks",
+      "ipa": "",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Voilà votre pain. Et avec ça ?",
+        "en": "Here's your bread. Anything else?",
+        "hl": [
+          18,
+          28
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w802",
+      "fr": "promotion",
+      "pos": "n.f.",
+      "en": "special offer",
+      "note": "la promotion · en promotion = on sale",
+      "ipa": "/pʁomosjɔ̃/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Le fromage est en promotion cette semaine.",
+        "en": "The cheese is on sale this week.",
+        "hl": [
+          18,
+          27
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w803",
+      "fr": "la livraison",
+      "pos": "n.f.",
+      "en": "delivery",
+      "note": "livraison gratuite = free delivery",
+      "ipa": "/livʁɛzɔ̃/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "La livraison est gratuite le samedi.",
+        "en": "Delivery is free on Saturdays.",
+        "hl": [
+          3,
+          12
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w804",
+      "fr": "achat",
+      "pos": "n.m.",
+      "en": "purchase",
+      "note": "l'achat · acheter = to buy",
+      "ipa": "/aʃa/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "J'ai fait un gros achat hier.",
+        "en": "I made a big purchase yesterday.",
+        "hl": [
+          18,
+          23
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w805",
+      "fr": "les horaires",
+      "pos": "n.m.pl.",
+      "en": "opening hours; timetable",
+      "note": "l'horaire (m.)",
+      "ipa": "",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Quels sont les horaires de la pharmacie ?",
+        "en": "What are the pharmacy's opening hours?",
+        "hl": [
+          15,
+          23
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w806",
+      "fr": "valable",
+      "pos": "adj.",
+      "en": "valid",
+      "note": "",
+      "ipa": "/valabl/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Ce billet est valable une semaine.",
+        "en": "This ticket is valid for one week.",
+        "hl": [
+          14,
+          21
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w807",
+      "fr": "disponible",
+      "pos": "adj.",
+      "en": "available, free",
+      "note": "Vous êtes disponible quand ?",
+      "ipa": "/disponibl/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Je suis disponible jeudi matin.",
+        "en": "I'm free on Thursday morning.",
+        "hl": [
+          8,
+          18
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w808",
+      "fr": "disponibilité",
+      "pos": "n.f.",
+      "en": "availability; an opening",
+      "note": "la disponibilité",
+      "ipa": "/disponibilite/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Vous avez une disponibilité jeudi ?",
+        "en": "Do you have an opening on Thursday?",
+        "hl": [
+          14,
+          27
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w809",
+      "fr": "la consultation",
+      "pos": "n.f.",
+      "en": "consultation (with a doctor)",
+      "note": "",
+      "ipa": "/kɔ̃syltasjɔ̃/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "La consultation coûte quatre-vingts dollars.",
+        "en": "The consultation costs eighty dollars.",
+        "hl": [
+          3,
+          15
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w810",
+      "fr": "le dentiste",
+      "pos": "n.m.",
+      "en": "the dentist",
+      "note": "chez le dentiste = at the dentist's",
+      "ipa": "/dɑ̃tist/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "J'ai rendez-vous chez le dentiste demain.",
+        "en": "I have a dentist appointment tomorrow.",
+        "hl": [
+          25,
+          33
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w811",
+      "fr": "la clinique",
+      "pos": "n.f.",
+      "en": "the clinic",
+      "note": "",
+      "ipa": "/klinik/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "La clinique ouvre à huit heures.",
+        "en": "The clinic opens at eight.",
+        "hl": [
+          3,
+          11
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w812",
+      "fr": "la carte d'assurance",
+      "pos": "n.f.",
+      "en": "health insurance card",
+      "note": "",
+      "ipa": "",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "J'ai oublié ma carte d'assurance.",
+        "en": "I forgot my insurance card.",
+        "hl": [
+          15,
+          32
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w813",
+      "fr": "quelque chose",
+      "pos": "pron.",
+      "en": "something; anything (in questions)",
+      "note": "",
+      "ipa": "",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Est-ce que je dois apporter quelque chose ?",
+        "en": "Do I need to bring anything?",
+        "hl": [
+          28,
+          41
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w814",
+      "fr": "en fin de journée",
+      "pos": "adv.",
+      "en": "at the end of the day",
+      "note": "",
+      "ipa": "",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Je suis libre en fin de journée.",
+        "en": "I'm free at the end of the day.",
+        "hl": [
+          14,
+          31
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w815",
+      "fr": "avoir mal à",
+      "pos": "v.",
+      "en": "to have a pain in, to hurt",
+      "note": "j'ai mal à la tête, au dos, aux dents",
+      "ipa": "",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "J'ai mal aux dents depuis hier.",
+        "en": "My teeth have hurt since yesterday.",
+        "hl": [
+          0,
+          12
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w816",
+      "fr": "le courriel",
+      "pos": "n.m.",
+      "en": "email",
+      "note": "Québec word; France says un e-mail",
+      "ipa": "/kuʁjɛl/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "J'ai écrit un courriel à la clinique.",
+        "en": "I wrote an email to the clinic.",
+        "hl": [
+          14,
+          22
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w817",
+      "fr": "cordialement",
+      "pos": "adv.",
+      "en": "kind regards (email sign-off)",
+      "note": "",
+      "ipa": "/kɔʁdjaləmɑ̃/",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "J'écris toujours « Cordialement » à la fin.",
+        "en": "I always write 'Kind regards' at the end.",
+        "hl": [
+          19,
+          31
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w818",
+      "fr": "je vous remercie d'avance",
+      "pos": "phr.",
+      "en": "thank you in advance",
+      "note": "formal email, before Cordialement",
+      "ipa": "",
+      "added": "2026-12-12",
+      "ex": {
+        "fr": "Je vous remercie d'avance pour votre aide.",
+        "en": "Thank you in advance for your help.",
+        "hl": [
+          0,
+          25
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
     }
   ]
 }
