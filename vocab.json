@@ -15097,6 +15097,310 @@
         "src": "hand"
       },
       "en_src": "hand"
+    },
+    {
+      "id": "w819",
+      "fr": "le rhume",
+      "pos": "n.m.",
+      "en": "the cold (illness)",
+      "note": "",
+      "ipa": "/ʁym/",
+      "added": "2026-12-15",
+      "ex": {
+        "fr": "J'ai un rhume et je reste au lit.",
+        "en": "I have a cold and I'm staying in bed.",
+        "hl": [
+          8,
+          13
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w820",
+      "fr": "la grippe",
+      "pos": "n.f.",
+      "en": "the flu",
+      "note": "",
+      "ipa": "/ɡʁip/",
+      "added": "2026-12-15",
+      "ex": {
+        "fr": "Elle a la grippe depuis lundi.",
+        "en": "She has had the flu since Monday.",
+        "hl": [
+          10,
+          16
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w821",
+      "fr": "la toux",
+      "pos": "n.f.",
+      "en": "the cough",
+      "note": "",
+      "ipa": "/tu/",
+      "added": "2026-12-15",
+      "ex": {
+        "fr": "Ce sirop est bon pour la toux.",
+        "en": "This syrup is good for a cough.",
+        "hl": [
+          25,
+          29
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w822",
+      "fr": "tousser",
+      "pos": "v.",
+      "en": "to cough",
+      "note": "",
+      "ipa": "/tuse/",
+      "added": "2026-12-15",
+      "ex": {
+        "fr": "Je tousse beaucoup la nuit.",
+        "en": "I cough a lot at night.",
+        "hl": [
+          3,
+          9
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w823",
+      "fr": "le sirop",
+      "pos": "n.m.",
+      "en": "the syrup",
+      "note": "",
+      "ipa": "/siʁo/",
+      "added": "2026-12-15",
+      "ex": {
+        "fr": "Je prends ce sirop après les repas.",
+        "en": "I take this syrup after meals.",
+        "hl": [
+          13,
+          18
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w824",
+      "fr": "les yeux",
+      "pos": "n.m.pl.",
+      "en": "the eyes",
+      "note": "singular: l'œil",
+      "ipa": "",
+      "added": "2026-12-15",
+      "ex": {
+        "fr": "Il a les yeux verts.",
+        "en": "He has green eyes.",
+        "hl": [
+          9,
+          13
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w825",
+      "fr": "ordonnance",
+      "pos": "n.f.",
+      "en": "prescription",
+      "note": "",
+      "ipa": "/ɔʁdonɑ̃s/",
+      "added": "2026-12-15",
+      "ex": {
+        "fr": "Le médecin m'a donné une ordonnance.",
+        "en": "The doctor gave me a prescription.",
+        "hl": [
+          25,
+          35
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w826",
+      "fr": "les urgences",
+      "pos": "n.f.pl.",
+      "en": "the emergency room",
+      "note": "",
+      "ipa": "",
+      "added": "2026-12-15",
+      "ex": {
+        "fr": "Nous sommes allés aux urgences hier soir.",
+        "en": "We went to the emergency room last night.",
+        "hl": [
+          22,
+          30
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w827",
+      "fr": "le pharmacien",
+      "pos": "n.m.",
+      "en": "the pharmacist",
+      "note": "feminine: la pharmacienne",
+      "ipa": "/faʁmasjɛ̃/",
+      "added": "2026-12-15",
+      "ex": {
+        "fr": "Le pharmacien m'a donné un bon conseil.",
+        "en": "The pharmacist gave me good advice.",
+        "hl": [
+          3,
+          13
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w828",
+      "fr": "allergique",
+      "pos": "adj.",
+      "en": "allergic",
+      "note": "allergique à",
+      "ipa": "/alɛʁʒik/",
+      "added": "2026-12-15",
+      "ex": {
+        "fr": "Je suis allergique aux chats.",
+        "en": "I am allergic to cats.",
+        "hl": [
+          8,
+          18
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w829",
+      "fr": "se sentir",
+      "pos": "v.",
+      "en": "to feel",
+      "note": "je me sens mal = I feel unwell",
+      "ipa": "",
+      "added": "2026-12-15",
+      "ex": {
+        "fr": "Je me sens mal aujourd'hui.",
+        "en": "I feel unwell today.",
+        "hl": [
+          3,
+          10
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w830",
+      "fr": "la cuillère",
+      "pos": "n.f.",
+      "en": "the spoon; spoonful",
+      "note": "",
+      "ipa": "/kɥijɛʁ/",
+      "added": "2026-12-15",
+      "ex": {
+        "fr": "Il mange sa soupe avec une cuillère.",
+        "en": "He eats his soup with a spoon.",
+        "hl": [
+          27,
+          35
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w831",
+      "fr": "se blesser",
+      "pos": "v.",
+      "en": "to get injured",
+      "note": "takes être: il s'est blessé",
+      "ipa": "",
+      "added": "2026-12-15",
+      "ex": {
+        "fr": "Il s'est blessé au genou hier.",
+        "en": "He injured his knee yesterday.",
+        "hl": [
+          3,
+          15
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w832",
+      "fr": "avoir le nez qui coule",
+      "pos": "phr.",
+      "en": "to have a runny nose",
+      "note": "",
+      "ipa": "",
+      "added": "2026-12-15",
+      "ex": {
+        "fr": "J'ai le nez qui coule ce matin.",
+        "en": "I have a runny nose this morning.",
+        "hl": [
+          2,
+          21
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w833",
+      "fr": "le stress",
+      "pos": "n.m.",
+      "en": "stress",
+      "note": "",
+      "ipa": "/stʁɛs/",
+      "added": "2026-12-15",
+      "ex": {
+        "fr": "Le sport est bon contre le stress.",
+        "en": "Sport is good against stress.",
+        "hl": [
+          27,
+          33
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w834",
+      "fr": "perdre du poids",
+      "pos": "phr.",
+      "en": "to lose weight",
+      "note": "",
+      "ipa": "",
+      "added": "2026-12-15",
+      "ex": {
+        "fr": "Je veux perdre du poids cette année.",
+        "en": "I want to lose weight this year.",
+        "hl": [
+          8,
+          23
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
     }
   ]
 }
