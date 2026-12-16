@@ -2321,7 +2321,7 @@
       "rank": 130,
       "fr": "casser",
       "pos": "v.",
-      "en": "to break; to break up",
+      "en": "to break",
       "ipa": "/kase/",
       "note": "",
       "situation": "household",
@@ -2333,7 +2333,8 @@
           21
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 131,
@@ -2447,7 +2448,7 @@
       "rank": 137,
       "fr": "nettoyer",
       "pos": "v.",
-      "en": "to clean; to wipe clean",
+      "en": "to clean",
       "ipa": "/netwaje/",
       "note": "",
       "situation": "household",
@@ -2459,13 +2460,14 @@
           10
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 138,
       "fr": "réparer",
       "pos": "v.",
-      "en": "to repair, fix, mend",
+      "en": "to fix, repair",
       "ipa": "/ʁepaʁe/",
       "note": "",
       "situation": "household",
@@ -2477,7 +2479,8 @@
           16
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 139,
@@ -2699,7 +2702,7 @@
       "rank": 151,
       "fr": "compter",
       "pos": "v.",
-      "en": "to count; to reckon, allow",
+      "en": "to count",
       "ipa": "/kɔ̃te/",
       "note": "",
       "situation": "numbers",
@@ -2711,7 +2714,8 @@
           15
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 152,
@@ -4121,7 +4125,7 @@
       "rank": 230,
       "fr": "couper",
       "pos": "v.",
-      "en": "to cut, cut up; to chop, to sever; to cut, to clip, to trim",
+      "en": "to cut",
       "ipa": "/kupe/",
       "note": "",
       "situation": "cooking",
@@ -4133,7 +4137,8 @@
           14
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 231,
@@ -5174,7 +5179,7 @@
       "rank": 289,
       "fr": "amuser",
       "pos": "v.",
-      "en": "to amuse, to entertain; to have fun, to enjoy oneself",
+      "en": "s'amuser = to have fun; to amuse",
       "ipa": "/amyze/",
       "note": "",
       "situation": "free-time",
@@ -5186,7 +5191,8 @@
           10
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 290,
@@ -5732,7 +5738,7 @@
       "rank": 320,
       "fr": "croire",
       "pos": "v.",
-      "en": "to believe; to believe, to accept as true",
+      "en": "to believe",
       "ipa": "/kʁwaʁ/",
       "note": "",
       "situation": "opinions",
@@ -5744,13 +5750,14 @@
           24
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 321,
       "fr": "penser",
       "pos": "v.",
-      "en": "to think, reflect, concentrate one's mind on something",
+      "en": "to think",
       "ipa": "/pɑ̃se/",
       "note": "",
       "situation": "opinions",
@@ -5762,7 +5769,8 @@
           8
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 322,
@@ -6101,7 +6109,7 @@
       "rank": 341,
       "fr": "connaître",
       "pos": "v.",
-      "en": "to know, to be familiar with; to know, to experience",
+      "en": "to know (a person, a place)",
       "ipa": "/konɛtʁ/",
       "note": "",
       "situation": "questions",
@@ -6113,7 +6121,8 @@
           17
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 342,
@@ -6281,7 +6290,7 @@
       "rank": 351,
       "fr": "vérifier",
       "pos": "v.",
-      "en": "to verify; to confirm",
+      "en": "to check",
       "ipa": "/veʁifje/",
       "note": "",
       "situation": "questions",
@@ -6293,7 +6302,8 @@
           16
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 352,
@@ -6749,7 +6759,7 @@
       "rank": 377,
       "fr": "tourner",
       "pos": "v.",
-      "en": "to turn; to change; to rotate; to spin",
+      "en": "to turn",
       "ipa": "/tuʁne/",
       "note": "",
       "situation": "directions",
@@ -6761,7 +6771,8 @@
           15
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 378,
@@ -6821,7 +6832,7 @@
       "rank": 381,
       "fr": "traverser",
       "pos": "v.",
-      "en": "to cross, to go across",
+      "en": "to cross",
       "ipa": "/tʁavɛʁse/",
       "note": "",
       "situation": "directions",
@@ -6833,7 +6844,8 @@
           17
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 382,
@@ -8586,7 +8598,7 @@
       "rank": 479,
       "fr": "devoir",
       "pos": "v.",
-      "en": "must, to have to, should; must",
+      "en": "to have to, must; to owe",
       "ipa": "/dəvwaʁ/",
       "note": "",
       "situation": "school",
@@ -8598,7 +8610,8 @@
           7
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 480,
@@ -9954,7 +9967,7 @@
       "rank": 555,
       "fr": "envoyer",
       "pos": "v.",
-      "en": "to send; to gulp down with relish",
+      "en": "to send",
       "ipa": "/ɑ̃vwaje/",
       "note": "",
       "situation": "media",
@@ -9966,7 +9979,8 @@
           15
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 556,
@@ -10098,7 +10112,7 @@
       "rank": 563,
       "fr": "arrêter",
       "pos": "v.",
-      "en": "to stop, to come to a standstill, to halt; to arrest",
+      "en": "to stop; to arrest",
       "ipa": "/aʁete/",
       "note": "",
       "situation": "problems",
@@ -10110,7 +10124,8 @@
           15
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 564,
@@ -10170,7 +10185,7 @@
       "rank": 567,
       "fr": "voler",
       "pos": "v.",
-      "en": "to fly through the air; to pursue flying",
+      "en": "to fly; to steal",
       "ipa": "/vole/",
       "note": "",
       "situation": "problems",
@@ -10182,7 +10197,8 @@
           21
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 568,
@@ -10674,7 +10690,7 @@
       "rank": 595,
       "fr": "protéger",
       "pos": "v.",
-      "en": "to protect; to protect oneself",
+      "en": "to protect",
       "ipa": "/pʁoteʒe/",
       "note": "",
       "situation": "environment",
@@ -10686,7 +10702,8 @@
           33
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 596,
@@ -10836,7 +10853,7 @@
       "rank": 604,
       "fr": "suivre",
       "pos": "v.",
-      "en": "to follow; to follow; to get",
+      "en": "to follow; to take (a course)",
       "ipa": "/sɥivʁ/",
       "note": "",
       "situation": null,
@@ -10848,7 +10865,8 @@
           14
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 605,
@@ -11070,7 +11088,7 @@
       "rank": 617,
       "fr": "rendre",
       "pos": "v.",
-      "en": "to give back; to return, to restore, to give back",
+      "en": "to give back",
       "ipa": "/ʁɑ̃dʁ/",
       "note": "",
       "situation": null,
@@ -11082,7 +11100,8 @@
           14
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 618,
@@ -11142,7 +11161,7 @@
       "rank": 621,
       "fr": "tirer",
       "pos": "v.",
-      "en": "to draw, drag, pull; to shoot",
+      "en": "to pull; to shoot",
       "ipa": "/tiʁe/",
       "note": "",
       "situation": null,
@@ -11154,7 +11173,8 @@
           13
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 622,
@@ -11214,7 +11234,7 @@
       "rank": 625,
       "fr": "changer",
       "pos": "v.",
-      "en": "to exchange; to change",
+      "en": "to change; se changer = to change clothes",
       "ipa": "/ʃɑ̃ʒe/",
       "note": "",
       "situation": null,
@@ -11226,7 +11246,8 @@
           18
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 626,
@@ -11466,7 +11487,7 @@
       "rank": 639,
       "fr": "rappeler",
       "pos": "v.",
-      "en": "to call again; to call back; to remind",
+      "en": "to call back; to remind",
       "ipa": "/ʁapəle/",
       "note": "",
       "situation": null,
@@ -11478,7 +11499,8 @@
           19
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 640,
@@ -11898,7 +11920,7 @@
       "rank": 663,
       "fr": "taire",
       "pos": "v.",
-      "en": "to keep quiet; se taire, to fall silent",
+      "en": "se taire = to be quiet",
       "ipa": "/tɛʁ/",
       "note": "",
       "situation": null,
@@ -11910,7 +11932,8 @@
           30
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 664,
@@ -12222,7 +12245,7 @@
       "rank": 681,
       "fr": "terminer",
       "pos": "v.",
-      "en": "to end; to finish; to terminate",
+      "en": "to finish",
       "ipa": "/tɛʁmine/",
       "note": "",
       "situation": null,
@@ -12234,7 +12257,8 @@
           10
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 682,
@@ -12366,7 +12390,7 @@
       "rank": 689,
       "fr": "brûler",
       "pos": "v.",
-      "en": "to burn; to burn oneself",
+      "en": "to burn",
       "ipa": "/bʁyle/",
       "note": "",
       "situation": null,
@@ -12378,7 +12402,8 @@
           21
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 690,
@@ -12510,7 +12535,7 @@
       "rank": 697,
       "fr": "tenter",
       "pos": "v.",
-      "en": "to attempt; to tempt",
+      "en": "to try; to tempt",
       "ipa": "/tɑ̃te/",
       "note": "",
       "situation": null,
@@ -12522,13 +12547,14 @@
           14
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 698,
       "fr": "rouler",
       "pos": "v.",
-      "en": "to roll; to revolve",
+      "en": "to drive along; to roll",
       "ipa": "/ʁule/",
       "note": "",
       "situation": null,
@@ -12540,7 +12566,8 @@
           8
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 699,
@@ -12582,7 +12609,7 @@
       "rank": 701,
       "fr": "falloir",
       "pos": "v.",
-      "en": "to need, have to, to be necessary; to take",
+      "en": "il faut = you have to, it is necessary",
       "ipa": "/falwaʁ/",
       "note": "",
       "situation": null,
@@ -12594,7 +12621,8 @@
           7
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 702,
@@ -12924,7 +12952,7 @@
       "rank": 720,
       "fr": "emporter",
       "pos": "v.",
-      "en": "to take; to win",
+      "en": "to take away, take with you",
       "ipa": "/ɑ̃pɔʁte/",
       "note": "",
       "situation": null,
@@ -12936,13 +12964,14 @@
           16
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 721,
       "fr": "fumer",
       "pos": "v.",
-      "en": "to smoke; to emit smoke",
+      "en": "to smoke",
       "ipa": "/fyme/",
       "note": "",
       "situation": null,
@@ -12954,7 +12983,8 @@
           24
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 722,
@@ -13212,7 +13242,7 @@
       "rank": 736,
       "fr": "partager",
       "pos": "v.",
-      "en": "to share; to divide up",
+      "en": "to share",
       "ipa": "/paʁtaʒe/",
       "note": "",
       "situation": null,
@@ -13224,7 +13254,8 @@
           16
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 737,
@@ -14418,7 +14449,7 @@
       "rank": 803,
       "fr": "garder",
       "pos": "v.",
-      "en": "to keep; to retain; to store; to save; to guard",
+      "en": "to keep; to look after",
       "ipa": "/ɡaʁde/",
       "note": "",
       "situation": null,
@@ -14430,7 +14461,8 @@
           8
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 804,
@@ -14580,7 +14612,7 @@
       "rank": 812,
       "fr": "déranger",
       "pos": "v.",
-      "en": "to bother; to disrupt; to disarray/disarrange",
+      "en": "to bother, disturb",
       "ipa": "/deʁɑ̃ʒe/",
       "note": "",
       "situation": null,
@@ -14592,7 +14624,8 @@
           26
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 813,
@@ -16182,7 +16215,7 @@
       "rank": 901,
       "fr": "occuper",
       "pos": "v.",
-      "en": "to occupy, to take up; to employ",
+      "en": "s'occuper de = to take care of; to occupy",
       "ipa": "/okype/",
       "note": "",
       "situation": null,
@@ -16194,7 +16227,8 @@
           11
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 902,
@@ -19206,7 +19240,7 @@
       "rank": 1070,
       "fr": "laisser",
       "pos": "v.",
-      "en": "to leave, to leave behind; to forget, to leave alone",
+      "en": "to leave (something somewhere); to let",
       "ipa": "/lese/",
       "note": "",
       "situation": null,
@@ -19218,13 +19252,14 @@
           9
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1071,
       "fr": "mettre",
       "pos": "v.",
-      "en": "to put; to place; to put on",
+      "en": "to put; to put on",
       "ipa": "/mɛtʁ/",
       "note": "",
       "situation": null,
@@ -19236,7 +19271,8 @@
           7
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1072,
@@ -19368,7 +19404,7 @@
       "rank": 1079,
       "fr": "entendre",
       "pos": "v.",
-      "en": "to hear; to be able to hear",
+      "en": "to hear",
       "ipa": "/ɑ̃tɑ̃dʁ/",
       "note": "",
       "situation": null,
@@ -19380,7 +19416,8 @@
           29
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1080,
@@ -19422,7 +19459,7 @@
       "rank": 1082,
       "fr": "tenir",
       "pos": "v.",
-      "en": "to have; to hold; to keep",
+      "en": "to hold; to keep",
       "ipa": "/təniʁ/",
       "note": "",
       "situation": null,
@@ -19434,7 +19471,8 @@
           8
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1083,
@@ -19584,7 +19622,7 @@
       "rank": 1091,
       "fr": "asseoir",
       "pos": "v.",
-      "en": "to sit down, to seat, make sit",
+      "en": "s'asseoir = to sit down",
       "ipa": "/aswaʁ/",
       "note": "",
       "situation": null,
@@ -19596,13 +19634,14 @@
           12
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1092,
       "fr": "retrouver",
       "pos": "v.",
-      "en": "to find; to rediscover; to remember; to recall",
+      "en": "to find (again); to meet up with",
       "ipa": "/ʁətʁuve/",
       "note": "",
       "situation": null,
@@ -19614,7 +19653,8 @@
           11
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1093,
@@ -19692,7 +19732,7 @@
       "rank": 1097,
       "fr": "quitter",
       "pos": "v.",
-      "en": "to leave, to quit; to part with somebody, to leave somebody",
+      "en": "to leave (a place, a person)",
       "ipa": "/kite/",
       "note": "",
       "situation": null,
@@ -19704,7 +19744,8 @@
           9
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1098,
@@ -20592,7 +20633,7 @@
       "rank": 1147,
       "fr": "paraître",
       "pos": "v.",
-      "en": "to appear; to be published",
+      "en": "to seem; to appear",
       "ipa": "/paʁɛtʁ/",
       "note": "",
       "situation": null,
@@ -20604,7 +20645,8 @@
           9
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1148,
@@ -20718,7 +20760,7 @@
       "rank": 1154,
       "fr": "reprendre",
       "pos": "v.",
-      "en": "to take back, recover, regain",
+      "en": "to have more of; to take back; to start again",
       "ipa": "/ʁəpʁɑ̃dʁ/",
       "note": "",
       "situation": null,
@@ -20730,7 +20772,8 @@
           17
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1155,
@@ -20754,7 +20797,7 @@
       "rank": 1156,
       "fr": "agir",
       "pos": "v.",
-      "en": "to act, to do; to work, to have an effect; to act",
+      "en": "to act",
       "ipa": "/aʒiʁ/",
       "note": "",
       "situation": null,
@@ -20766,7 +20809,8 @@
           12
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1157,
@@ -20808,7 +20852,7 @@
       "rank": 1159,
       "fr": "offrir",
       "pos": "v.",
-      "en": "to offer; to provide; to give as a gift",
+      "en": "to offer; to give (as a gift)",
       "ipa": "/ofʁiʁ/",
       "note": "",
       "situation": null,
@@ -20820,7 +20864,8 @@
           19
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1160,
@@ -20862,7 +20907,7 @@
       "rank": 1162,
       "fr": "suffire",
       "pos": "v.",
-      "en": "to be enough, to suffice",
+      "en": "to be enough",
       "ipa": "/syfiʁ/",
       "note": "",
       "situation": null,
@@ -20874,7 +20919,8 @@
           19
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1163,
@@ -21024,7 +21070,7 @@
       "rank": 1171,
       "fr": "prier",
       "pos": "v.",
-      "en": "to pray; to beg, to beseech, to pray to",
+      "en": "to pray; to beg",
       "ipa": "/pʁije/",
       "note": "",
       "situation": null,
@@ -21036,13 +21082,14 @@
           18
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1172,
       "fr": "permettre",
       "pos": "v.",
-      "en": "to permit, to allow; to allow, to enable",
+      "en": "to allow",
       "ipa": "/pɛʁmɛtʁ/",
       "note": "",
       "situation": null,
@@ -21054,7 +21101,8 @@
           21
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1173,
@@ -21096,7 +21144,7 @@
       "rank": 1175,
       "fr": "disparaître",
       "pos": "v.",
-      "en": "to disappear; to despawn",
+      "en": "to disappear",
       "ipa": "/dispaʁɛtʁ/",
       "note": "",
       "situation": null,
@@ -21108,13 +21156,14 @@
           22
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1176,
       "fr": "remettre",
       "pos": "v.",
-      "en": "to put back, replace; to put back on",
+      "en": "to put back; to put back on",
       "ipa": "/ʁəmɛtʁ/",
       "note": "",
       "situation": null,
@@ -21126,7 +21175,8 @@
           9
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1177,
@@ -21150,7 +21200,7 @@
       "rank": 1178,
       "fr": "crier",
       "pos": "v.",
-      "en": "to cry out; to shout",
+      "en": "to shout",
       "ipa": "/kʁije/",
       "note": "",
       "situation": null,
@@ -21162,13 +21212,14 @@
           5
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1179,
       "fr": "frapper",
       "pos": "v.",
-      "en": "to hit, to strike, to bash; to knock",
+      "en": "to knock; to hit",
       "ipa": "/fʁape/",
       "note": "",
       "situation": null,
@@ -21180,7 +21231,8 @@
           9
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1180,
@@ -21240,7 +21292,7 @@
       "rank": 1183,
       "fr": "ressembler",
       "pos": "v.",
-      "en": "to resemble; to be similar to each other",
+      "en": "ressembler à = to look like",
       "ipa": "/ʁəsɑ̃ble/",
       "note": "",
       "situation": null,
@@ -21252,7 +21304,8 @@
           12
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1184,
@@ -21384,7 +21437,7 @@
       "rank": 1191,
       "fr": "ramener",
       "pos": "v.",
-      "en": "to take back, bring back, restore; to draw, pull",
+      "en": "to bring back",
       "ipa": "/ʁaməne/",
       "note": "",
       "situation": null,
@@ -21396,13 +21449,14 @@
           19
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1192,
       "fr": "avancer",
       "pos": "v.",
-      "en": "to advance, to go forward; to progress",
+      "en": "to move forward, make progress",
       "ipa": "/avɑ̃se/",
       "note": "",
       "situation": null,
@@ -21414,7 +21468,8 @@
           8
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1193,
@@ -21456,7 +21511,7 @@
       "rank": 1195,
       "fr": "amener",
       "pos": "v.",
-      "en": "to bring, take, fetch, give a lift, give a ride; to reel in",
+      "en": "to bring (someone)",
       "ipa": "/aməne/",
       "note": "",
       "situation": null,
@@ -21468,13 +21523,14 @@
           14
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1196,
       "fr": "ignorer",
       "pos": "v.",
-      "en": "to ignore; to be unaware of, to be ignorant of",
+      "en": "to ignore; to not know",
       "ipa": "/iɲoʁe/",
       "note": "",
       "situation": null,
@@ -21486,7 +21542,8 @@
           8
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1197,
@@ -21564,7 +21621,7 @@
       "rank": 1201,
       "fr": "inquiéter",
       "pos": "v.",
-      "en": "to worry; to be worried, to worry",
+      "en": "s'inquiéter = to worry",
       "ipa": "/ɛ̃kjete/",
       "note": "",
       "situation": null,
@@ -21576,7 +21633,8 @@
           13
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1202,
@@ -21798,7 +21856,7 @@
       "rank": 1214,
       "fr": "sembler",
       "pos": "v.",
-      "en": "to seem, to resemble, to look like",
+      "en": "to seem",
       "ipa": "/sɑ̃ble/",
       "note": "",
       "situation": null,
@@ -21810,13 +21868,14 @@
           9
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1215,
       "fr": "lâcher",
       "pos": "v.",
-      "en": "to release; to loosen; to let go; to abandon, to let go",
+      "en": "to let go of",
       "ipa": "/laʃe/",
       "note": "",
       "situation": null,
@@ -21828,7 +21887,8 @@
           21
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1216,
@@ -21852,7 +21912,7 @@
       "rank": 1217,
       "fr": "marier",
       "pos": "v.",
-      "en": "to marry, to marry off; to get married, to wed",
+      "en": "se marier = to get married",
       "ipa": "/maʁje/",
       "note": "",
       "situation": null,
@@ -21864,13 +21924,14 @@
           16
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1218,
       "fr": "abandonner",
       "pos": "v.",
-      "en": "to give up; to abandon, forsake",
+      "en": "to give up; to abandon",
       "ipa": "/abɑ̃done/",
       "note": "",
       "situation": null,
@@ -21882,7 +21943,8 @@
           32
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1219,
@@ -21960,7 +22022,7 @@
       "rank": 1223,
       "fr": "assurer",
       "pos": "v.",
-      "en": "to assure; to insure; to see to",
+      "en": "to insure; to assure",
       "ipa": "/asyʁe/",
       "note": "",
       "situation": null,
@@ -21972,13 +22034,14 @@
           15
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1224,
       "fr": "enlever",
       "pos": "v.",
-      "en": "to remove, take off, take away, clear; to take off, remove",
+      "en": "to take off, remove",
       "ipa": "/ɑ̃ləve/",
       "note": "",
       "situation": null,
@@ -21990,13 +22053,14 @@
           8
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1225,
       "fr": "souffrir",
       "pos": "v.",
-      "en": "to suffer; to endure",
+      "en": "to suffer, be in pain",
       "ipa": "/sufʁiʁ/",
       "note": "",
       "situation": null,
@@ -22008,7 +22072,8 @@
           10
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1226,
@@ -22194,7 +22259,7 @@
       "rank": 1236,
       "fr": "cesser",
       "pos": "v.",
-      "en": "to cease; to stop; to break up",
+      "en": "to stop",
       "ipa": "/sese/",
       "note": "",
       "situation": null,
@@ -22206,7 +22271,8 @@
           11
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1237,
@@ -22248,7 +22314,7 @@
       "rank": 1239,
       "fr": "couvrir",
       "pos": "v.",
-      "en": "to cover up, to cover; to cover",
+      "en": "to cover",
       "ipa": "/kuvʁiʁ/",
       "note": "",
       "situation": null,
@@ -22260,7 +22326,8 @@
           9
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1240,
@@ -22284,7 +22351,7 @@
       "rank": 1241,
       "fr": "remarquer",
       "pos": "v.",
-      "en": "to observe; to point out, remark upon",
+      "en": "to notice",
       "ipa": "/ʁəmaʁke/",
       "note": "",
       "situation": null,
@@ -22296,7 +22363,8 @@
           11
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1242,
@@ -22374,7 +22442,7 @@
       "rank": 1246,
       "fr": "charger",
       "pos": "v.",
-      "en": "to load; to charge",
+      "en": "to charge; to load",
       "ipa": "/ʃaʁʒe/",
       "note": "",
       "situation": null,
@@ -22386,7 +22454,8 @@
           19
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1247,
@@ -22410,7 +22479,7 @@
       "rank": 1248,
       "fr": "accompagner",
       "pos": "v.",
-      "en": "to accompany, to escort",
+      "en": "to go with",
       "ipa": "/akɔ̃paɲe/",
       "note": "",
       "situation": null,
@@ -22422,7 +22491,8 @@
           24
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1249,
@@ -22500,7 +22570,7 @@
       "rank": 1253,
       "fr": "réfléchir",
       "pos": "v.",
-      "en": "to reflect; to reflect, to manifest, to show",
+      "en": "to think (carefully)",
       "ipa": "/ʁefleʃiʁ/",
       "note": "",
       "situation": null,
@@ -22512,13 +22582,14 @@
           35
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1254,
       "fr": "retenir",
       "pos": "v.",
-      "en": "to retain, hold; to hold back, rein in",
+      "en": "to remember; to hold back",
       "ipa": "/ʁətəniʁ/",
       "note": "",
       "situation": null,
@@ -22530,7 +22601,8 @@
           15
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1255,
@@ -22590,19 +22662,20 @@
       "rank": 1258,
       "fr": "prévenir",
       "pos": "v.",
-      "en": "to prevent, to avert, to guard against",
+      "en": "to let someone know, warn; to prevent",
       "ipa": "/pʁɛvəniʁ/",
       "note": "",
       "situation": null,
       "ex": {
-        "fr": "Il faut prévenir les accidents.",
-        "en": "We must prevent accidents.",
+        "fr": "Je dois prévenir mon patron.",
+        "en": "I have to let my boss know.",
         "hl": [
           8,
           16
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1259,
@@ -22698,7 +22771,7 @@
       "rank": 1264,
       "fr": "arranger",
       "pos": "v.",
-      "en": "to arrange; to be set for",
+      "en": "to arrange, sort out",
       "ipa": "/aʁɑ̃ʒe/",
       "note": "",
       "situation": null,
@@ -22710,7 +22783,8 @@
           29
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1265,
@@ -22806,7 +22880,7 @@
       "rank": 1270,
       "fr": "traîner",
       "pos": "v.",
-      "en": "to pull, drag; to bring",
+      "en": "to hang around; to drag",
       "ipa": "/tʁene/",
       "note": "",
       "situation": null,
@@ -22818,7 +22892,8 @@
           14
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1271,
@@ -22896,7 +22971,7 @@
       "rank": 1275,
       "fr": "retirer",
       "pos": "v.",
-      "en": "to take off; to remove; to withdraw; to get out; to take out",
+      "en": "to take off; to withdraw (money)",
       "ipa": "/ʁətiʁe/",
       "note": "",
       "situation": null,
@@ -22908,7 +22983,8 @@
           9
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1276,
@@ -22968,7 +23044,7 @@
       "rank": 1279,
       "fr": "calmer",
       "pos": "v.",
-      "en": "to calm, pacify, soothe; to calm down, abate, subside",
+      "en": "to calm (down)",
       "ipa": "/kalme/",
       "note": "",
       "situation": null,
@@ -22980,7 +23056,8 @@
           10
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1280,
@@ -23094,7 +23171,7 @@
       "rank": 1286,
       "fr": "recommencer",
       "pos": "v.",
-      "en": "to restart, start over, start again",
+      "en": "to start again",
       "ipa": "/ʁəkomɑ̃se/",
       "note": "",
       "situation": null,
@@ -23106,7 +23183,8 @@
           19
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1287,
@@ -23148,19 +23226,20 @@
       "rank": 1289,
       "fr": "supporter",
       "pos": "v.",
-      "en": "to support; to bear",
+      "en": "to bear, put up with (not \"to support\")",
       "ipa": "/sypoʁte/",
       "note": "",
       "situation": null,
       "ex": {
-        "fr": "Le mur supporte le toit.",
-        "en": "The wall supports the roof.",
+        "fr": "Je ne supporte pas le bruit.",
+        "en": "I can't stand the noise.",
         "hl": [
-          7,
-          15
+          6,
+          14
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1290,
@@ -23184,7 +23263,7 @@
       "rank": 1291,
       "fr": "poursuivre",
       "pos": "v.",
-      "en": "to pursue, to chase; to pursue, to persecute, to torment",
+      "en": "to chase; to continue",
       "ipa": "/puʁsɥivʁ/",
       "note": "",
       "situation": null,
@@ -23196,7 +23275,8 @@
           17
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1292,
@@ -23220,7 +23300,7 @@
       "rank": 1293,
       "fr": "douter",
       "pos": "v.",
-      "en": "to doubt; to suspect, to have an inkling",
+      "en": "douter de = to doubt",
       "ipa": "/dute/",
       "note": "",
       "situation": null,
@@ -23232,7 +23312,8 @@
           8
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1294,
@@ -23328,7 +23409,7 @@
       "rank": 1299,
       "fr": "détruire",
       "pos": "v.",
-      "en": "to destroy; to destruct",
+      "en": "to destroy, tear down",
       "ipa": "/detʁɥiʁ/",
       "note": "",
       "situation": null,
@@ -23340,7 +23421,8 @@
           14
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1300,
@@ -23400,7 +23482,7 @@
       "rank": 1303,
       "fr": "plaindre",
       "pos": "v.",
-      "en": "to pity; to complain",
+      "en": "se plaindre = to complain; to pity",
       "ipa": "/plɛ̃dʁ/",
       "note": "",
       "situation": null,
@@ -23412,7 +23494,8 @@
           12
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1304,
@@ -23598,7 +23681,7 @@
       "rank": 1314,
       "fr": "engager",
       "pos": "v.",
-      "en": "to pledge, commit; to hire, sign, snap up",
+      "en": "to hire; to commit",
       "ipa": "/ɑ̃ɡaʒe/",
       "note": "",
       "situation": null,
@@ -23610,7 +23693,8 @@
           17
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1315,
@@ -23652,7 +23736,7 @@
       "rank": 1317,
       "fr": "attraper",
       "pos": "v.",
-      "en": "to trap; to catch",
+      "en": "to catch",
       "ipa": "/atʁape/",
       "note": "",
       "situation": null,
@@ -23664,7 +23748,8 @@
           9
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1318,
@@ -23688,7 +23773,7 @@
       "rank": 1319,
       "fr": "profiter",
       "pos": "v.",
-      "en": "to take advantage of, make the most of, enjoy",
+      "en": "profiter de = to enjoy, make the most of",
       "ipa": "/pʁofite/",
       "note": "",
       "situation": null,
@@ -23700,7 +23785,8 @@
           10
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1320,
@@ -23742,7 +23828,7 @@
       "rank": 1322,
       "fr": "prévoir",
       "pos": "v.",
-      "en": "to anticipate, foresee, expect; to forecast",
+      "en": "to plan; to expect",
       "ipa": "/pʁevwaʁ/",
       "note": "",
       "situation": null,
@@ -23754,7 +23840,8 @@
           10
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1323,
@@ -23922,7 +24009,7 @@
       "rank": 1332,
       "fr": "signer",
       "pos": "v.",
-      "en": "to sign; to cross oneself",
+      "en": "to sign",
       "ipa": "/siɲe/",
       "note": "",
       "situation": null,
@@ -23934,7 +24021,8 @@
           10
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1333,
@@ -23958,7 +24046,7 @@
       "rank": 1334,
       "fr": "crever",
       "pos": "v.",
-      "en": "to pop, burst; to have a puncture",
+      "en": "to burst; to get a puncture",
       "ipa": "/kʁəve/",
       "note": "",
       "situation": null,
@@ -23970,7 +24058,8 @@
           18
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1335,
@@ -24084,9 +24173,9 @@
       "rank": 1341,
       "fr": "baiser",
       "pos": "v.",
-      "en": "to kiss",
+      "en": "un baiser = a kiss; as a verb, vulgar: to have sex",
       "ipa": "/beze/",
-      "note": "",
+      "note": "vulgar as a verb; to kiss = embrasser",
       "situation": null,
       "ex": {
         "fr": "Elle donne un baiser à son fils.",
@@ -24096,7 +24185,8 @@
           20
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1342,
@@ -24246,7 +24336,7 @@
       "rank": 1351,
       "fr": "régler",
       "pos": "v.",
-      "en": "to sort out, to settle; to set, to adjust",
+      "en": "to sort out, settle; to adjust",
       "ipa": "/ʁeɡle/",
       "note": "",
       "situation": null,
@@ -24258,13 +24348,14 @@
           14
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1352,
       "fr": "surveiller",
       "pos": "v.",
-      "en": "to monitor, to survey, to watch",
+      "en": "to watch, keep an eye on",
       "ipa": "/syʁveje/",
       "note": "",
       "situation": null,
@@ -24276,7 +24367,8 @@
           18
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1353,
@@ -24588,7 +24680,7 @@
       "rank": 1370,
       "fr": "taper",
       "pos": "v.",
-      "en": "to slap, knock, beat; to type",
+      "en": "to type; to hit",
       "ipa": "/tape/",
       "note": "",
       "situation": null,
@@ -24600,7 +24692,8 @@
           7
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1371,
@@ -24732,7 +24825,7 @@
       "rank": 1378,
       "fr": "désirer",
       "pos": "v.",
-      "en": "to desire, want",
+      "en": "to want",
       "ipa": "/deziʁe/",
       "note": "",
       "situation": null,
@@ -24744,7 +24837,8 @@
           12
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1379,
@@ -24894,7 +24988,7 @@
       "rank": 1387,
       "fr": "fatiguer",
       "pos": "v.",
-      "en": "to tire; to wear out, to drain",
+      "en": "to tire",
       "ipa": "/fatiɡe/",
       "note": "",
       "situation": null,
@@ -24906,7 +25000,8 @@
           21
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1388,
@@ -24984,7 +25079,7 @@
       "rank": 1392,
       "fr": "ennuyer",
       "pos": "v.",
-      "en": "to afflict with boredom; to bore; to be bored",
+      "en": "to bore; s'ennuyer = to be bored",
       "ipa": "/ɑ̃nɥije/",
       "note": "",
       "situation": null,
@@ -24996,7 +25091,8 @@
           16
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1393,
@@ -25110,7 +25206,7 @@
       "rank": 1399,
       "fr": "moquer",
       "pos": "v.",
-      "en": "to mock; to make fun",
+      "en": "se moquer de = to make fun of",
       "ipa": "/moke/",
       "note": "",
       "situation": null,
@@ -25122,7 +25218,8 @@
           11
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1400,
@@ -25578,19 +25675,20 @@
       "rank": 1425,
       "fr": "virer",
       "pos": "v.",
-      "en": "to bear, veer; to turn into, become",
+      "en": "to fire (someone, informal); to turn",
       "ipa": "/viʁe/",
       "note": "",
       "situation": null,
       "ex": {
-        "fr": "La voiture vire à gauche.",
-        "en": "The car turns left.",
+        "fr": "Mon patron veut virer cet employé.",
+        "en": "My boss wants to fire this employee.",
         "hl": [
-          11,
-          15
+          16,
+          21
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1426,
@@ -25686,7 +25784,7 @@
       "rank": 1431,
       "fr": "signifier",
       "pos": "v.",
-      "en": "to signify, mean",
+      "en": "to mean",
       "ipa": "/siɲifje/",
       "note": "",
       "situation": null,
@@ -25698,7 +25796,8 @@
           15
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1432,
@@ -25902,7 +26001,7 @@
       "rank": 1443,
       "fr": "débarrasser",
       "pos": "v.",
-      "en": "to clear; to rid, to relieve",
+      "en": "to clear (a table)",
       "ipa": "/debaʁase/",
       "note": "",
       "situation": null,
@@ -25914,7 +26013,8 @@
           13
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1444,
@@ -26550,7 +26650,7 @@
       "rank": 1479,
       "fr": "dépêcher",
       "pos": "v.",
-      "en": "to send, dispatch; to hasten, to hurry up",
+      "en": "se dépêcher = to hurry",
       "ipa": "/depeʃe/",
       "note": "",
       "situation": null,
@@ -26562,7 +26662,8 @@
           13
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1480,
@@ -26784,7 +26885,7 @@
       "rank": 1492,
       "fr": "récupérer",
       "pos": "v.",
-      "en": "to get back, to recover, to recuperate",
+      "en": "to get back; to recover",
       "ipa": "/ʁekypeʁe/",
       "note": "",
       "situation": null,
@@ -26796,7 +26897,8 @@
           17
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1493,
@@ -27504,7 +27606,7 @@
       "rank": 1532,
       "fr": "ravir",
       "pos": "v.",
-      "en": "to ravish; to ravish, delight or thrill",
+      "en": "to delight",
       "ipa": "/ʁaviʁ/",
       "note": "",
       "situation": null,
@@ -27516,7 +27618,8 @@
           22
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1533,
@@ -27864,7 +27967,7 @@
       "rank": 1552,
       "fr": "rater",
       "pos": "v.",
-      "en": "to miss; to fail to fire; to misfire",
+      "en": "to miss (a bus); to fail",
       "ipa": "/ʁate/",
       "note": "",
       "situation": null,
@@ -27876,7 +27979,8 @@
           9
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1553,
@@ -29718,7 +29822,7 @@
       "rank": 1655,
       "fr": "contrôler",
       "pos": "v.",
-      "en": "to check or examine; to control",
+      "en": "to check; to control",
       "ipa": "/kɔ̃tʁole/",
       "note": "",
       "situation": null,
@@ -29730,13 +29834,14 @@
           11
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1656,
       "fr": "parier",
       "pos": "v.",
-      "en": "to mate, couple; to bet",
+      "en": "to bet",
       "ipa": "/paʁje/",
       "note": "",
       "situation": null,
@@ -29748,7 +29853,8 @@
           8
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1657,
@@ -30636,7 +30742,7 @@
       "rank": 1707,
       "fr": "respecter",
       "pos": "v.",
-      "en": "to respect; to meet",
+      "en": "to respect",
       "ipa": "/ʁɛspɛkte/",
       "note": "",
       "situation": null,
@@ -30648,7 +30754,8 @@
           17
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1708,
@@ -31446,7 +31553,7 @@
       "rank": 1752,
       "fr": "bosser",
       "pos": "v.",
-      "en": "to emboss; to dent; to cause a dent",
+      "en": "to work (informal)",
       "ipa": "/bose/",
       "note": "",
       "situation": null,
@@ -31458,7 +31565,8 @@
           8
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1753,
@@ -32400,7 +32508,7 @@
       "rank": 1805,
       "fr": "reconnaître",
       "pos": "v.",
-      "en": "to recognise; to acknowledge, to admit",
+      "en": "to recognise; to admit",
       "ipa": "/ʁəkonɛtʁ/",
       "note": "",
       "situation": null,
@@ -32412,7 +32520,8 @@
           12
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1806,
@@ -34218,7 +34327,7 @@
       "rank": 1906,
       "fr": "tromper",
       "pos": "v.",
-      "en": "to deceive, lead astray, mislead; to trick, dupe",
+      "en": "se tromper = to get it wrong; to deceive",
       "ipa": "/tʁɔ̃pe/",
       "note": "",
       "situation": null,
@@ -34230,13 +34339,14 @@
           12
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1907,
       "fr": "traiter",
       "pos": "v.",
-      "en": "to treat; to render treatment",
+      "en": "to treat",
       "ipa": "/tʁete/",
       "note": "",
       "situation": null,
@@ -34248,7 +34358,8 @@
           9
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1908,
@@ -39006,7 +39117,7 @@
       "rank": 2172,
       "fr": "poser",
       "pos": "v.",
-      "en": "to stop carrying, to put down; to ask or pose",
+      "en": "to put down; to ask (a question)",
       "ipa": "/poze/",
       "note": "",
       "situation": null,
@@ -39018,13 +39129,14 @@
           7
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2173,
       "fr": "approcher",
       "pos": "v.",
-      "en": "to approach, to come close to, to move towards",
+      "en": "s'approcher de = to get close to",
       "ipa": "/apʁoʃe/",
       "note": "",
       "situation": null,
@@ -39036,13 +39148,14 @@
           13
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2174,
       "fr": "empêcher",
       "pos": "v.",
-      "en": "to stop; to prevent; to hinder; to refrain",
+      "en": "to stop, prevent",
       "ipa": "/ɑ̃peʃe/",
       "note": "",
       "situation": null,
@@ -39054,13 +39167,14 @@
           18
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2175,
       "fr": "promettre",
       "pos": "v.",
-      "en": "to promise; to promise oneself",
+      "en": "to promise",
       "ipa": "/pʁomɛtʁ/",
       "note": "",
       "situation": null,
@@ -39072,7 +39186,8 @@
           13
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2176,
@@ -39096,7 +39211,7 @@
       "rank": 2177,
       "fr": "mener",
       "pos": "v.",
-      "en": "to lead, to take; to lead, to run, to take charge",
+      "en": "to lead",
       "ipa": "/məne/",
       "note": "",
       "situation": null,
@@ -39108,13 +39223,14 @@
           16
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2178,
       "fr": "échapper",
       "pos": "v.",
-      "en": "to escape, evade; to drop an object unintentionally",
+      "en": "s'échapper = to escape",
       "ipa": "/eʃape/",
       "note": "",
       "situation": null,
@@ -39126,13 +39242,14 @@
           17
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2179,
       "fr": "jurer",
       "pos": "v.",
-      "en": "to swear; to clash with, to be jarring",
+      "en": "to swear",
       "ipa": "/ʒyʁe/",
       "note": "",
       "situation": null,
@@ -39144,7 +39261,8 @@
           7
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2180,
@@ -39186,7 +39304,7 @@
       "rank": 2182,
       "fr": "remonter",
       "pos": "v.",
-      "en": "to go back up; to date back",
+      "en": "to go back up",
       "ipa": "/ʁəmɔ̃te/",
       "note": "",
       "situation": null,
@@ -39198,13 +39316,14 @@
           10
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2183,
       "fr": "risquer",
       "pos": "v.",
-      "en": "to risk, to put at risk; to face, to incur",
+      "en": "to risk",
       "ipa": "/ʁiske/",
       "note": "",
       "situation": null,
@@ -39216,13 +39335,14 @@
           22
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2184,
       "fr": "éviter",
       "pos": "v.",
-      "en": "to avoid; to dodge, to shun, to bypass",
+      "en": "to avoid",
       "ipa": "/evite/",
       "note": "",
       "situation": null,
@@ -39234,7 +39354,8 @@
           14
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2185,
@@ -39258,19 +39379,20 @@
       "rank": 2186,
       "fr": "filer",
       "pos": "v.",
-      "en": "to spin; to thread through",
+      "en": "to dash off, get going (informal)",
       "ipa": "/file/",
       "note": "",
       "situation": null,
       "ex": {
-        "fr": "Ma grand-mère file la laine.",
-        "en": "My grandmother spins wool.",
+        "fr": "Je dois filer, je suis en retard.",
+        "en": "I have to run, I am late.",
         "hl": [
-          14,
-          18
+          8,
+          13
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2187,
@@ -39294,7 +39416,7 @@
       "rank": 2188,
       "fr": "atteindre",
       "pos": "v.",
-      "en": "to attain; to reach",
+      "en": "to reach",
       "ipa": "/atɛ̃dʁ/",
       "note": "",
       "situation": null,
@@ -39306,13 +39428,14 @@
           24
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2189,
       "fr": "supposer",
       "pos": "v.",
-      "en": "to suppose, to think, to reckon, to surmise",
+      "en": "to suppose",
       "ipa": "/sypoze/",
       "note": "",
       "situation": null,
@@ -39324,7 +39447,8 @@
           10
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2190,
@@ -39366,7 +39490,7 @@
       "rank": 2192,
       "fr": "séparer",
       "pos": "v.",
-      "en": "to separate; to split up, to cause to come apart",
+      "en": "to separate",
       "ipa": "/sepaʁe/",
       "note": "",
       "situation": null,
@@ -39378,7 +39502,8 @@
           9
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2193,
@@ -39402,7 +39527,7 @@
       "rank": 2194,
       "fr": "épouser",
       "pos": "v.",
-      "en": "to marry, to wed; to marry, to get married, wed",
+      "en": "to marry (someone)",
       "ipa": "/epuze/",
       "note": "",
       "situation": null,
@@ -39414,13 +39539,14 @@
           16
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2195,
       "fr": "attaquer",
       "pos": "v.",
-      "en": "to attack; to diminish; to spoil; to erode",
+      "en": "to attack",
       "ipa": "/atake/",
       "note": "",
       "situation": null,
@@ -39432,7 +39558,8 @@
           15
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2196,
@@ -39456,7 +39583,7 @@
       "rank": 2197,
       "fr": "pardonner",
       "pos": "v.",
-      "en": "to pardon, forgive; to excuse",
+      "en": "to forgive",
       "ipa": "/paʁdone/",
       "note": "",
       "situation": null,
@@ -39468,7 +39595,8 @@
           14
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2198,
@@ -39528,7 +39656,7 @@
       "rank": 2201,
       "fr": "avouer",
       "pos": "v.",
-      "en": "to avow; to confess",
+      "en": "to admit, confess",
       "ipa": "/avwe/",
       "note": "",
       "situation": null,
@@ -39540,13 +39668,14 @@
           7
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2202,
       "fr": "fuir",
       "pos": "v.",
-      "en": "to escape; to flee",
+      "en": "to flee",
       "ipa": "/fɥiʁ/",
       "note": "",
       "situation": null,
@@ -39558,7 +39687,8 @@
           15
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2203,
@@ -39636,7 +39766,7 @@
       "rank": 2207,
       "fr": "ressentir",
       "pos": "v.",
-      "en": "to feel; to suffer from the effects of",
+      "en": "to feel",
       "ipa": "/ʁəsɑ̃tiʁ/",
       "note": "",
       "situation": null,
@@ -39648,7 +39778,8 @@
           10
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2208,
@@ -39780,7 +39911,7 @@
       "rank": 2215,
       "fr": "prêter",
       "pos": "v.",
-      "en": "to lend; to attribute",
+      "en": "to lend",
       "ipa": "/pʁete/",
       "note": "",
       "situation": null,
@@ -39792,7 +39923,8 @@
           17
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2216,
@@ -40410,19 +40542,20 @@
       "rank": 2250,
       "fr": "réaliser",
       "pos": "v.",
-      "en": "to direct; to fulfill",
+      "en": "to achieve, make happen; to direct (a film)",
       "ipa": "/ʁealize/",
       "note": "",
       "situation": null,
       "ex": {
-        "fr": "Il réalise un film sur Dubaï.",
-        "en": "He directs a film about Dubai.",
+        "fr": "Je veux réaliser mon rêve.",
+        "en": "I want to make my dream come true.",
         "hl": [
-          3,
-          10
+          8,
+          16
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2251,
@@ -46190,7 +46323,7 @@
       "rank": 2571,
       "fr": "diriger",
       "pos": "v.",
-      "en": "to run; to direct; to supervise; to oversee",
+      "en": "to run, be in charge of",
       "ipa": "/diʁiʒe/",
       "note": "",
       "situation": null,
@@ -46202,7 +46335,8 @@
           9
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2572,
@@ -46226,7 +46360,7 @@
       "rank": 2573,
       "fr": "dégager",
       "pos": "v.",
-      "en": "to free; to relieve",
+      "en": "to clear, free up",
       "ipa": "/deɡaʒe/",
       "note": "",
       "situation": null,
@@ -46238,7 +46372,8 @@
           9
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2574,
@@ -46370,7 +46505,7 @@
       "rank": 2581,
       "fr": "libérer",
       "pos": "v.",
-      "en": "to liberate, to set free, to release from captivity",
+      "en": "to free",
       "ipa": "/libeʁe/",
       "note": "",
       "situation": null,
@@ -46382,7 +46517,8 @@
           11
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2582,
@@ -46514,7 +46650,7 @@
       "rank": 2589,
       "fr": "enfuir",
       "pos": "v.",
-      "en": "to escape; to flee",
+      "en": "s'enfuir = to run away",
       "ipa": "/ɑ̃fɥiʁ/",
       "note": "",
       "situation": null,
@@ -46526,7 +46662,8 @@
           17
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2590,
@@ -46694,7 +46831,7 @@
       "rank": 2599,
       "fr": "enterrer",
       "pos": "v.",
-      "en": "to bury; to inter; to ditch, to bury",
+      "en": "to bury",
       "ipa": "/ɑ̃teʁe/",
       "note": "",
       "situation": null,
@@ -46706,7 +46843,8 @@
           21
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2600,
@@ -48620,7 +48758,7 @@
       "rank": 2706,
       "fr": "appartenir",
       "pos": "v.",
-      "en": "to belong; to concern",
+      "en": "appartenir à = to belong to",
       "ipa": "/apaʁtəniʁ/",
       "note": "",
       "situation": null,
@@ -48632,7 +48770,8 @@
           24
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2707,
@@ -48656,19 +48795,20 @@
       "rank": 2708,
       "fr": "ficher",
       "pos": "v.",
-      "en": "to plug in; to file, to record, to track",
+      "en": "s'en ficher = to not care (informal)",
       "ipa": "/fiʃe/",
       "note": "",
       "situation": null,
       "ex": {
-        "fr": "Le bureau fiche tous les clients.",
-        "en": "The office keeps a file on every client.",
+        "fr": "Je m'en fiche, je reste ici.",
+        "en": "I don't care, I'm staying here.",
         "hl": [
-          10,
-          15
+          8,
+          13
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2709,
@@ -49430,25 +49570,26 @@
       "rank": 2751,
       "fr": "importer",
       "pos": "v.",
-      "en": "to import; to matter, to be relevant, to be important",
+      "en": "to matter; to import",
       "ipa": "/ɛ̃pɔʁte/",
       "note": "",
       "situation": null,
       "ex": {
-        "fr": "Nous importons des fruits du Brésil.",
-        "en": "We import fruit from Brazil.",
+        "fr": "Le prix m'importe beaucoup.",
+        "en": "The price matters a lot to me.",
         "hl": [
-          5,
-          14
+          10,
+          17
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2752,
       "fr": "valoir",
       "pos": "v.",
-      "en": "to be worth; to earn, to win, to bring",
+      "en": "to be worth",
       "ipa": "/valwaʁ/",
       "note": "",
       "situation": null,
@@ -49460,7 +49601,8 @@
           17
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2753,
@@ -49484,7 +49626,7 @@
       "rank": 2754,
       "fr": "interdire",
       "pos": "v.",
-      "en": "to forbid, ban, prohibit; to interdict",
+      "en": "to forbid, ban",
       "ipa": "/ɛ̃tɛʁdiʁ/",
       "note": "",
       "situation": null,
@@ -49496,7 +49638,8 @@
           15
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2755,
@@ -49790,7 +49933,7 @@
       "rank": 2771,
       "fr": "oser",
       "pos": "v.",
-      "en": "to dare; to be allowed to",
+      "en": "to dare",
       "ipa": "/oze/",
       "note": "",
       "situation": null,
@@ -49802,7 +49945,8 @@
           8
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2772,
@@ -49844,7 +49988,7 @@
       "rank": 2774,
       "fr": "obliger",
       "pos": "v.",
-      "en": "to oblige, to require, to compel, to force; to have to",
+      "en": "to force, make someone do",
       "ipa": "/obliʒe/",
       "note": "",
       "situation": null,
@@ -49856,7 +50000,8 @@
           19
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2775,
@@ -49898,7 +50043,7 @@
       "rank": 2777,
       "fr": "désoler",
       "pos": "v.",
-      "en": "to sadden, distress; to be upset",
+      "en": "désolé = sorry; to sadden",
       "ipa": "/dezole/",
       "note": "",
       "situation": null,
@@ -49910,7 +50055,8 @@
           14
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2778,

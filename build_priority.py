@@ -3,6 +3,7 @@
 lower tiers first and keeps tier 3 off the queue entirely.
 
   0  lesson   words from the tutor's lessons (lessons.txt, and every word added since L1)
+  0.5 verbs   the 300 most frequent verbs (top-verbs.txt), most common first
   1  core     verbs and nouns: what he needs to say what he did today
   2  more     adjectives, numbers and the few adverbs that carry meaning
   3  later    phrases, pronouns, prepositions, conjunctions, interjections, filler adverbs
@@ -15,7 +16,7 @@ It also puts every word in one group for the Words page, first match wins: Askin
 words), then "Phrases and small words" if parked, then its topic from themes.json, else
 Miscellaneous.
 
-Run after editing lessons.txt or themes.json, or adding words:  python3 build_priority.py
+Run after editing lessons.txt, themes.json or top-verbs.txt, or adding words:  python3 build_priority.py
 """
 import json
 import re
@@ -44,7 +45,10 @@ THEMES = [
     ("feelings", "Feelings and opinions"), ("clothes", "Clothes"),
     ("leisure", "Free time and culture"), ("travel", "Travel and the world"),
     ("talk", "Talking and media"), ("society", "News and society"),
-    ("actions", "Everyday actions"), ("describing", "Describing things"),
+    ("moving", "Verbs: coming, going and bringing"), ("giving", "Verbs: giving, taking and keeping"),
+    ("hands", "Verbs: doing things with your hands"), ("changing", "Verbs: starting, changing and stopping"),
+    ("helping", "Verbs: helping, allowing and preventing"), ("thinking", "Verbs: thinking and knowing"),
+    ("actions", "More everyday actions"), ("describing", "Describing things"),
 ]
 LESSONS_FROM = "2026-11-16"  # the first tutor lesson: everything added since is lesson material
 
@@ -128,6 +132,10 @@ def main():
                     lesson_of.setdefault(k, current)
     themes = json.loads((HERE / "themes.json").read_text()) if (HERE / "themes.json").exists() else {}
 
+    verbs = [v.strip() for v in (HERE / "top-verbs.txt").read_text().splitlines()
+             if v.strip() and not v.startswith("#")]
+    rank = {key(v): i for i, v in enumerate(verbs, 1)}
+
     vocab = json.loads((HERE / "vocab.json").read_text())["words"]
     pool = json.loads((HERE / "frequency-3000.json").read_text())["words"]
 
@@ -137,6 +145,8 @@ def main():
         if k in tiers:                  # a hand word wins over the list word it shadows
             continue
         tiers[k] = tier_for(w, lesson_keys)
+        if tiers[k] == 1 and k in rank and (w.get("pos") or "").startswith(("v", "aux")):
+            tiers[k] = 0.5
         wid = w.get("id", "")
         by_id = next((l for l, (a, b) in LESSON_IDS.items() if a <= wid <= b and len(wid) == len(a)), None)
         if k in QUESTIONS or w["fr"].lower() in QUESTIONS:
@@ -153,10 +163,10 @@ def main():
               + [{"slug": s, "title": t} for s, t in THEMES]
               + [{"slug": "misc", "title": "Miscellaneous"},
                  {"slug": "later", "title": "Phrases and small words, parked for later"}])
-    out = {"tiers": tiers, "groups": groups, "group": group}
+    out = {"tiers": tiers, "groups": groups, "group": group, "rank": rank}
     (HERE / "priority.json").write_text(json.dumps(out, ensure_ascii=False, sort_keys=True))
-    counts = [sum(1 for t in tiers.values() if t == n) for n in range(4)]
-    print("lesson %d · verbs and nouns %d · more %d · later %d" % tuple(counts))
+    counts = [sum(1 for t in tiers.values() if t == n) for n in (0, 0.5, 1, 2, 3)]
+    print("lesson %d · top verbs %d · other verbs and nouns %d · more %d · later %d" % tuple(counts))
     sizes = {g["slug"]: sum(1 for v in group.values() if v == g["slug"]) for g in groups}
     print("groups: " + ", ".join("%s %d" % (s, n) for s, n in sizes.items()))
 

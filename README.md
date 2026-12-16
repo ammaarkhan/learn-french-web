@@ -37,11 +37,12 @@ ladder, grades, gaps and retiring are specified in `../ladder.md` and not repeat
    shuffled and the two directions mix.
 
    **Priority** (his call, 2026-11-26). Every word has a tier in `priority.json`: 0 words from
-   the tutor's lessons, 1 verbs and nouns, 2 adjectives, numbers and meaningful adverbs, 3
-   phrases and small words (*en fait*, *pour*, *ce*). The queue runs tier 0, then 1, then 2,
+   the tutor's lessons, 0.5 the 300 most frequent verbs, most common first (`top-verbs.txt`, his call 2026-12-16), 1 other verbs and nouns, 2 adjectives, numbers and meaningful adverbs, 3
+   phrases and small words (*en fait*, *pour*, *ce*). The queue runs tier 0, 0.5, 1, then 2,
    shuffled only inside a tier, so stopping early skips the least useful cards. Tier 3 is
    parked: never queued, never added by Add 40 more; the home page counts what is parked. The
-   40-new cap fills by tier, new words before a word's english-to-french card. A word added
+   40-new cap fills by tier, new words before a word's english-to-french card, and the top verbs
+   before even the lesson words' english-to-french cards. A word added
    after the last build is tier 0 if hand-added, tier 1 if a list word.
 
 4. **A sitting.** A missed card is asked again before the sitting ends; that replay changes
@@ -63,12 +64,14 @@ ladder, grades, gaps and retiring are specified in `../ladder.md` and not repeat
    indent in all three writers (`app.js`, `mark_known.py`, `pull_forward.py`) together.
 
 6. **The Words page** (2026-11-26). Every word in one group, closed until tapped: one group
-   per tutor lesson (the `# LNN · Title` blocks of `lessons.txt`), Asking questions, 17 topics
+   per tutor lesson (the `# LNN · Title` blocks of `lessons.txt`), Asking questions, 23 topics
    (People and family, Food and drink…), Miscellaneous, and last the parked phrases and small
    words. Each heading shows how many of its words he has met and a thin bar of where they sit
    on the ladder (known, then the ramp, then not yet met). Inside, met words first, then the
    rest dimmed. Groups come from `priority.json`; `build_priority.py` says which group wins
-   when a word fits several. Topics live in `themes.json`, sorted once on 2026-11-26.
+   when a word fits several. Topics live in `themes.json`, sorted once on 2026-11-26. Six of them are verb
+   groups by meaning (giving, taking and keeping; thinking and knowing…), split out of Everyday
+   actions on 2026-12-16 because grouping helps him learn them.
 
 7. **The home page.** *Sources*: a Duolingo word counts as checked once answered; the 439
    seeded from the export (`src: "duolingo"`) arrived as met once, so those need a second
@@ -130,8 +133,9 @@ string from the change until it appears. Pages lags by a minute or so.
 | `frequency-3000.json` | The list: 2,997 lemmas with gloss, IPA and a sentence, in teaching order |
 | `add.py` | Adds a word, fills POS and IPA from `ipa.json.gz`, pushes |
 | `lessons.txt` | Words from each tutor lesson, by lesson. Moves existing cards to tier 0 and into that lesson's group; adds none |
+| `top-verbs.txt` | The 300 most frequent verbs in film speech, minus three vulgar ones, in order. Sets tier 0.5 |
 | `themes.json` | Topic of every word outside the lessons and the parked set. A word not in it shows under Miscellaneous |
-| `build_priority.py` | Writes `priority.json` (tiers and Words-page groups) from `lessons.txt`, `themes.json` and part of speech. Overrides at its top |
+| `build_priority.py` | Writes `priority.json` (tiers and Words-page groups) from `lessons.txt`, `top-verbs.txt`, `themes.json` and part of speech. Overrides at its top |
 | `curriculum.py`, `build_order.py` | The 34 situations and the teaching order |
 | `build_pool.py`, `fill_sentences.py` | Build the list; attach sentences to hand words |
 

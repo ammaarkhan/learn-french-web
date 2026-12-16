@@ -74,6 +74,7 @@ const state = {
   tiers: {}, // dedupe key -> tier, from priority.json
   groups: [], // [{slug, title}] in page order, from priority.json
   groupOf: {}, // dedupe key -> group slug
+  rank: {}, // dedupe key -> place in the 300 most frequent verbs, from priority.json
   openGroups: new Set(), // groups expanded on the Words page
   token: localStorage.getItem(LS.token) || "",
   prog: null, // { data, sha, dirty }
@@ -451,12 +452,13 @@ function activeIds() {
   return out;
 }
 
-/* Priority (Ammaar's call, 2026-11-26): words from the tutor's lessons first, then verbs and
+/* Priority (Ammaar's call, 2026-11-26): words from the tutor's lessons first, then the 300 most
+   frequent verbs, most common first (2026-12-16), then other verbs and
    nouns, then adjectives and the like. Phrases and small words (en fait, pour, ce) are parked:
    off the queue until he wants them back. Tiers come from priority.json, built by
    build_priority.py from lessons.txt and each word's part of speech. A word added since the
    last build counts as a lesson word if it is hand-added, core if it is a list word. */
-const TIER = { lesson: 0, core: 1, more: 2, later: 3 };
+const TIER = { lesson: 0, verbs: 0.5, core: 1, more: 2, later: 3 };
 function tierOf(id) {
   const w = wordOf(id);
   if (!w) return TIER.core;
@@ -465,7 +467,11 @@ function tierOf(id) {
   return w.id.startsWith("f-") ? TIER.core : TIER.lesson;
 }
 const isParked = (id) => tierOf(id) === TIER.later;
-const byTier = (ids) => ids.slice().sort((a, b) => tierOf(a) - tierOf(b)); // stable
+function rankOf(id) {
+  const w = wordOf(id);
+  return (tierOf(id) === TIER.verbs && w && state.rank[dedupeKey(w.fr)]) || 0;
+}
+const byTier = (ids) => ids.slice().sort((a, b) => tierOf(a) - tierOf(b) || rankOf(a) - rankOf(b)); // stable
 
 function dueIds() {
   const t = todayISO();
@@ -624,10 +630,12 @@ const isFresh = (id) => card(id).reps === 0;
 function todaysQueue() {
   const due = byTier(dueIds());
   /* New words before the english-to-french card of a word already known one way, so a
-     lesson's new words are not crowded out of the cap. */
+     lesson's new words are not crowded out of the cap. The top verbs count as new words here:
+     they come before the english-to-french cards of lesson words too (2026-12-16). */
+  const lane = (id) => (id[0] === "r" && tierOf(id) <= TIER.verbs ? -1 : tierOf(id));
   const fresh = due
     .filter((id) => isFresh(id) && !invited(id))
-    .sort((a, b) => tierOf(a) - tierOf(b) || (a[0] === "r" ? 0 : 1) - (b[0] === "r" ? 0 : 1))
+    .sort((a, b) => lane(a) - lane(b) || (a[0] === "r" ? 0 : 1) - (b[0] === "r" ? 0 : 1))
     .slice(0, newPerSession());
   return due.filter((id) => !isFresh(id) || invited(id)).concat(fresh);
 }
@@ -676,7 +684,7 @@ function buildQueue() {
   const ids = todaysQueue();
   if (!anyMature()) return ids;
   const out = [];
-  for (const t of [TIER.lesson, TIER.core, TIER.more]) out.push(...shuffle(ids.filter((id) => tierOf(id) === t)));
+  for (const t of [TIER.lesson, TIER.verbs, TIER.core, TIER.more]) out.push(...shuffle(ids.filter((id) => tierOf(id) === t)));
   return out;
 }
 
@@ -1443,6 +1451,7 @@ document.addEventListener("keydown", (e) => {
     state.tiers = pr.tiers || {};
     state.groups = pr.groups || [];
     state.groupOf = pr.group || {};
+    state.rank = pr.rank || {};
   } catch (e) {
     /* no priority file: every word in play, as before */
   }
