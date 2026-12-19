@@ -636,6 +636,15 @@ a:focus-visible {
 @media (max-width: 30rem) {
   .grades { grid-template-columns: repeat(2, 1fr); }
   .page { padding-top: 2.2rem; }
+  /* A long label drops under the word instead of pushing the page sideways. */
+  .row { flex-wrap: wrap; row-gap: 0.3rem; }
+  .row-main { flex: 1 1 11rem; min-width: 0; overflow-wrap: anywhere; }
+  .row-side { margin-left: auto; flex-shrink: 1; }
+}
+
+@media (max-width: 22rem) {
+  .masthead { padding-inline: 1rem; gap: 0.8rem; }
+  .tabs { gap: 0.7rem; }
 }
 
 /* ---------- charts ---------- */
