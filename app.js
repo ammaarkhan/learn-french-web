@@ -92,8 +92,9 @@ const todayISO = () => iso(new Date());
 const stamp = () => new Date().toISOString();
 
 function addDays(d, n) {
+  /* UTC like every day key: local arithmetic lands a day off around a clock change. */
   const x = new Date(d);
-  x.setDate(x.getDate() + n);
+  x.setUTCDate(x.getUTCDate() + n);
   return x;
 }
 
@@ -139,7 +140,9 @@ function saveProgLocal() {
 }
 
 /* Every mutation goes through here: persist locally at once, then push when the dust settles. */
+let edits = 0; // counts saves, so a push can tell whether anything changed while it was in flight
 function save() {
+  edits += 1;
   state.prog.dirty = true;
   saveProgLocal();
   if (!LOCAL) schedulePush();
@@ -159,16 +162,26 @@ function b64encode(t) {
 const b64decode = (t) =>
   new TextDecoder().decode(Uint8Array.from(atob(t.replace(/\n/g, "")), (c) => c.charCodeAt(0)));
 
+/* A request that never answers must not hold up the ones behind it. */
+const timeout = () => (window.AbortSignal && AbortSignal.timeout ? AbortSignal.timeout(30000) : undefined);
+
+function httpError(what, res) {
+  const err = new Error(`${what} ${res.status}`);
+  err.status = res.status;
+  /* GitHub says 403 both for a bad key and for "slow down". Only the first is the key's fault. */
+  err.limited =
+    res.status === 429 ||
+    (res.status === 403 && (!!res.headers.get("retry-after") || res.headers.get("x-ratelimit-remaining") === "0"));
+  return err;
+}
+
 async function ghGet(file) {
   const res = await fetch(`${API}/${file}`, {
+    signal: timeout(),
     headers: { Authorization: `Bearer ${state.token}`, Accept: "application/vnd.github+json" },
     cache: "no-store",
   });
-  if (!res.ok) {
-    const err = new Error(`GET ${file} ${res.status}`);
-    err.status = res.status;
-    throw err;
-  }
+  if (!res.ok) throw httpError(`GET ${file}`, res);
   const j = await res.json();
   return { data: JSON.parse(b64decode(j.content)), sha: j.sha };
 }
@@ -178,14 +191,11 @@ async function ghPut(file, data, sha, message) {
   if (sha) body.sha = sha;
   const res = await fetch(`${API}/${file}`, {
     method: "PUT",
+    signal: timeout(),
     headers: { Authorization: `Bearer ${state.token}`, Accept: "application/vnd.github+json" },
     body: JSON.stringify(body),
   });
-  if (!res.ok) {
-    const err = new Error(`PUT ${file} ${res.status}`);
-    err.status = res.status;
-    throw err;
-  }
+  if (!res.ok) throw httpError(`PUT ${file}`, res);
   return (await res.json()).content.sha;
 }
 
@@ -237,7 +247,18 @@ function mergeProgress(a, b) {
   return out;
 }
 
-async function refreshRemote() {
+/* Reads and writes take turns. Overlapping, a read that left before a save came back after it
+   and put the old cards on screen again (2026-12-19). */
+let turn = Promise.resolve();
+const inTurn = (job) => (turn = turn.then(job, job));
+const refreshRemote = () => inTurn(pullRemote);
+const pushProgress = () => inTurn(pushNow);
+
+const RETRY_MS = 20000;
+let refreshTimer = null;
+
+async function pullRemote() {
+  clearTimeout(refreshTimer);
   if (LOCAL || !state.token) return;
   setSync("syncing");
   try {
@@ -258,9 +279,10 @@ async function refreshRemote() {
       state.words = state.words.slice(0, state.own);   // must land before intake reads it
       state.words = state.words.concat(intake(state.rawPool));
     }
+    trimSession();
     render();
   } catch (e) {
-    if (e.status === 401 || e.status === 403) {
+    if ((e.status === 401 || e.status === 403) && !e.limited) {
       setSync("error");
       state.token = "";
       localStorage.removeItem(LS.token);
@@ -277,6 +299,7 @@ async function refreshRemote() {
       render();
     } else {
       setSync("offline");
+      refreshTimer = setTimeout(refreshRemote, RETRY_MS);
     }
   }
 }
@@ -293,57 +316,51 @@ const repaintIfIdle = () => {
   if (!state.session || state.session.finished) render();
 };
 
-async function pushProgress() {
+async function pushNow() {
   if (LOCAL || !state.token || !state.prog || !state.prog.dirty) return;
+  clearTimeout(pushTimer);
   setSync("syncing");
-  const wasSaved = state.prog.data.updatedAt;
-  try {
+  let wasSaved = state.prog.data.updatedAt;
+  const put = async () => {
+    const sent = edits;
     state.prog.data.updatedAt = stamp();
-    const sha = await ghPut("progress.json", state.prog.data, state.prog.sha, `progress · ${stamp()}`);
-    state.prog.sha = sha;
-    state.prog.dirty = false;
+    state.prog.sha = await ghPut("progress.json", state.prog.data, state.prog.sha, `progress · ${stamp()}`);
+    /* An answer given while this was in flight is not in it: stay dirty, its own push is coming. */
+    state.prog.dirty = edits !== sent;
+  };
+  try {
+    try {
+      await put();
+    } catch (e) {
+      if (e.status !== 409 && e.status !== 422) throw e;
+      /* Another device saved first: take its cards in, then save both. */
+      const remote = await ghGet("progress.json");
+      state.prog.data.updatedAt = wasSaved;
+      state.prog.data = mergeProgress(state.prog.data, remote.data);
+      state.prog.sha = remote.sha;
+      wasSaved = state.prog.data.updatedAt;
+      if (trimSession()) render();
+      await put();
+    }
     saveProgLocal();
-    setSync("idle");
+    if (state.prog.dirty) schedulePush();
+    else setSync("idle");
     state.writeError = null;
     repaintIfIdle();
   } catch (e) {
     /* Not saved, so the save time must not say otherwise. */
     state.prog.data.updatedAt = wasSaved;
-    if (e.status === 409 || e.status === 422) {
-      try {
-        const remote = await ghGet("progress.json");
-        state.prog.data = mergeProgress(state.prog.data, remote.data);
-        state.prog.sha = remote.sha;
-        state.prog.data.updatedAt = stamp();
-        state.prog.sha = await ghPut(
-          "progress.json",
-          state.prog.data,
-          state.prog.sha,
-          `progress merge · ${stamp()}`
-        );
-        state.prog.dirty = false;
-        saveProgLocal();
-        setSync("idle");
-        state.writeError = null;
-        repaintIfIdle();
-      } catch (e2) {
-        state.prog.data.updatedAt = wasSaved;
-        setSync("error");
-        failWrite(e2);
-      }
-    } else if (e.status === 401 || e.status === 403 || e.status === 404) {
-      /* Never treat this as offline. Offline retries forever, looks fine, and silently keeps
-         every review in this one browser. */
-      setSync("error");
-      failWrite(e);
-    } else if (e.status === undefined && !(e instanceof TypeError)) {
-      /* Not an HTTP answer and not the network: the app itself threw before or during the
-         request. Retrying will not help, so say so instead of looking offline. */
+    saveProgLocal();
+    const refused = !e.limited && [401, 403, 404, 422].includes(e.status);
+    const network = e instanceof TypeError || e.name === "TimeoutError" || e.name === "AbortError";
+    if (refused || (e.status === undefined && !network)) {
+      /* Never treat these as offline. Offline retries forever, looks fine, and silently keeps
+         every review in this one browser. Either the key was refused, or the app itself threw. */
       setSync("error");
       failWrite(e);
     } else {
       setSync("offline");
-      setTimeout(schedulePush, 20000);
+      schedulePush(RETRY_MS);
     }
   }
 }
@@ -752,6 +769,23 @@ function advance() {
   if (s.queue.length) s.queue.shift();
   else s.requeue.shift();
   state.reveal = false;
+}
+
+/* Progress from another device landed while a sitting was open: drop the cards it has already
+   answered, so a tab left open does not ask them again and overwrite the newer answer.
+   Returns true if the sitting changed. */
+function trimSession() {
+  const s = state.session;
+  if (!s || s.finished || s.practice) return false;
+  const was = currentId();
+  const size = s.queue.length + s.requeue.length;
+  const t = todayISO();
+  const missed = new Set(missedIds());
+  s.queue = s.queue.filter((id) => wordOf(id) && !isKnown(id) && (missed.has(id) || card(id).due <= t));
+  s.requeue = s.requeue.filter((id) => missed.has(id));
+  if (currentId() !== was) state.reveal = false;
+  if (!currentId()) state.session = s.done ? { ...s, finished: true } : null;
+  return s.queue.length + s.requeue.length !== size;
 }
 
 /* Is the card on screen a replay of a miss? Either the sitting is down to its requeue, or the
@@ -1508,7 +1542,9 @@ document.addEventListener("keydown", (e) => {
 
   // another device may have reviewed since this tab was opened
   document.addEventListener("visibilitychange", () => {
-    if (!document.hidden && !state.session) refreshRemote();
+    if (!document.hidden) return refreshRemote();
+    /* Going away: the debounce timer may never fire on a locked phone, so save now. */
+    if (state.prog && state.prog.dirty) pushProgress();
   });
   window.addEventListener("beforeunload", () => {
     if (state.prog && state.prog.dirty) pushProgress();
