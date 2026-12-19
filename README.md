@@ -20,14 +20,20 @@ ladder, grades, gaps and retiring are specified in `../ladder.md` and not repeat
    on a drip of 40 a day since 2026-08-25, in the file's order.
    The drip is a function of the date, not a stored counter, so every device agrees. It stood
    still 2026-09-08 to 09-19, and had released the whole list by November, so in practice new
-   words now arrive only through the 40-new cap per sitting, in priority order (step 3).
+   words now arrive only through the 40-new cap per sitting, in priority order (step 3). It is a
+   ceiling: new words are mixed into their tier, so a sitting left early meets fewer, and an
+   english-to-french card shown for the first time uses a place too. 2026-11-26 to 12-19: 367 new
+   words met, 149 of them in December, nearly all lesson words. With every lesson word met, the
+   new ones are now the top verbs.
 
 2. **Cards.** One French→English card per word from the start. The English→French card appears
    when the first card reaches rung 3. A card that has never been answered is due today at rung 0.
    In `progress.json` a card is `r:<word id>` or `p:<word id>`; hand words are `w001`..., list
    words `f-<word>`. Each record holds rung, due, reps, lapses, streak, updatedAt, known.
 
-3. **The queue.** Every card whose due date is today or earlier (UTC), minus retired words.
+3. **The queue.** First, every card missed in an earlier sitting and not answered since, due or
+   not, the latest day's misses first (his call, 2026-12-19; step 4). Then every card whose due
+   date is today or earlier (UTC), minus retired words.
    Reviews are never capped. Cards never answered before are capped at 40 per sitting, and at
    none until 2026-09-19, unless he asked for them with **Add 40 more**. That button on the
    home page pulls the next 40 cards resting at the one-day step forward to today, earliest
@@ -46,7 +52,9 @@ ladder, grades, gaps and retiring are specified in `../ladder.md` and not repeat
    after the last build is tier 0 if hand-added, tier 1 if a list word.
 
 4. **A sitting.** A missed card is asked again before the sitting ends; that replay changes
-   nothing on the ladder. Every grade saves to the browser at once and pushes 2.5 seconds
+   does not count towards closing the gap. Leave before the replay and the missed cards lead the
+   next sitting, on any device, until answered; the home page says how many. Nothing extra is
+   stored: a card is waiting when its newest gap is as late as its last answer. Every grade saves to the browser at once and pushes 2.5 seconds
    later. Each sitting is one entry in the session log, rewritten as it goes, so a sitting
    abandoned halfway still counts.
 

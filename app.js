@@ -605,6 +605,21 @@ function openGaps() {
   return [...rows.values()];
 }
 
+/* Missed, and not answered since: the sitting was left before the card came back round. Read
+   off the timestamps, nothing stored: grade() stamps the card and then the gap, and any later
+   answer moves the card's stamp past the gap's. So it holds across reloads and devices.
+   Latest day first, and inside a day the order the sitting would have replayed them in. */
+function missedIds() {
+  const last = new Map();
+  for (const g of P().gaps) if (g.at > (last.get(g.id) || "")) last.set(g.id, g.at);
+  return [...last.keys()]
+    .filter((id) => P().cards[id] && last.get(id) >= (card(id).updatedAt || "") && wordOf(id) && !isKnown(id) && !isParked(id))
+    .sort((a, b) => {
+      const x = last.get(a), y = last.get(b);
+      return y.slice(0, 10).localeCompare(x.slice(0, 10)) || x.localeCompare(y);
+    });
+}
+
 /* Closed gaps are history: kept ninety days, then dropped so the file stays small. */
 function pruneGaps() {
   const cutoff = iso(addDays(new Date(), -90));
@@ -628,7 +643,10 @@ const isFresh = (id) => card(id).reps === 0;
    how a ladder rots. New cards are capped, so the day's work stays finite no matter
    how far the intake has run ahead. Hand-collected words enter before pool words. */
 function todaysQueue() {
-  const due = byTier(dueIds());
+  /* Misses an earlier sitting never replayed lead the queue, due or not (2026-12-19). */
+  const missed = missedIds();
+  const again = new Set(missed);
+  const due = byTier(dueIds()).filter((id) => !again.has(id));
   /* New words before the english-to-french card of a word already known one way, so a
      lesson's new words are not crowded out of the cap. The top verbs count as new words here:
      they come before the english-to-french cards of lesson words too (2026-12-16). */
@@ -637,7 +655,7 @@ function todaysQueue() {
     .filter((id) => isFresh(id) && !invited(id))
     .sort((a, b) => lane(a) - lane(b) || (a[0] === "r" ? 0 : 1) - (b[0] === "r" ? 0 : 1))
     .slice(0, newPerSession());
-  return due.filter((id) => !isFresh(id) || invited(id)).concat(fresh);
+  return missed.concat(due.filter((id) => !isFresh(id) || invited(id)), fresh);
 }
 
 /* A never-shown card that already has a record was asked for with "Add more", so it goes
@@ -652,8 +670,9 @@ const ADD_MORE = 40;
 function addMore() {
   const t = todayISO();
   let left = ADD_MORE;
+  const again = new Set(missedIds()); // already at the front of the queue
   const early = activeIds()
-    .filter((id) => !isKnown(id) && !isParked(id) && !isFresh(id) && card(id).rung <= 1 && card(id).due > t)
+    .filter((id) => !again.has(id) && !isKnown(id) && !isParked(id) && !isFresh(id) && card(id).rung <= 1 && card(id).due > t)
     .sort((a, b) => tierOf(a) - tierOf(b) || card(a).due.localeCompare(card(b).due));
   for (const id of early.slice(0, left)) P().cards[id] = { ...card(id), due: t, updatedAt: stamp() };
   left -= Math.min(left, early.length);
@@ -679,12 +698,14 @@ function addMore() {
 /* Early stage keeps a fixed order and one card type; once any word has matured the
    queue mixes order and type. Volume, order, type: the three SIR variables. The shuffle stays
    inside each tier, so lesson words always come first and stopping early skips the least
-   useful cards. */
+   useful cards. Unreplayed misses go ahead of all of it, unshuffled. */
 function buildQueue() {
   const ids = todaysQueue();
   if (!anyMature()) return ids;
-  const out = [];
-  for (const t of [TIER.lesson, TIER.verbs, TIER.core, TIER.more]) out.push(...shuffle(ids.filter((id) => tierOf(id) === t)));
+  const again = new Set(missedIds());
+  const out = ids.filter((id) => again.has(id));
+  const rest = ids.filter((id) => !again.has(id));
+  for (const t of [TIER.lesson, TIER.verbs, TIER.core, TIER.more]) out.push(...shuffle(rest.filter((id) => tierOf(id) === t)));
   return out;
 }
 
@@ -728,7 +749,8 @@ function answered(g) {
   const s = state.session;
   const id = currentId();
   if (!id) return;
-  const onRequeue = !s.queue.length;
+  /* A miss carried over from an unfinished sitting is still a replay until its due date comes. */
+  const onRequeue = !s.queue.length || (card(id).due > todayISO() && missedIds().includes(id));
   if (!s.practice) grade(id, g, onRequeue);
   s.done += 1;
   const missed = g === "blank" || g === "struggled";
@@ -990,6 +1012,7 @@ function chartActivity() {
 
 function viewToday() {
   const due = todaysQueue().length;
+  const missed = missedIds().length;
   const open = openGaps().length;
   const live = state.session && !state.session.finished;
 
@@ -1026,7 +1049,9 @@ function viewToday() {
            </div>
            <p class="hint">Add more brings forward the next ${ADD_MORE} cards resting at one day, then words not shown yet.</p>`
     }
-    <p class="hint">Lesson words first, then verbs and nouns.${
+    <p class="hint">${
+      missed ? `${missed} missed ${missed === 1 ? "card" : "cards"} first, then lesson words` : "Lesson words first"
+    }, then verbs and nouns.${
       parkedDue() ? ` ${parkedDue()} cards of phrases and small words are parked for later.` : ""
     }</p>
 
