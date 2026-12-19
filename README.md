@@ -53,23 +53,26 @@ ladder, grades, gaps and retiring are specified in `../ladder.md` and not repeat
 
 4. **A sitting.** A missed card is asked again before the sitting ends; a pass on that
    replay is practice: rung and due date stay where the miss left them, and it does not count
-   towards closing the gap (his call, 2026-12-19). Missing it again is graded as a miss. Leave before the replay and the missed cards lead the
+   towards closing the gap (his call, 2026-12-19). Missing it again is graded as a miss and sends it
+   to the back of the replays, until it is passed. Leave before the replay and the missed cards lead the
    next sitting, on any device, until answered; the home page says how many. Nothing extra is
    stored: a card is waiting when its newest gap is as late as its last answer. Every grade saves to the browser at once and pushes 2.5 seconds
    later. Each sitting is one entry in the session log, rewritten as it goes, so a sitting
-   abandoned halfway still counts.
+   abandoned halfway still counts. Progress arriving from another device mid-sitting drops the
+   cards that device has already answered.
 
 5. **Sync.** Progress is `progress.json` in the private `learn-french-data` repo, read and
    written through the GitHub contents API with a fine-grained token (Contents: read and
    write) that each browser stores once. On open the browser shows its own copy, fetches the
    repo, and either merges and pushes (if it had unsaved work) or takes the repo copy. Merging
-   is per card by timestamp, gaps and sessions by id. Every push is a commit, so `git log` in
+   is per card by timestamp, gaps and sessions by id. Reads and writes take turns, an answer given
+   while a save is in flight goes out with the next one, and leaving the page saves at once. Every push is a commit, so `git log` in
    `data/` is the record of what reached the repo. On `localhost` nothing leaves the browser.
 
    The dot in the masthead: grey saved, pale violet syncing, hollow offline and retrying every
-   20 seconds, red not saving with the reason on the home page. While it is red or hollow,
+   20 seconds (also GitHub asking it to slow down), red not saving with the reason on the home page. While it is red or hollow,
    every review since lives in that browser only. The repo file is read whole, and the API
-   returns files up to 1 MB; it was 145 KB at 750 cards. When it nears the limit, drop the
+   returns files up to 1 MB; it was 288 KB at 1,331 cards (2026-12-19). When it nears the limit, drop the
    indent in all three writers (`app.js`, `mark_known.py`, `pull_forward.py`) together.
 
 6. **The Words page** (2026-11-26). Every word in one group, closed until tapped: one group
@@ -89,10 +92,11 @@ ladder, grades, gaps and retiring are specified in `../ladder.md` and not repeat
    answer. Own and list words count as met once answered at all. *Rung chart*:
    every answered card by its rung, rung 0 with 1d, retired words last. *Activity*: reps per
    UTC day from the session log, replays included. *Last saved*: the last push that landed,
-   from any device. *Open gaps*: gap words whose card has not passed twice since.
+   from any device. *Words unlocked both ways*: words whose first card has reached rung 3, so the
+   english-to-french card is in play. *Open gaps*: gap words whose card has not passed twice since.
 
-**"Why does it show N due?"** `python3 ../data/due.py` prints what the repo says is due today,
-by source and rung. A different number on screen means a device holds reviews the repo has not
+**"Why does it show N due?"** `python3 ../data/due.py` prints the number the home page should
+show, new words included, by source and rung. A different number on screen means a device holds reviews the repo has not
 seen: look at that device's dot.
 
 ## How to
@@ -103,8 +107,8 @@ seen: look at that device's dot.
     python3 add.py "la maison | n.f. | the house | note"
 
 Add only what he asks for. Nouns take `le`/`la`; a vowel-initial noun goes bare (`histoire`).
-Before adding, check `progress.json` for `r:f-<word>`: a list word he has already reviewed must
-not be hand-added, or its history is orphaned.
+A list word he has already reviewed must not be hand-added, or its history is orphaned: `add.py`
+checks `../data/progress.json` and refuses, so `git pull` in `data/` first.
 
 **Fix a gloss or sentence.** Edit `vocab.json`, or `frequency-3000.json` for an `f-` word. Tag a
 hand-written gloss `en_src: "hand"` and a hand-written sentence `ex.src: "hand"`. Commit, push.
