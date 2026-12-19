@@ -54,7 +54,9 @@ ladder, grades, gaps and retiring are specified in `../ladder.md` and not repeat
 4. **A sitting.** A missed card is asked again before the sitting ends; a pass on that
    replay is practice: rung and due date stay where the miss left them, and it does not count
    towards closing the gap (his call, 2026-12-19). Missing it again is graded as a miss and sends it
-   to the back of the replays, until it is passed. Leave before the replay and the missed cards lead the
+   to the back of the replays, until it is passed. Once 25 cards are
+   waiting (`REPLAY_AT`), they are replayed mid-sitting, ahead of the rest, with a message before
+   and a Keep going / Stop here after (his call, 2026-12-19). Leave before the replay and the missed cards lead the
    next sitting, on any device, until answered; the home page says how many. Nothing extra is
    stored: a card is waiting when its newest gap is as late as its last answer. Every grade saves to the browser at once and pushes 2.5 seconds
    later. Each sitting is one entry in the session log, rewritten as it goes, so a sitting

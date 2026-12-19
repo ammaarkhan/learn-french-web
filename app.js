@@ -257,6 +257,29 @@ const pushProgress = () => inTurn(pushNow);
 const RETRY_MS = 20000;
 let refreshTimer = null;
 
+/* One-time repair. Until v43 a pass on a replay moved the card up, so a word missed and then got
+   minutes later could rest up to 40 days. Those words were then missed 42% of the time, against
+   10% for words that climbed on scheduled reviews (measured 2026-12-19). This puts them back on
+   the rung the miss left them and makes them due. A card it has touched, or that has been
+   answered since, no longer matches. Runs only on a fresh copy from the repo. */
+const CLIMB_FIXED_AT = "2026-12-19T13:20:00Z"; // v43 live
+function undoReplayClimbs() {
+  const lastMiss = new Map();
+  for (const g of P().gaps) if (g.at > (lastMiss.get(g.id) || "")) lastMiss.set(g.id, g.at);
+  const t = todayISO();
+  let n = 0;
+  for (const [id, c] of Object.entries(P().cards)) {
+    const climbed =
+      !c.known && c.streak === 0 && c.lapses > 0 && c.rung >= 2 &&
+      c.updatedAt < CLIMB_FIXED_AT && (lastMiss.get(id) || "") < c.updatedAt;
+    if (!climbed) continue;
+    P().cards[id] = { ...c, rung: c.rung >= 4 ? 3 : c.rung - 1, due: c.due < t ? c.due : t, updatedAt: stamp() };
+    n += 1;
+  }
+  if (n) save();
+  return n;
+}
+
 async function pullRemote() {
   clearTimeout(refreshTimer);
   if (LOCAL || !state.token) return;
@@ -272,6 +295,7 @@ async function pullRemote() {
       saveProgLocal();
       setSync("idle");
     }
+    undoReplayClimbs();
     /* Remote progress can name words this device had not promoted yet. Re-run
        promotion against the merged cards before painting, or they stay invisible
        until the next reload. */
@@ -735,11 +759,27 @@ function buildQueue() {
   return out;
 }
 
+/* Misses do not wait for the end of a long sitting. Once this many are requeued they are
+   replayed there and then, ahead of the rest, and the sitting picks up where it was
+   (Ammaar's call, 2026-12-19). `round` is how many of that batch are left; a card missed again
+   inside the round joins the back of the requeue, for the next round or the end. */
+const REPLAY_AT = 25;
+
+/* Drop cards from the requeue without losing count of the round in progress. */
+function keepRequeue(keep) {
+  const s = state.session;
+  s.round = s.requeue.slice(0, s.round).filter(keep).length;
+  s.requeue = s.requeue.filter(keep);
+}
+
 function startSession(queue = buildQueue(), practice = false) {
   if (!queue.length) return;
   state.session = {
     queue,
     requeue: [],
+    round: 0,
+    notice: null, // "replay" before a round, "back" after it
+    replayed: 0,
     total: queue.length,
     done: 0,
     gaps: 0,
@@ -761,12 +801,15 @@ function startPractice() {
 function currentId() {
   const s = state.session;
   if (!s) return null;
-  return s.queue[0] || s.requeue[0] || null;
+  return (s.round ? null : s.queue[0]) || s.requeue[0] || null;
 }
 
 function advance() {
   const s = state.session;
-  if (s.queue.length) s.queue.shift();
+  if (s.round) {
+    s.requeue.shift();
+    s.round -= 1;
+  } else if (s.queue.length) s.queue.shift();
   else s.requeue.shift();
   state.reveal = false;
 }
@@ -782,7 +825,8 @@ function trimSession() {
   const t = todayISO();
   const missed = new Set(missedIds());
   s.queue = s.queue.filter((id) => wordOf(id) && !isKnown(id) && (missed.has(id) || card(id).due <= t));
-  s.requeue = s.requeue.filter((id) => missed.has(id));
+  keepRequeue((id) => missed.has(id));
+  if (!s.round && s.notice === "replay") s.notice = null;
   if (currentId() !== was) state.reveal = false;
   if (!currentId()) state.session = s.done ? { ...s, finished: true } : null;
   return s.queue.length + s.requeue.length !== size;
@@ -792,7 +836,7 @@ function trimSession() {
    miss was carried over from an unfinished sitting and its due date has not come yet. */
 function onReplay() {
   const id = currentId();
-  return !state.session.queue.length || (card(id).due > todayISO() && missedIds().includes(id));
+  return state.session.round > 0 || !state.session.queue.length || (card(id).due > todayISO() && missedIds().includes(id));
 }
 
 function answered(g) {
@@ -800,6 +844,7 @@ function answered(g) {
   const id = currentId();
   if (!id) return;
   const replay = onReplay();
+  const inRound = s.round > 0;
   if (!s.practice) grade(id, g, replay);
   s.done += 1;
   const missed = isMiss(g);
@@ -811,6 +856,12 @@ function answered(g) {
      until it is passed. Off the front first: a card missed on its replay used to be dropped. */
   advance();
   if (missed && !s.requeue.includes(id)) s.requeue.push(id);
+  if (inRound) {
+    if (!s.round && s.queue.length) s.notice = "back";
+  } else if (missed && s.queue.length && s.requeue.length >= REPLAY_AT) {
+    s.round = s.replayed = s.requeue.length;
+    s.notice = "replay";
+  }
   if (!currentId()) return endSession();
   render();
 }
@@ -825,7 +876,9 @@ function retired() {
   markKnown(wid);
   const gone = (x) => parseId(x).wid === wid;
   s.queue = s.queue.filter((x) => !gone(x));
-  s.requeue = s.requeue.filter((x) => !gone(x));
+  const inRound = s.round > 0;
+  keepRequeue((x) => !gone(x));
+  if (inRound && !s.round && s.queue.length) s.notice = "back";
   s.total = Math.max(s.done, s.total - 1);
   state.reveal = false;
   if (!currentId()) return endSession();
@@ -1169,6 +1222,26 @@ function viewReview() {
     </div>`;
   }
 
+  if (s.notice === "replay") {
+    return `<div class="page">
+      <h1 class="page-title">${s.round} missed words are waiting</h1>
+      <p class="lede">They come now, ahead of the other cards, while you still remember seeing them.
+        After that the review picks up where it was.</p>
+      <button class="start" data-ok>Replay the ${s.round}</button>
+      <p class="hint">${s.queue.length} ${s.queue.length === 1 ? "card" : "cards"} left after these.</p>
+    </div>`;
+  }
+  if (s.notice === "back") {
+    const again = s.requeue.length;
+    return `<div class="page">
+      <h1 class="page-title">Replay done</h1>
+      <p class="lede">${s.replayed} replayed${again ? `, ${again} missed again and coming back later` : ""}.
+        ${s.queue.length} ${s.queue.length === 1 ? "card" : "cards"} left in this review.</p>
+      <button class="start" data-ok>Keep going</button>
+      <button class="start ghost" data-go="today">Stop here</button>
+    </div>`;
+  }
+
   const id = currentId();
   const w = wordOf(id);
   const { dir } = parseId(id);
@@ -1232,7 +1305,9 @@ function viewReview() {
   return `<div class="review">
     <div class="progress">
       ${ladderHTML(c.rung)}
-      <span class="meta">${left} left${s.requeue.length ? ` · ${s.requeue.length} requeued` : ""}</span>
+      <span class="meta">${
+        s.round ? `replay · ${s.round} to go` : `${left} left${s.requeue.length ? ` · ${s.requeue.length} requeued` : ""}`
+      }</span>
     </div>
     <div class="entry">
       <p class="direction">${label}</p>
@@ -1443,6 +1518,12 @@ document.addEventListener("mouseout", (e) => {
   }
 });
 
+function dismissNotice() {
+  state.session.notice = null;
+  state.reveal = false;
+  render();
+}
+
 /* Reveal is the moment the french is settled, so it is the moment to hear it.
    It always runs off a tap or a keypress, which is what iOS requires before it
    will let a page speak at all. */
@@ -1455,7 +1536,7 @@ function reveal() {
 // ---------- events ----------
 
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-go], [data-start], [data-more], [data-practice], [data-reveal], [data-grade], [data-retire], [data-say], [data-mute], [data-group]");
+  const t = e.target.closest("[data-go], [data-start], [data-more], [data-practice], [data-reveal], [data-grade], [data-retire], [data-ok], [data-say], [data-mute], [data-group]");
   if (!t) return;
   e.preventDefault();
   if (t.dataset.say !== undefined) return speak(sayable(wordOf(currentId())));
@@ -1470,6 +1551,7 @@ document.addEventListener("click", (e) => {
     state.openGroups.has(g) ? state.openGroups.delete(g) : state.openGroups.add(g);
     return render();
   }
+  if (t.dataset.ok !== undefined) return dismissNotice();
   if (t.dataset.start !== undefined) return startSession();
   if (t.dataset.more !== undefined) return addMore();
   if (t.dataset.practice !== undefined) return startPractice();
@@ -1483,9 +1565,11 @@ document.addEventListener("keydown", (e) => {
   if (e.metaKey || e.ctrlKey || e.altKey) return; // Cmd+1 switches tabs, it does not grade
   if (e.key === " " || e.key === "Enter") {
     e.preventDefault();
-    if (!state.reveal) reveal();
+    if (state.session.notice) dismissNotice();
+    else if (!state.reveal) reveal();
     return;
   }
+  if (state.session.notice) return;
   if (state.reveal && ["1", "2", "3", "4"].includes(e.key)) {
     e.preventDefault();
     answered(GRADES[Number(e.key) - 1].key);
