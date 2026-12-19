@@ -23,6 +23,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 VOCAB = HERE / "vocab.json"
 IPA = HERE / "ipa.json.gz"
+PROGRESS = HERE.parent / "data" / "progress.json"
 
 _ipa_cache = None
 
@@ -47,7 +48,7 @@ def lookup(fr):
     if not IPA.exists():
         return "", ""
     # "le chien" is the documented way to add a noun, so look past the article
-    bare = re.sub(r"^(le|la|les|un|une|du|de la|l'|de l')\s*", "", fr.strip(), flags=re.I)
+    bare = re.sub(r"^((le|la|les|un|une|du|de la)\s+|de l'|l')", "", fr.strip(), flags=re.I)
     if " " in bare:
         return "", ""
     if _ipa_cache is None:
@@ -73,6 +74,15 @@ def push(added):
             return False
     print(f"  ↑ pushed: {message}")
     return True
+
+
+def reviewed():
+    """Dedupe keys of list words he has already answered. A hand card for one of these would
+    shadow the list card and orphan its history (it happened to ville and pays)."""
+    if not PROGRESS.exists():
+        return set()
+    cards = json.loads(PROGRESS.read_text())["cards"]
+    return {dedupe_key(i[4:]) for i, c in cards.items() if i.startswith("r:f-") and c.get("reps")}
 
 
 def parse(raw):
@@ -108,10 +118,14 @@ def main(argv):
     today = date.today().isoformat()
 
     added, skipped = [], []
+    on_list = reviewed()
     for raw in argv:
         entry = parse(raw)
         if dedupe_key(entry["fr"]) in existing:
             skipped.append(entry["fr"])
+            continue
+        if dedupe_key(entry["fr"]) in on_list:
+            print(f"  ! not added, he already reviews the list card: {entry['fr']}")
             continue
         ipa, pos = lookup(entry["fr"])
         entry["ipa"] = ipa
