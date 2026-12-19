@@ -51,7 +51,7 @@ ladder, grades, gaps and retiring are specified in `../ladder.md` and not repeat
    before even the lesson words' english-to-french cards. A word added
    after the last build is tier 0 if hand-added, tier 1 if a list word.
 
-4. **A sitting.** A missed card is asked again before the sitting ends; that replay changes
+4. **A sitting.** A missed card is asked again before the sitting ends; a pass on that replay moves it up a rung but
    does not count towards closing the gap. Leave before the replay and the missed cards lead the
    next sitting, on any device, until answered; the home page says how many. Nothing extra is
    stored: a card is waiting when its newest gap is as late as its last answer. Every grade saves to the browser at once and pushes 2.5 seconds
