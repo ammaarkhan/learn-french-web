@@ -626,7 +626,7 @@ function openGaps() {
     if (!gapOpen(g) || !wordOf(g.id)) continue;
     const r = rows.get(g.id);
     if (r) r.n += 1;
-    else rows.set(g.id, { ...g, n: 1 });
+    else rows.set(g.id, { ...g, fr: wordOf(g.id).fr, en: wordOf(g.id).en, n: 1 }); // today's gloss, not the one stored with the miss
   }
   return [...rows.values()];
 }
@@ -799,23 +799,18 @@ function answered(g) {
   const s = state.session;
   const id = currentId();
   if (!id) return;
-  if (!s.practice) grade(id, g, onReplay());
+  const replay = onReplay();
+  if (!s.practice) grade(id, g, replay);
   s.done += 1;
   const missed = isMiss(g);
   if (missed) s.gaps += 1;
+  else if (!replay) s.climbed = true;
   if (!s.practice) logSession();
 
-  // gap-filling loop: a miss comes back before the session closes
-  if (missed) {
-    if (!s.requeue.includes(id)) s.requeue.push(id);
-    if (s.queue.length) {
-      s.queue.shift();
-      state.reveal = false;
-      render();
-      return;
-    }
-  }
+  /* Gap-filling loop: a miss goes to the back of the replays, and the session does not close
+     until it is passed. Off the front first: a card missed on its replay used to be dropped. */
   advance();
+  if (missed && !s.requeue.includes(id)) s.requeue.push(id);
   if (!currentId()) return endSession();
   render();
 }
@@ -854,7 +849,7 @@ function logSession() {
 
 function endSession() {
   const s = state.session;
-  if (!s.practice) logSession();
+  if (!s.practice && s.done) logSession();
   state.session = { ...s, finished: true };
   render();
 }
@@ -964,7 +959,7 @@ function chartSources() {
   return `<div class="chart-block">
     <div class="chart-head">
       <h2 class="chart-title">Where your words come from</h2>
-      <span class="meta">${newPaused() ? "duolingo first" : `${INTAKE_PER_DAY} new a day`}</span>
+      <span class="meta">${newPaused() ? "duolingo first" : `up to ${NEW_PER_SESSION} new a sitting`}</span>
     </div>
     <div class="sources">${rows}</div>
   </div>`;
@@ -1078,7 +1073,7 @@ function viewToday() {
   return `<div class="page">
     <div class="chart-head" style="padding-bottom:0">
       <p class="meta">${esc(new Date().toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" }))}</p>
-      <p class="deadline">${daysLeft} days to NCLC 7</p>
+      <p class="deadline">${daysLeft} ${daysLeft === 1 ? "day" : "days"} to NCLC 7</p>
     </div>
     <div class="count">
       <span class="count-n">${due}</span>
@@ -1114,7 +1109,7 @@ function viewToday() {
       </div>
       <div>
         <div class="stat-n is-deep">${mature}</div>
-        <div class="stat-l meta">${mature === 1 ? "word tested both ways" : "words tested both ways"}</div>
+        <div class="stat-l meta">${mature === 1 ? "word unlocked both ways" : "words unlocked both ways"}</div>
       </div>
       <div>
         <div class="stat-n${open ? " is-gap" : ""}">${open}</div>
@@ -1160,7 +1155,9 @@ function viewReview() {
       <p class="lede">${
         s.gaps
           ? "Every gap came back before the session closed. They are logged under gaps."
-          : "Nothing missed. Those cards moved up the ladder."
+          : s.climbed
+          ? "Nothing missed. Those cards moved up the ladder."
+          : "Nothing missed."
       }</p>
       ${
         more
@@ -1483,6 +1480,7 @@ document.addEventListener("click", (e) => {
 
 document.addEventListener("keydown", (e) => {
   if (state.view !== "review" || !state.session || state.session.finished) return;
+  if (e.metaKey || e.ctrlKey || e.altKey) return; // Cmd+1 switches tabs, it does not grade
   if (e.key === " " || e.key === "Enter") {
     e.preventDefault();
     if (!state.reveal) reveal();
