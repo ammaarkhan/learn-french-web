@@ -1026,7 +1026,7 @@
     {
       "id": "w061",
       "fr": "maison",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "house",
       "note": "",
       "ipa": "/mɛzɔ̃/",
@@ -1121,7 +1121,7 @@
     {
       "id": "w067",
       "fr": "voiture",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "car",
       "note": "",
       "ipa": "/vwatyʁ/",
@@ -1425,7 +1425,7 @@
     {
       "id": "w084",
       "fr": "poche",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "pocket",
       "note": "",
       "ipa": "/pɔʃ/",
@@ -3023,7 +3023,7 @@
     {
       "id": "w187",
       "fr": "le plat",
-      "pos": "n.",
+      "pos": "n.m.",
       "en": "the dish",
       "note": "both the plate of food and the menu item; le plat principal = main course",
       "ipa": "/pla/",
@@ -4261,7 +4261,7 @@
     {
       "id": "w254",
       "fr": "arabe",
-      "pos": "n.",
+      "pos": "n.m.",
       "en": "Arabic",
       "note": "",
       "ipa": "/aʁab/",
@@ -4280,7 +4280,7 @@
     {
       "id": "w255",
       "fr": "livre",
-      "pos": "n.",
+      "pos": "n.m.",
       "en": "book",
       "note": "",
       "ipa": "/livʁ/",
@@ -4590,7 +4590,7 @@
       "id": "w271",
       "fr": "pressé",
       "pos": "adj.",
-      "en": "quick, eager, impatient; pressing, urgent",
+      "en": "in a hurry, rushed",
       "note": "",
       "ipa": "/pʁese/",
       "added": "2026-09-08",
@@ -4603,7 +4603,8 @@
         ],
         "src": "tatoeba"
       },
-      "src": "duolingo"
+      "src": "duolingo",
+      "en_src": "hand"
     },
     {
       "id": "w272",
@@ -5515,8 +5516,8 @@
     {
       "id": "w319",
       "fr": "chef",
-      "pos": "n.",
-      "en": "head; article, principal point",
+      "pos": "n.m.",
+      "en": "boss; head, chief",
       "note": "",
       "ipa": "/ʃɛf/",
       "added": "2026-09-08",
@@ -5529,7 +5530,8 @@
         ],
         "src": "hand"
       },
-      "src": "duolingo"
+      "src": "duolingo",
+      "en_src": "hand"
     },
     {
       "id": "w320",
@@ -6521,7 +6523,7 @@
     {
       "id": "w371",
       "fr": "part",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "share; portion, part, slice",
       "note": "",
       "ipa": "/paʁ/",
@@ -7276,7 +7278,7 @@
       "id": "w410",
       "fr": "génial",
       "pos": "adj.",
-      "en": "ingenious, characteristic of a genius",
+      "en": "great, brilliant",
       "note": "",
       "ipa": "/ʒenjal/",
       "added": "2026-09-08",
@@ -7289,7 +7291,8 @@
         ],
         "src": "hand"
       },
-      "src": "duolingo"
+      "src": "duolingo",
+      "en_src": "hand"
     },
     {
       "id": "w411",
@@ -7626,7 +7629,7 @@
       "id": "w428",
       "fr": "populaire",
       "pos": "adj.",
-      "en": "people's; of the people; working-class",
+      "en": "popular; working-class",
       "note": "",
       "ipa": "/popylɛʁ/",
       "added": "2026-09-08",
@@ -7639,7 +7642,8 @@
         ],
         "src": "hand"
       },
-      "src": "duolingo"
+      "src": "duolingo",
+      "en_src": "hand"
     },
     {
       "id": "w429",
@@ -9981,7 +9985,7 @@
     {
       "id": "w550",
       "fr": "aide",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "help, support; assist",
       "note": "",
       "ipa": "/ɛd/",

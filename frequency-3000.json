@@ -1177,7 +1177,7 @@
       "rank": 66,
       "fr": "marié",
       "pos": "n.m.",
-      "en": "groom",
+      "en": "married; groom",
       "ipa": "/maʁje/",
       "note": "",
       "situation": "introduce",
@@ -1189,7 +1189,8 @@
           22
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 67,
@@ -1709,7 +1710,7 @@
       "rank": 96,
       "fr": "cheveu",
       "pos": "n.m.",
-      "en": "a headhair",
+      "en": "hair (a single one)",
       "ipa": "/ʃəvø/",
       "note": "",
       "situation": "describe-people",
@@ -1721,7 +1722,8 @@
           16
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 97,
@@ -1924,7 +1926,7 @@
     {
       "rank": 108,
       "fr": "maison",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "house",
       "ipa": "/mɛzɔ̃/",
       "note": "",
@@ -1979,7 +1981,7 @@
       "rank": 111,
       "fr": "chambre",
       "pos": "n.f.",
-      "en": "a chamber in its various senses, including:; a room",
+      "en": "bedroom, room",
       "ipa": "/ʃɑ̃bʁ/",
       "note": "",
       "situation": "home",
@@ -1991,7 +1993,8 @@
           23
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 112,
@@ -2430,7 +2433,7 @@
       "rank": 136,
       "fr": "ranger",
       "pos": "v.",
-      "en": "to order, to arrange",
+      "en": "to tidy, to put away",
       "ipa": "/ʁɑ̃ʒe/",
       "note": "",
       "situation": "household",
@@ -2442,7 +2445,8 @@
           14
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 137,
@@ -3891,7 +3895,7 @@
       "rank": 217,
       "fr": "entrée",
       "pos": "n.f.",
-      "en": "entry, act of entering; entrance, way in",
+      "en": "starter (of a meal); entrance",
       "ipa": "/ɑ̃tʁe/",
       "note": "",
       "situation": "food-drink",
@@ -3903,7 +3907,8 @@
           30
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 218,
@@ -3998,7 +4003,7 @@
     {
       "rank": 223,
       "fr": "plat",
-      "pos": "n.",
+      "pos": "n.m.",
       "en": "a flat area of ground, a flat thing; dish or course",
       "ipa": "/pla/",
       "note": "",
@@ -4746,8 +4751,8 @@
     {
       "rank": 265,
       "fr": "chef",
-      "pos": "n.",
-      "en": "head; article, principal point",
+      "pos": "n.m.",
+      "en": "boss; head, chief",
       "ipa": "/ʃɛf/",
       "note": "",
       "situation": "work",
@@ -4759,7 +4764,8 @@
           18
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 266,
@@ -4836,7 +4842,7 @@
     {
       "rank": 270,
       "fr": "poste",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "post office; mail, postal service/system",
       "ipa": "/pɔst/",
       "note": "",
@@ -4926,7 +4932,7 @@
     {
       "rank": 275,
       "fr": "carrière",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "racecourse; career",
       "ipa": "/kaʁjɛʁ/",
       "note": "",
@@ -5702,7 +5708,7 @@
       "rank": 318,
       "fr": "nerveux",
       "pos": "adj.",
-      "en": "nerve; nervous; nervous, anxious",
+      "en": "nervous",
       "ipa": "/nɛʁvø/",
       "note": "",
       "situation": "feelings",
@@ -5714,7 +5720,8 @@
           15
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 319,
@@ -5812,7 +5819,7 @@
       "rank": 324,
       "fr": "raison",
       "pos": "n.f.",
-      "en": "reason; common difference",
+      "en": "reason; avoir raison = to be right",
       "ipa": "/ʁɛzɔ̃/",
       "note": "",
       "situation": "opinions",
@@ -5824,7 +5831,8 @@
           12
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 325,
@@ -6869,7 +6877,7 @@
     {
       "rank": 383,
       "fr": "gauche",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "the left, the left-hand side; the left",
       "ipa": "/ɡoʃ/",
       "note": "",
@@ -6905,7 +6913,7 @@
     {
       "rank": 385,
       "fr": "voiture",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "car",
       "ipa": "/vwatyʁ/",
       "note": "",
@@ -7805,7 +7813,7 @@
     {
       "rank": 435,
       "fr": "mode",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "fashion, trend",
       "ipa": "/mɔd/",
       "note": "",
@@ -8147,8 +8155,8 @@
     {
       "rank": 454,
       "fr": "main",
-      "pos": "n.",
-      "en": "hand; handball",
+      "pos": "n.f.",
+      "en": "hand",
       "ipa": "/mɛ̃/",
       "note": "",
       "situation": "body-health",
@@ -8160,13 +8168,14 @@
           18
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 455,
       "fr": "tête",
       "pos": "n.f.",
-      "en": "head; header",
+      "en": "head",
       "ipa": "/tɛt/",
       "note": "",
       "situation": "body-health",
@@ -8178,7 +8187,8 @@
           18
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 456,
@@ -8238,7 +8248,7 @@
       "rank": 459,
       "fr": "coeur",
       "pos": "n.m.",
-      "en": "heart; hearts",
+      "en": "heart",
       "ipa": "/kœʁ/",
       "note": "",
       "situation": "body-health",
@@ -8250,7 +8260,8 @@
           8
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 460,
@@ -8346,7 +8357,7 @@
       "rank": 465,
       "fr": "dos",
       "pos": "n.m.",
-      "en": "back; backstroke",
+      "en": "back",
       "ipa": "/do/",
       "note": "",
       "situation": "body-health",
@@ -8358,13 +8369,14 @@
           15
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 466,
       "fr": "peau",
       "pos": "n.f.",
-      "en": "skin of a person or animal; hide, fur",
+      "en": "skin",
       "ipa": "/po/",
       "note": "",
       "situation": "body-health",
@@ -8376,7 +8388,8 @@
           12
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 467,
@@ -8400,7 +8413,7 @@
       "rank": 468,
       "fr": "nez",
       "pos": "n.m.",
-      "en": "nose; someone who invents perfumes",
+      "en": "nose",
       "ipa": "/ne/",
       "note": "",
       "situation": "body-health",
@@ -8412,7 +8425,8 @@
           7
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 469,
@@ -8508,7 +8522,7 @@
       "rank": 474,
       "fr": "ventre",
       "pos": "n.m.",
-      "en": "belly; antinode",
+      "en": "belly, stomach",
       "ipa": "/vɑ̃tʁ/",
       "note": "",
       "situation": "body-health",
@@ -8520,7 +8534,8 @@
           18
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 475,
@@ -8670,7 +8685,7 @@
     {
       "rank": 483,
       "fr": "livre",
-      "pos": "n.",
+      "pos": "n.m.",
       "en": "book",
       "ipa": "/livʁ/",
       "note": "",
@@ -8706,7 +8721,7 @@
     {
       "rank": 485,
       "fr": "cours",
-      "pos": "n.",
+      "pos": "n.m.",
       "en": "class, course; stream of water",
       "ipa": "/kuʁ/",
       "note": "",
@@ -9174,7 +9189,7 @@
     {
       "rank": 511,
       "fr": "guide",
-      "pos": "n.",
+      "pos": "n.m.",
       "en": "guide person; guidebook, or set itinerary",
       "ipa": "/ɡid/",
       "note": "",
@@ -10039,7 +10054,7 @@
     {
       "rank": 559,
       "fr": "radio",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "radio, tuner; short for radiographie",
       "ipa": "/ʁadjo/",
       "note": "",
@@ -10257,7 +10272,7 @@
     {
       "rank": 571,
       "fr": "aide",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "help, support; assist",
       "ipa": "/ɛd/",
       "note": "",
@@ -10545,7 +10560,7 @@
     {
       "rank": 587,
       "fr": "politique",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "politics; policy",
       "ipa": "/politik/",
       "note": "",
@@ -10636,7 +10651,7 @@
       "rank": 592,
       "fr": "grève",
       "pos": "n.f.",
-      "en": "bank; shore, strand",
+      "en": "strike (stopping work)",
       "ipa": "/ɡʁɛv/",
       "note": "",
       "situation": "society",
@@ -10648,7 +10663,8 @@
           16
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 593,
@@ -11107,7 +11123,7 @@
       "rank": 618,
       "fr": "mort",
       "pos": "n.",
-      "en": "dead person",
+      "en": "dead; a dead person",
       "ipa": "/mɔʁ/",
       "note": "",
       "situation": null,
@@ -11119,7 +11135,8 @@
           22
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 619,
@@ -11270,7 +11287,7 @@
     {
       "rank": 627,
       "fr": "part",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "share; portion, part, slice",
       "ipa": "/paʁ/",
       "note": "",
@@ -11432,7 +11449,7 @@
     {
       "rank": 636,
       "fr": "fin",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "end, close, finish; end, end goal, objective, purpose",
       "ipa": "/fɛ̃/",
       "note": "",
@@ -11468,7 +11485,7 @@
     {
       "rank": 638,
       "fr": "tour",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "tower; rook",
       "ipa": "/tuʁ/",
       "note": "",
@@ -11559,7 +11576,7 @@
     {
       "rank": 643,
       "fr": "chance",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "chance; luck",
       "ipa": "/ʃɑ̃s/",
       "note": "",
@@ -12155,7 +12172,7 @@
       "rank": 676,
       "fr": "travers",
       "pos": "n.m.",
-      "en": "outside; wide side",
+      "en": "à travers = through, across",
       "ipa": "/tʁavɛʁ/",
       "note": "",
       "situation": null,
@@ -12167,7 +12184,8 @@
           19
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 677,
@@ -12462,7 +12480,7 @@
     {
       "rank": 693,
       "fr": "geste",
-      "pos": "n.",
+      "pos": "n.m.",
       "en": "gesture; move, motion",
       "ipa": "/ʒɛst/",
       "note": "",
@@ -13151,7 +13169,7 @@
     {
       "rank": 731,
       "fr": "mémoire",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "memory",
       "ipa": "/memwaʁ/",
       "note": "",
@@ -13297,7 +13315,7 @@
       "rank": 739,
       "fr": "avance",
       "pos": "n.f.",
-      "en": "progression, advance; advance",
+      "en": "advance, progress; en avance = early",
       "ipa": "/avɑ̃s/",
       "note": "",
       "situation": null,
@@ -13309,7 +13327,8 @@
           17
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 740,
@@ -13423,7 +13442,7 @@
       "rank": 746,
       "fr": "rendez-vous",
       "pos": "n.m.",
-      "en": "date; rendezvous",
+      "en": "appointment; date",
       "ipa": "/ʁɑ̃devu/",
       "note": "",
       "situation": null,
@@ -13435,7 +13454,8 @@
           19
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 747,
@@ -13531,7 +13551,7 @@
       "rank": 752,
       "fr": "ferme",
       "pos": "n.f.",
-      "en": "roof truss",
+      "en": "farm",
       "ipa": "/fɛʁm/",
       "note": "",
       "situation": null,
@@ -13543,7 +13563,8 @@
           31
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 753,
@@ -13873,7 +13894,7 @@
       "rank": 771,
       "fr": "ministre",
       "pos": "n.",
-      "en": "minister; indigo bunting",
+      "en": "minister (in government)",
       "ipa": "/ministʁ/",
       "note": "",
       "situation": null,
@@ -13885,7 +13906,8 @@
           11
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 772,
@@ -14793,7 +14815,7 @@
       "rank": 822,
       "fr": "humeur",
       "pos": "n.f.",
-      "en": "humour/humor",
+      "en": "mood",
       "ipa": "/ymœʁ/",
       "note": "",
       "situation": null,
@@ -14805,7 +14827,8 @@
           23
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 823,
@@ -14883,7 +14906,7 @@
       "rank": 827,
       "fr": "aise",
       "pos": "n.f.",
-      "en": "satisfaction; joy",
+      "en": "ease, comfort; à l'aise = comfortable",
       "ipa": "/ɛz/",
       "note": "",
       "situation": null,
@@ -14895,7 +14918,8 @@
           16
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 828,
@@ -15261,7 +15285,7 @@
       "rank": 848,
       "fr": "disque",
       "pos": "n.m.",
-      "en": "disc; discus",
+      "en": "record; disc",
       "ipa": "/disk/",
       "note": "",
       "situation": null,
@@ -15273,7 +15297,8 @@
           26
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 849,
@@ -15333,7 +15358,7 @@
       "rank": 852,
       "fr": "génial",
       "pos": "adj.",
-      "en": "ingenious, characteristic of a genius",
+      "en": "great, brilliant",
       "ipa": "/ʒenjal/",
       "note": "",
       "situation": null,
@@ -15345,7 +15370,8 @@
           19
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 853,
@@ -16017,7 +16043,7 @@
       "rank": 890,
       "fr": "foyer",
       "pos": "n.m.",
-      "en": "hearth; lobby, foyer",
+      "en": "home, household; hearth",
       "ipa": "/fwaje/",
       "note": "",
       "situation": null,
@@ -16029,7 +16055,8 @@
           26
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 891,
@@ -16089,7 +16116,7 @@
       "rank": 894,
       "fr": "malin",
       "pos": "adj.",
-      "en": "malignant; aggressive; petulant",
+      "en": "clever, sly",
       "ipa": "/malɛ̃/",
       "note": "",
       "situation": null,
@@ -16101,7 +16128,8 @@
           19
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 895,
@@ -16594,7 +16622,7 @@
       "rank": 922,
       "fr": "pressé",
       "pos": "adj.",
-      "en": "quick, eager, impatient; pressing, urgent",
+      "en": "in a hurry, rushed",
       "ipa": "/pʁese/",
       "note": "",
       "situation": null,
@@ -16606,7 +16634,8 @@
           21
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 923,
@@ -17242,7 +17271,7 @@
       "rank": 958,
       "fr": "populaire",
       "pos": "adj.",
-      "en": "people's; of the people; working-class",
+      "en": "popular; working-class",
       "ipa": "/popylɛʁ/",
       "note": "",
       "situation": null,
@@ -17254,7 +17283,8 @@
           45
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 959,
@@ -17691,7 +17721,7 @@
     {
       "rank": 983,
       "fr": "souris",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "mouse; computer mouse",
       "ipa": "/suʁi/",
       "note": "",
@@ -17763,7 +17793,7 @@
     {
       "rank": 987,
       "fr": "arabe",
-      "pos": "n.",
+      "pos": "n.m.",
       "en": "Arabic",
       "ipa": "/aʁab/",
       "note": "",
@@ -18106,7 +18136,7 @@
       "rank": 1006,
       "fr": "bagnole",
       "pos": "n.f.",
-      "en": "ride; whip; wheels",
+      "en": "car (informal)",
       "ipa": "/baɲɔl/",
       "note": "colloquial",
       "situation": null,
@@ -18118,7 +18148,8 @@
           30
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1007,
@@ -18484,7 +18515,7 @@
       "rank": 1028,
       "fr": "fichu",
       "pos": "adj.",
-      "en": "fichu; scarf, headscarf",
+      "en": "darn, lousy (informal)",
       "ipa": "/fiʃy/",
       "note": "",
       "situation": null,
@@ -18496,7 +18527,8 @@
           8
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1029,
@@ -18735,7 +18767,7 @@
     {
       "rank": 1042,
       "fr": "critique",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "criticism; review, usually written",
       "ipa": "/kʁitik/",
       "note": "",
@@ -19423,7 +19455,7 @@
       "rank": 1080,
       "fr": "oeil",
       "pos": "n.m.",
-      "en": "eye, organ that is sensitive to light",
+      "en": "eye",
       "ipa": "/œj/",
       "note": "",
       "situation": null,
@@ -19435,7 +19467,8 @@
           17
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1081,
@@ -19513,8 +19546,8 @@
     {
       "rank": 1085,
       "fr": "gens",
-      "pos": "n.",
-      "en": "set of people",
+      "pos": "n.m.pl.",
+      "en": "people",
       "ipa": "/ʒɑ̃/",
       "note": "",
       "situation": null,
@@ -19526,7 +19559,8 @@
           16
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1086,
@@ -21034,7 +21068,7 @@
       "rank": 1169,
       "fr": "esprit",
       "pos": "n.m.",
-      "en": "immaterial or incorporeal substance; disembodied mind; spirit",
+      "en": "mind; spirit",
       "ipa": "/ɛspʁi/",
       "note": "",
       "situation": null,
@@ -21046,7 +21080,8 @@
           13
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1170,
@@ -21712,7 +21747,7 @@
       "rank": 1206,
       "fr": "cesse",
       "pos": "n.f.",
-      "en": "end",
+      "en": "sans cesse = nonstop",
       "ipa": "/sɛs/",
       "note": "",
       "situation": null,
@@ -21724,7 +21759,8 @@
           19
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1207,
@@ -22223,7 +22259,7 @@
       "rank": 1234,
       "fr": "propos",
       "pos": "n.m.",
-      "en": "aim, intention; remark",
+      "en": "remark; à propos = by the way",
       "ipa": "/pʁopo/",
       "note": "",
       "situation": null,
@@ -22235,7 +22271,8 @@
           8
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1235,
@@ -22551,7 +22588,7 @@
     {
       "rank": 1252,
       "fr": "ombre",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "shade, shadow; darkness",
       "ipa": "/ɔ̃bʁ/",
       "note": "",
@@ -23098,7 +23135,7 @@
     {
       "rank": 1282,
       "fr": "poche",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "pocket; pouch",
       "ipa": "/pɔʃ/",
       "note": "",
@@ -23319,7 +23356,7 @@
       "rank": 1294,
       "fr": "gosse",
       "pos": "n.",
-      "en": "hull, husk, shell, clove",
+      "en": "kid (informal)",
       "ipa": "/ɡɔs/",
       "note": "",
       "situation": null,
@@ -23331,7 +23368,8 @@
           8
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1295,
@@ -24373,7 +24411,7 @@
     {
       "rank": 1353,
       "fr": "page",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "page; page, web page",
       "ipa": "/paʒ/",
       "note": "",
@@ -24951,7 +24989,7 @@
     {
       "rank": 1385,
       "fr": "espace",
-      "pos": "n.",
+      "pos": "n.m.",
       "en": "space",
       "ipa": "/ɛspas/",
       "note": "",
@@ -25225,7 +25263,7 @@
       "rank": 1400,
       "fr": "gamin",
       "pos": "n.m.",
-      "en": "mischievous, naughty",
+      "en": "kid, boy (informal)",
       "ipa": "/ɡamɛ̃/",
       "note": "",
       "situation": null,
@@ -25237,7 +25275,8 @@
           8
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1401,
@@ -25838,7 +25877,7 @@
     {
       "rank": 1434,
       "fr": "couple",
-      "pos": "n.",
+      "pos": "n.m.",
       "en": "two partners in a romantic or sexual relationship",
       "ipa": "/kupl/",
       "note": "",
@@ -26307,7 +26346,7 @@
     {
       "rank": 1460,
       "fr": "somme",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "sum; total",
       "ipa": "/sɔm/",
       "note": "",
@@ -26451,8 +26490,8 @@
     {
       "rank": 1468,
       "fr": "gorge",
-      "pos": "n.",
-      "en": "throat; breast",
+      "pos": "n.f.",
+      "en": "throat",
       "ipa": "/ɡɔʁʒ/",
       "note": "",
       "situation": null,
@@ -26464,7 +26503,8 @@
           19
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1469,
@@ -27029,7 +27069,7 @@
     {
       "rank": 1500,
       "fr": "justice",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "justice",
       "ipa": "/ʒystis/",
       "note": "",
@@ -27859,7 +27899,7 @@
       "rank": 1546,
       "fr": "cerveau",
       "pos": "n.m.",
-      "en": "brain; sinus cavity, sinuses",
+      "en": "brain",
       "ipa": "/sɛʁvo/",
       "note": "",
       "situation": null,
@@ -27871,7 +27911,8 @@
           19
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1547,
@@ -28057,7 +28098,7 @@
     {
       "rank": 1557,
       "fr": "gloire",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "glory",
       "ipa": "/ɡlwaʁ/",
       "note": "",
@@ -28597,7 +28638,7 @@
     {
       "rank": 1587,
       "fr": "vague",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "wave",
       "ipa": "/vaɡ/",
       "note": "",
@@ -29878,19 +29919,20 @@
       "rank": 1658,
       "fr": "mise",
       "pos": "n.f.",
-      "en": "placement; putting; bet; wager, ante",
+      "en": "bet, stake; putting",
       "ipa": "/miz/",
       "note": "",
       "situation": null,
       "ex": {
-        "fr": "Elle s'est mise à courir.",
-        "en": "She started running.",
+        "fr": "La mise est de cinq euros.",
+        "en": "The bet is five euros.",
         "hl": [
-          11,
-          15
+          3,
+          7
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1659,
@@ -30039,8 +30081,8 @@
     {
       "rank": 1667,
       "fr": "barbe",
-      "pos": "n.",
-      "en": "beard; longer hair growing on the chin or face of some animals",
+      "pos": "n.f.",
+      "en": "beard",
       "ipa": "/baʁb/",
       "note": "",
       "situation": null,
@@ -30052,7 +30094,8 @@
           18
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1668,
@@ -30148,7 +30191,7 @@
       "rank": 1673,
       "fr": "bel",
       "pos": "adj.",
-      "en": "bel",
+      "en": "beautiful, handsome (beau before a vowel)",
       "ipa": "/bɛl/",
       "note": "",
       "situation": null,
@@ -30160,7 +30203,8 @@
           8
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1674,
@@ -30472,7 +30516,7 @@
       "rank": 1692,
       "fr": "inscrire",
       "pos": "v.",
-      "en": "to inscribe; to inscribe; jot down",
+      "en": "to write down; s'inscrire = to sign up, to register",
       "ipa": "/ɛ̃skʁiʁ/",
       "note": "",
       "situation": null,
@@ -30484,7 +30528,8 @@
           18
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1693,
@@ -30598,7 +30643,7 @@
       "rank": 1699,
       "fr": "race",
       "pos": "n.f.",
-      "en": "race; kind",
+      "en": "breed (of animal); race",
       "ipa": "/ʁas/",
       "note": "",
       "situation": null,
@@ -30610,7 +30655,8 @@
           24
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1700,
@@ -30669,7 +30715,7 @@
     {
       "rank": 1703,
       "fr": "voile",
-      "pos": "n.",
+      "pos": "n.m.",
       "en": "veil",
       "ipa": "/vwal/",
       "note": "",
@@ -31355,7 +31401,7 @@
       "rank": 1741,
       "fr": "disputer",
       "pos": "v.",
-      "en": "to dispute; to take part in",
+      "en": "se disputer = to argue, to quarrel",
       "ipa": "/dispyte/",
       "note": "",
       "situation": null,
@@ -31367,7 +31413,8 @@
           13
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1742,
@@ -31462,7 +31509,7 @@
     {
       "rank": 1747,
       "fr": "manche",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "sleeve; round",
       "ipa": "/mɑ̃ʃ/",
       "note": "",
@@ -31949,7 +31996,7 @@
     {
       "rank": 1774,
       "fr": "auto",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "car",
       "ipa": "/oto/",
       "note": "",
@@ -32833,7 +32880,7 @@
       "rank": 1823,
       "fr": "tenue",
       "pos": "n.f.",
-      "en": "maintenance, upkeep; running",
+      "en": "outfit; way of dressing",
       "ipa": "/təny/",
       "note": "",
       "situation": null,
@@ -32845,7 +32892,8 @@
           14
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1824,
@@ -33355,7 +33403,7 @@
       "rank": 1852,
       "fr": "exprès",
       "pos": "adj.",
-      "en": "express; express, special delivery",
+      "en": "on purpose, deliberately",
       "ipa": "/ɛkspʁɛ/",
       "note": "",
       "situation": null,
@@ -33367,7 +33415,8 @@
           26
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1853,
@@ -34527,7 +34576,7 @@
       "rank": 1917,
       "fr": "réveil",
       "pos": "n.m.",
-      "en": "waking, awakening, waking up; reveille",
+      "en": "alarm clock; waking up",
       "ipa": "/ʁevɛj/",
       "note": "",
       "situation": null,
@@ -34539,13 +34588,14 @@
           10
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1918,
       "fr": "marrer",
       "pos": "v.",
-      "en": "to hoe",
+      "en": "se marrer = to laugh, to have fun (informal)",
       "ipa": "/maʁe/",
       "note": "",
       "situation": null,
@@ -34557,7 +34607,8 @@
           11
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1919,
@@ -34707,7 +34758,7 @@
       "rank": 1927,
       "fr": "conduite",
       "pos": "n.f.",
-      "en": "behavior, conduct; duct",
+      "en": "driving; behaviour",
       "ipa": "/kɔ̃dɥit/",
       "note": "",
       "situation": null,
@@ -34719,7 +34770,8 @@
           11
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1928,
@@ -34796,7 +34848,7 @@
     {
       "rank": 1932,
       "fr": "crème",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "cream; ice cream",
       "ipa": "/kʁɛm/",
       "note": "",
@@ -34851,7 +34903,7 @@
       "rank": 1935,
       "fr": "piger",
       "pos": "v.",
-      "en": "to choose at random; to draw",
+      "en": "to get it, to understand (slang)",
       "ipa": "/piʒe/",
       "note": "",
       "situation": null,
@@ -34863,7 +34915,8 @@
           10
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1936,
@@ -35733,7 +35786,7 @@
       "rank": 1984,
       "fr": "poignet",
       "pos": "n.m.",
-      "en": "wrist; carpus",
+      "en": "wrist",
       "ipa": "/pwaɲɛ/",
       "note": "",
       "situation": null,
@@ -35745,7 +35798,8 @@
           19
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1985,
@@ -36003,7 +36057,7 @@
       "rank": 1999,
       "fr": "vilain",
       "pos": "adj.",
-      "en": "villain; peasant",
+      "en": "naughty, nasty; ugly",
       "ipa": "/vilɛ̃/",
       "note": "",
       "situation": null,
@@ -36015,7 +36069,8 @@
           26
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2000,
@@ -36399,7 +36454,7 @@
       "rank": 2021,
       "fr": "bouquin",
       "pos": "n.m.",
-      "en": "old, worn-out book",
+      "en": "book (informal)",
       "ipa": "/bukɛ̃/",
       "note": "",
       "situation": null,
@@ -36411,7 +36466,8 @@
           19
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2022,
@@ -36722,8 +36778,8 @@
     {
       "rank": 2039,
       "fr": "vase",
-      "pos": "n.",
-      "en": "silt, mud",
+      "pos": "n.m.",
+      "en": "vase",
       "ipa": "/vaz/",
       "note": "",
       "situation": null,
@@ -36735,7 +36791,8 @@
           30
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2040,
@@ -36813,7 +36870,7 @@
       "rank": 2044,
       "fr": "grouiller",
       "pos": "v.",
-      "en": "to mill about, swarm with people; to swarm or crawl",
+      "en": "to swarm; se grouiller = to hurry up (informal)",
       "ipa": "/ɡʁuje/",
       "note": "",
       "situation": null,
@@ -36825,7 +36882,8 @@
           20
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2045,
@@ -36957,7 +37015,7 @@
       "rank": 2052,
       "fr": "dit",
       "pos": "adj.",
-      "en": "a story from the mediæval period; a tale",
+      "en": "said, says (from dire)",
       "ipa": "/di/",
       "note": "",
       "situation": null,
@@ -36969,7 +37027,8 @@
           16
         ],
         "src": "tatoeba"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2053,
@@ -37263,7 +37322,7 @@
       "rank": 2069,
       "fr": "char",
       "pos": "n.m.",
-      "en": "chariot, carriage; float",
+      "en": "tank; car (in Quebec)",
       "ipa": "/ʃaʁ/",
       "note": "",
       "situation": null,
@@ -37275,7 +37334,8 @@
           18
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2070,
@@ -37569,7 +37629,7 @@
       "rank": 2086,
       "fr": "loge",
       "pos": "n.f.",
-      "en": "lodge; box, loge",
+      "en": "dressing room; lodge",
       "ipa": "/lɔʒ/",
       "note": "",
       "situation": null,
@@ -37581,7 +37641,8 @@
           26
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2087,
@@ -37929,7 +37990,7 @@
       "rank": 2106,
       "fr": "hanche",
       "pos": "n.f.",
-      "en": "hip; coxa",
+      "en": "hip",
       "ipa": "/ɑ̃ʃ/",
       "note": "",
       "situation": null,
@@ -37941,7 +38002,8 @@
           20
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2107,
@@ -38667,7 +38729,7 @@
       "rank": 2147,
       "fr": "dépit",
       "pos": "n.m.",
-      "en": "scorn",
+      "en": "spite; en dépit de = in spite of",
       "ipa": "/depi/",
       "note": "",
       "situation": null,
@@ -38679,7 +38741,8 @@
           20
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2148,
@@ -39080,7 +39143,7 @@
     {
       "rank": 2170,
       "fr": "remarque",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "remark",
       "ipa": "/ʁəmaʁk/",
       "note": "",
@@ -39802,7 +39865,7 @@
     {
       "rank": 2209,
       "fr": "i",
-      "pos": "n.",
+      "pos": "n.m.",
       "en": "The ninth letter of the French alphabet",
       "ipa": "/i/",
       "note": "",
@@ -40163,7 +40226,7 @@
     {
       "rank": 2229,
       "fr": "oeuvre",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "work, book, piece; activity, operation",
       "ipa": "/œvʁ/",
       "note": "",
@@ -40254,7 +40317,7 @@
       "rank": 2234,
       "fr": "salaud",
       "pos": "n.m.",
-      "en": "vile, base",
+      "en": "bastard, jerk (vulgar)",
       "ipa": "/salo/",
       "note": "",
       "situation": null,
@@ -40266,7 +40329,8 @@
           27
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2235,
@@ -41317,7 +41381,7 @@
       "rank": 2293,
       "fr": "sou",
       "pos": "n.m.",
-      "en": "sou",
+      "en": "penny, cent (old coin)",
       "ipa": "/su/",
       "note": "",
       "situation": null,
@@ -41329,7 +41393,8 @@
           18
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2294,
@@ -41658,7 +41723,7 @@
     {
       "rank": 2312,
       "fr": "mai",
-      "pos": "n.",
+      "pos": "n.m.",
       "en": "May",
       "ipa": "/mɛ/",
       "note": "",
@@ -42667,7 +42732,7 @@
       "rank": 2368,
       "fr": "buter",
       "pos": "v.",
-      "en": "to stop dead; to prop up, buttress",
+      "en": "to trip, to stumble (on something)",
       "ipa": "/byte/",
       "note": "",
       "situation": null,
@@ -42679,7 +42744,8 @@
           7
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2369,
@@ -42829,7 +42895,7 @@
       "rank": 2377,
       "fr": "composer",
       "pos": "v.",
-      "en": "to compose; to constitute, to make up",
+      "en": "to dial (a number); to compose",
       "ipa": "/kɔ̃poze/",
       "note": "",
       "situation": null,
@@ -42841,7 +42907,8 @@
           10
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2378,
@@ -43280,7 +43347,7 @@
       "rank": 2402,
       "fr": "talon",
       "pos": "n.m.",
-      "en": "heel; backheel",
+      "en": "heel",
       "ipa": "/talɔ̃/",
       "note": "",
       "situation": null,
@@ -43292,7 +43359,8 @@
           17
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2403,
@@ -45080,7 +45148,7 @@
       "rank": 2502,
       "fr": "réciter",
       "pos": "v.",
-      "en": "to review, revise",
+      "en": "to recite",
       "ipa": "/ʁesite/",
       "note": "",
       "situation": null,
@@ -45092,13 +45160,14 @@
           9
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2503,
       "fr": "carreau",
       "pos": "n.m.",
-      "en": "square; diamonds",
+      "en": "tile; window pane; check (pattern)",
       "ipa": "/kaʁo/",
       "note": "",
       "situation": null,
@@ -45110,7 +45179,8 @@
           27
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2504,
@@ -46976,7 +47046,7 @@
       "rank": 2607,
       "fr": "salope",
       "pos": "n.f.",
-      "en": "immoral, promiscuous, slutty; mean, unkind",
+      "en": "bitch (very vulgar)",
       "ipa": "/salɔp/",
       "note": "",
       "situation": null,
@@ -46988,7 +47058,8 @@
           13
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2608,
@@ -47264,7 +47335,7 @@
       "rank": 2623,
       "fr": "barrer",
       "pos": "v.",
-      "en": "to bar, bar up; to bar off",
+      "en": "to cross out; to bar, to block",
       "ipa": "/baʁe/",
       "note": "",
       "situation": null,
@@ -47276,7 +47347,8 @@
           8
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2624,
@@ -48272,7 +48344,7 @@
       "rank": 2679,
       "fr": "défiler",
       "pos": "v.",
-      "en": "to parade or march; to appear one after the other",
+      "en": "to parade, to march past; faire défiler = to scroll",
       "ipa": "/defile/",
       "note": "",
       "situation": null,
@@ -48284,7 +48356,8 @@
           15
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2680,
@@ -48488,7 +48561,7 @@
       "rank": 2691,
       "fr": "abuser",
       "pos": "v.",
-      "en": "to mislead; to take advantage [with de ‘of’]",
+      "en": "to overdo it, to go too far; to take advantage",
       "ipa": "/abyze/",
       "note": "",
       "situation": null,
@@ -48500,7 +48573,8 @@
           8
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2692,
@@ -49012,7 +49086,7 @@
       "rank": 2720,
       "fr": "repérer",
       "pos": "v.",
-      "en": "to map out, to mark, to reference",
+      "en": "to spot, to locate",
       "ipa": "/ʁəpeʁe/",
       "note": "",
       "situation": null,
@@ -49024,7 +49098,8 @@
           9
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2721,
@@ -49497,7 +49572,7 @@
     {
       "rank": 2747,
       "fr": "manoeuvre",
-      "pos": "n.",
+      "pos": "n.f.",
       "en": "move, movement; operation, manoeuvre",
       "ipa": "/manœvʁ/",
       "note": "",
@@ -50422,7 +50497,7 @@
       "rank": 2798,
       "fr": "ben",
       "pos": "n.m.",
-      "en": "pants, trousers",
+      "en": "well, um (filler word)",
       "ipa": "/bɛ̃/",
       "note": "slang",
       "situation": null,
@@ -50434,7 +50509,8 @@
           3
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2799,
@@ -50638,7 +50714,7 @@
       "rank": 2810,
       "fr": "réclamer",
       "pos": "v.",
-      "en": "to protest; to object",
+      "en": "to ask for, to demand",
       "ipa": "/ʁeklame/",
       "note": "",
       "situation": null,
@@ -50650,13 +50726,14 @@
           10
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2811,
       "fr": "pisser",
       "pos": "v.",
-      "en": "to pour with",
+      "en": "to pee, to piss (vulgar)",
       "ipa": "/pise/",
       "note": "",
       "situation": null,
@@ -50668,7 +50745,8 @@
           15
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2812,
@@ -50926,7 +51004,7 @@
       "rank": 2826,
       "fr": "épuiser",
       "pos": "v.",
-      "en": "to dry up; to squeeze out",
+      "en": "to exhaust, to wear out; to use up",
       "ipa": "/epɥize/",
       "note": "",
       "situation": null,
@@ -50938,7 +51016,8 @@
           21
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2827,
@@ -52582,7 +52661,7 @@
       "rank": 2918,
       "fr": "relâcher",
       "pos": "v.",
-      "en": "to release",
+      "en": "to relax, to loosen; to release",
       "ipa": "/ʁəlaʃe/",
       "note": "",
       "situation": null,
@@ -52594,7 +52673,8 @@
           10
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2919,
@@ -52618,7 +52698,7 @@
       "rank": 2920,
       "fr": "pédé",
       "pos": "n.m.",
-      "en": "groomer",
+      "en": "homophobic slur for a gay man",
       "ipa": "/pede/",
       "note": "",
       "situation": null,
@@ -52630,7 +52710,8 @@
           11
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2921,
@@ -53356,7 +53437,7 @@
       "rank": 2961,
       "fr": "près",
       "pos": "prep.",
-      "en": "attached to",
+      "en": "near, close; près de = close to",
       "ipa": "/pʁɛ/",
       "note": "",
       "situation": "function",
@@ -53368,7 +53449,8 @@
           18
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2962,
