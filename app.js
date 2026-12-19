@@ -557,7 +557,14 @@ function rungAfter(rung, g) {
 
 const daysForRung = (rung) => (rung === 0 ? 1 : RUNGS[rung - 1]);
 
-function previewDays(id, g) {
+/* A pass on a replay is practice: the rung and the due date stay where the miss left them
+   (Ammaar's call, 2026-12-19). It used to climb, and weak words ended up resting longer than
+   before the miss. Another miss on the replay is still graded as a miss. */
+const isMiss = (g) => g === "blank" || g === "struggled";
+const holds = (g, replay) => replay && !isMiss(g);
+
+function previewDays(id, g, replay = false) {
+  if (holds(g, replay)) return Math.max(1, daysUntil(card(id).due));
   return daysForRung(rungAfter(card(id).rung, g));
 }
 
@@ -569,10 +576,12 @@ const GAP_CLOSES_AT = 2;
 function grade(id, g, requeue = false) {
   const c = { ...card(id) };
   c.reps += 1;
-  const missed = g === "blank" || g === "struggled";
+  const missed = isMiss(g);
   if (missed) c.lapses += 1;
-  c.rung = rungAfter(c.rung, g);
-  c.due = iso(addDays(new Date(), daysForRung(c.rung)));
+  if (!holds(g, requeue)) {
+    c.rung = rungAfter(c.rung, g);
+    c.due = iso(addDays(new Date(), daysForRung(c.rung)));
+  }
   if (missed) c.streak = 0;
   else if (!requeue) c.streak = (c.streak || 0) + 1;
   c.updatedAt = stamp();
@@ -745,15 +754,20 @@ function advance() {
   state.reveal = false;
 }
 
+/* Is the card on screen a replay of a miss? Either the sitting is down to its requeue, or the
+   miss was carried over from an unfinished sitting and its due date has not come yet. */
+function onReplay() {
+  const id = currentId();
+  return !state.session.queue.length || (card(id).due > todayISO() && missedIds().includes(id));
+}
+
 function answered(g) {
   const s = state.session;
   const id = currentId();
   if (!id) return;
-  /* A miss carried over from an unfinished sitting is still a replay until its due date comes. */
-  const onRequeue = !s.queue.length || (card(id).due > todayISO() && missedIds().includes(id));
-  if (!s.practice) grade(id, g, onRequeue);
+  if (!s.practice) grade(id, g, onReplay());
   s.done += 1;
-  const missed = g === "blank" || g === "struggled";
+  const missed = isMiss(g);
   if (missed) s.gaps += 1;
   if (!s.practice) logSession();
 
@@ -895,7 +909,7 @@ const sayButton = (extra) =>
 
 // ---------- charts ----------
 
-const TARGET = "2026-12-15";
+const TARGET = "2027-01-15"; // placeholder until the exam is booked (2026-12-19)
 
 /* The three places words come from, each as done over total. */
 function chartSources() {
@@ -1167,14 +1181,15 @@ function viewReview() {
       : `<span class="slot-rule"></span>`;
   }
 
+  const replay = !s.practice && onReplay();
   const controls = state.reveal
     ? `<div class="grades${s.practice ? " practice" : ""}">${GRADES.map((g) => {
         // the interval wears the colour the card is about to become
-        const next = rungAfter(c.rung, g.key);
+        const next = holds(g.key, replay) ? c.rung : rungAfter(c.rung, g.key);
         const tint = g.gap ? "var(--gap)" : `var(--r${next})`;
         return `<button class="grade${g.gap ? " is-gap" : ""}" data-grade="${g.key}">
           <span class="grade-name">${g.name}</span>
-          <span class="grade-ivl">${ivlText(previewDays(id, g.key))}</span>
+          <span class="grade-ivl">${ivlText(previewDays(id, g.key, replay))}</span>
           <span class="grade-chip" style="background:${tint}"></span>
         </button>`;
       }).join("")}</div>

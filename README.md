@@ -51,8 +51,9 @@ ladder, grades, gaps and retiring are specified in `../ladder.md` and not repeat
    before even the lesson words' english-to-french cards. A word added
    after the last build is tier 0 if hand-added, tier 1 if a list word.
 
-4. **A sitting.** A missed card is asked again before the sitting ends; a pass on that replay moves it up a rung but
-   does not count towards closing the gap. Leave before the replay and the missed cards lead the
+4. **A sitting.** A missed card is asked again before the sitting ends; a pass on that
+   replay is practice: rung and due date stay where the miss left them, and it does not count
+   towards closing the gap (his call, 2026-12-19). Missing it again is graded as a miss. Leave before the replay and the missed cards lead the
    next sitting, on any device, until answered; the home page says how many. Nothing extra is
    stored: a card is waiting when its newest gap is as late as its last answer. Every grade saves to the browser at once and pushes 2.5 seconds
    later. Each sitting is one entry in the session log, rewritten as it goes, so a sitting
@@ -81,7 +82,9 @@ ladder, grades, gaps and retiring are specified in `../ladder.md` and not repeat
    groups by meaning (giving, taking and keeping; thinking and knowing…), split out of Everyday
    actions on 2026-12-16 because grouping helps him learn them.
 
-7. **The home page.** *Sources*: a Duolingo word counts as checked once answered; the 439
+7. **The home page.** *Cards due*: missed cards waiting, plus reviews due, plus up to 40 cards
+   never shown, so new words arrive without pressing Add 40 more. *Days to NCLC 7* counts to
+   `TARGET` in `app.js`, 2027-01-15 until he books the exam. *Sources*: a Duolingo word counts as checked once answered; the 439
    seeded from the export (`src: "duolingo"`) arrived as met once, so those need a second
    answer. Own and list words count as met once answered at all. *Rung chart*:
    every answered card by its rung, rung 0 with 1d, retired words last. *Activity*: reps per
