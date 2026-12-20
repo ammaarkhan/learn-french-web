@@ -117,7 +117,9 @@ checks `../data/progress.json` and refuses, so `git pull` in `data/` first.
 **Fix a gloss or sentence.** Edit `vocab.json`, or `frequency-3000.json` for an `f-` word. Tag a
 hand-written gloss `en_src: "hand"` and a hand-written sentence `ex.src: "hand"`. Commit, push.
 Wiktionary often leads with an obscure sense and the sentence picker matches any sense in the
-gloss, so check the first sense and the sentence agree.
+gloss, so check the first sense and the sentence agree. Everyday sense first, a second only if useful
+(his call, 2026-12-20). **No French in the gloss:** the english-to-french card shows it as the question. A reflexive
+sense ends in `(se)`; phrases like *se lever = to get up* go in `note`, shown after the reveal.
 
 **After a tutor lesson.** Add a `# LNN` block of its content words to `lessons.txt`, add
 any card he wants that does not exist yet (`add.py`), run `python3 build_priority.py`, deploy.
