@@ -47,7 +47,7 @@ const newPerSession = () => (newPaused() ? 0 : NEW_PER_SESSION);
 
 const DATA_REPO = "ammaarkhan/learn-french-data";
 const API = `https://api.github.com/repos/${DATA_REPO}/contents`;
-const LS = { token: "lf.token", prog: "lf.progress.v1" };
+const LS = { token: "lf.token", prog: "lf.progress.v1", hours: "lf.hours.v1" };
 
 /* On localhost the app keeps progress in this browser only: no token, no network, same app.
    Anywhere else it reads and writes progress.json in the private data repo, so every device
@@ -78,6 +78,7 @@ const state = {
   openGroups: new Set(), // groups expanded on the Words page
   token: localStorage.getItem(LS.token) || "",
   prog: null, // { data, sha, dirty }
+  hours: null, // hours.json: minutes of French per week, read only
   sync: "idle",
   writeError: null,
   view: "today",
@@ -1120,6 +1121,65 @@ function chartActivity() {
   </div>`;
 }
 
+/* Time on French, week by week, newest first (Ammaar, 2026-12-20). hours.json is written on his Mac by
+   data/hours.py; the app only reads it. Weeks in a row with nothing in them share one line. */
+function chartHours() {
+  const weeks = (state.hours && state.hours.weeks) || [];
+  if (!weeks.length) return "";
+  const DAY = 86400000;
+  const show = (ms) => new Date(ms).toLocaleDateString("en-GB", { timeZone: "UTC", day: "numeric", month: "short" });
+  const ms = (w) => Date.parse(w.start + "T00:00:00Z");
+  const all = (w) => w.learn + w.setup;
+  const hrs = (min) => (min / 60).toFixed(1);
+  const max = Math.max(...weeks.map(all), 1);
+  const rows = [];
+  for (let i = weeks.length - 1; i >= 0; i--) {
+    const w = weeks[i];
+    if (!all(w) && i < weeks.length - 1) {
+      let j = i;
+      while (j > 0 && !all(weeks[j - 1])) j -= 1;
+      rows.push(`<p class="hr-none">${show(ms(weeks[j]))} to ${show(ms(w) + 6 * DAY)}: nothing logged</p>`);
+      i = j;
+      continue;
+    }
+    const tip = `${show(ms(w))} to ${show(ms(w) + 6 * DAY)} · ${hrs(w.learn)} h learning${
+      w.setup ? `, ${hrs(w.setup)} h videos and setup` : ""
+    }`;
+    const bar = (min, cls) => (min ? `<span class="${cls}" style="width:${((min / max) * 100).toFixed(1)}%"></span>` : "");
+    rows.push(`<div class="hr-row" data-tip="${esc(tip)}">
+      <span class="cal-lbl cal-week">${show(ms(w))}</span>
+      <span class="hr-bar">${bar(w.learn, "hr-learn")}${bar(w.setup, "hr-setup")}</span>
+      <span class="hr-n">${hrs(all(w))} h</span>
+    </div>`);
+  }
+  const total = Math.round(weeks.reduce((a, w) => a + all(w), 0) / 60);
+  return `<div class="chart-block">
+    <div class="chart-head">
+      <h2 class="chart-title">Time on French</h2>
+      <span class="meta">${total} hours since August</span>
+    </div>
+    <p class="chart-note">Week by week, this week first.<br>
+      <span class="hr-lbl"><span class="hr-key hr-learn"></span>Learning</span>
+      <span class="hr-lbl"><span class="hr-key hr-setup"></span>Videos and setup</span></p>
+    <div class="hours">${rows.join("")}</div>
+  </div>`;
+}
+
+/* Never touches the sync dot: if the hours cannot be read, the last copy stays on screen. */
+async function loadHours() {
+  if (LOCAL || !state.token) return;
+  try {
+    const { data } = await ghGet("hours.json");
+    if (!data || !Array.isArray(data.weeks)) return;
+    const changed = JSON.stringify(data) !== JSON.stringify(state.hours);
+    state.hours = data;
+    localStorage.setItem(LS.hours, JSON.stringify(data));
+    if (changed && state.view === "today") render();
+  } catch (e) {
+    /* offline, or no hours.json yet */
+  }
+}
+
 function viewToday() {
   const due = todaysQueue().length;
   const missed = missedIds().length;
@@ -1167,6 +1227,7 @@ function viewToday() {
 
     ${chartSources()}
     ${chartActivity()}
+    ${chartHours()}
     ${chartRungs()}
 
     <div class="stats">
@@ -1483,6 +1544,7 @@ function render(gateMsg) {
       localStorage.setItem(LS.token, t);
       render();
       refreshRemote();
+      loadHours();
     };
     document.getElementById("gate-go").onclick = go;
     document.getElementById("gate-token").onkeydown = (e) => {
@@ -1599,6 +1661,11 @@ document.addEventListener("keydown", (e) => {
 (async function boot() {
   const local = loadProgLocal();
   state.prog = local && local.data ? local : { data: local || emptyProgress(), sha: null, dirty: false };
+  try {
+    state.hours = JSON.parse(localStorage.getItem(LS.hours));
+  } catch (e) {
+    state.hours = null;
+  }
 
   try {
     const res = await fetch("vocab.json?t=" + Date.now(), { cache: "no-store" });
@@ -1635,10 +1702,14 @@ document.addEventListener("keydown", (e) => {
   }
   render();
   refreshRemote();
+  loadHours();
 
   // another device may have reviewed since this tab was opened
   document.addEventListener("visibilitychange", () => {
-    if (!document.hidden) return refreshRemote();
+    if (!document.hidden) {
+      loadHours();
+      return refreshRemote();
+    }
     /* Going away: the debounce timer may never fire on a locked phone, so save now. */
     if (state.prog && state.prog.dirty) pushProgress();
   });

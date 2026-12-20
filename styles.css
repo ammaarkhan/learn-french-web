@@ -800,6 +800,52 @@ a:focus-visible {
 .day.d3 { background: var(--r5); color: #fff; }
 .day.today { outline: 2px solid var(--ink); outline-offset: 2px; }
 
+/* hours: one row a week */
+
+.hours { display: grid; gap: 7px; }
+
+.hr-row {
+  display: grid;
+  grid-template-columns: 3.7rem 1fr 4rem;
+  gap: 5px;
+  align-items: center;
+  cursor: default;
+}
+
+.hr-bar { display: flex; gap: 2px; height: 18px; }
+.hr-bar span { border-radius: 2px; }
+.hr-bar span:last-child { border-radius: 2px 4px 4px 2px; }
+.hr-learn { background: var(--r4); }
+.hr-setup { background: var(--r1); }
+
+.hr-n {
+  font-family: var(--mono);
+  font-size: 0.92rem;
+  text-align: right;
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+.hr-none {
+  margin: 0;
+  padding: 0.35rem 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 0.98rem;
+  color: var(--ink-soft);
+}
+
+.hr-lbl { white-space: nowrap; margin-right: 0.9rem; }
+
+.hr-key {
+  display: inline-block;
+  width: 0.8rem;
+  height: 0.8rem;
+  margin: 0 0.35rem 0 0.15rem;
+  border-radius: 3px;
+  vertical-align: -0.08rem;
+}
+
 /* tooltip */
 
 #tip {
