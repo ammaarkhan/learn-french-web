@@ -16,15 +16,7 @@ ladder, grades, gaps and retiring are specified in `../ladder.md` and not repeat
 
 1. **Words.** Three sources. Duolingo: every word on `duolingo.tsv`, his export, wherever its
    card lives; a word on that list is Duolingo's even if he also collected it or it is on the
-   frequency list. His own words: the rest of `vocab.json`. The list: `frequency-3000.json`,
-   on a drip of 40 a day since 2026-08-25, in the file's order.
-   The drip is a function of the date, not a stored counter, so every device agrees. It stood
-   still 2026-09-08 to 09-19, and had released the whole list by November, so in practice new
-   words now arrive only through the 40-new cap per sitting, in priority order (step 3). It is a
-   ceiling: new words are mixed into their tier, so a sitting left early meets fewer, and an
-   english-to-french card shown for the first time uses a place too. 2026-11-26 to 12-19: 367 new
-   words met, 149 of them in December, nearly all lesson words. With every lesson word met, the
-   new ones are now the top verbs.
+   frequency list. His own words: the rest of `vocab.json`. The list: `frequency-3000.json`.
 
 2. **Cards.** One French→English card per word from the start. The English→French card appears
    when the first card reaches rung 3. A card that has never been answered is due today at rung 0.
@@ -32,35 +24,37 @@ ladder, grades, gaps and retiring are specified in `../ladder.md` and not repeat
    words `f-<word>`. Each record holds rung, due, reps, lapses, streak, updatedAt, known.
 
 3. **The queue.** First, every card missed in an earlier sitting and not answered since, due or
-   not, the latest day's misses first (his call, 2026-12-19; step 4). Then every card whose due
-   date is today or earlier (UTC), minus retired words.
-   Reviews are never capped. Cards never answered before are capped at 40 per sitting, and at
-   none until 2026-09-19, unless he asked for them with **Add 40 more**. That button on the
-   home page pulls the next 40 cards resting at the one-day step forward to today, earliest
-   date first, and when that step is empty invites words never shown: his own words first,
-   then the list in teaching order. An invited word gets a record and passes the hold. Press
-   it as often as wanted. Until any word reaches rung 3 the order is fixed; after that it is
-   shuffled and the two directions mix.
+   not, the latest day's misses first. Then every card due today or earlier (UTC), minus retired
+   words. Reviews are never capped. Cards never answered come in on their own, at most 40 per
+   sitting; that is a ceiling, since they are mixed into their tier and a sitting left early meets
+   fewer. The two directions mix.
 
-   **Priority** (his call, 2026-11-26). Every word has a tier in `priority.json`: 0 words from
-   the tutor's lessons, 0.5 the 300 most frequent verbs, most common first (`top-verbs.txt`, his call 2026-12-16), 1 other verbs and nouns, 2 adjectives, numbers and meaningful adverbs, 3
-   phrases and small words (*en fait*, *pour*, *ce*). The queue runs tier 0, 0.5, 1, then 2,
-   shuffled only inside a tier, so stopping early skips the least useful cards. Tier 3 is
-   parked: never queued, never added by Add 40 more; the home page counts what is parked. The
-   40-new cap fills by tier, new words before a word's english-to-french card, and the top verbs
-   before even the lesson words' english-to-french cards. A word added
-   after the last build is tier 0 if hand-added, tier 1 if a list word.
+   **Priority** (his call, 2026-11-26). Every word has a tier in `priority.json`, and the queue
+   runs them in order, shuffled only inside a tier, so stopping early skips the least useful cards:
 
-4. **A sitting.** A missed card is asked again before the sitting ends; a pass on that
-   replay is practice: rung and due date stay where the miss left them, and it does not count
-   towards closing the gap (his call, 2026-12-19). Missing it again is graded as a miss and sends it
-   to the back of the replays, until it is passed. Once 25 cards are
-   waiting (`REPLAY_AT`), they are replayed mid-sitting, ahead of the rest, with a message before
-   and a Keep going / Stop here after (his call, 2026-12-19). Leave before the replay and the missed cards lead the
-   next sitting, on any device, until answered; the home page says how many. Nothing extra is
-   stored: a card is waiting when its newest gap is as late as its last answer. Every grade saves to the browser at once and pushes 2.5 seconds
-   later. Each sitting is one entry in the session log, rewritten as it goes, so a sitting
-   abandoned halfway still counts. Progress arriving from another device mid-sitting drops the
+   | Tier | Words |
+   |---|---|
+   | 0 | From the tutor's lessons |
+   | 0.5 | The 300 most frequent verbs, most common first (`top-verbs.txt`, 2026-12-16) |
+   | 1 | Other verbs and nouns |
+   | 2 | Adjectives, numbers, meaningful adverbs |
+   | 3 | Phrases and small words (*en fait*, *pour*, *ce*). Parked: never queued; the home page counts them |
+
+   The 40 new places fill by tier, new words before a word's english-to-french card, and the top
+   verbs before even the lesson words' english-to-french cards. A word added after the last build
+   is tier 0 if hand-added, tier 1 if a list word.
+
+   **Add 40 more**, on the home page, pulls the next 40 cards resting at the one-day step forward to
+   today, earliest first; when that step is empty it invites words never shown, his own first, then
+   the list. Press it as often as wanted.
+
+4. **A sitting.** A missed card is asked again before the sitting ends, and again until it is
+   passed (`../ladder.md`, Gaps). Once 25 are waiting (`REPLAY_AT`) they are replayed mid-sitting, with
+   a message before and Keep going / Stop here after. Leave early and the missed cards lead the next
+   sitting, on any device; the home page says how many. Nothing extra is stored: a card is waiting
+   when its newest gap is as late as its last answer. Every grade saves to the browser at once and
+   pushes 2.5 seconds later. Each sitting is one entry in the session log, rewritten as it goes, so
+   one abandoned halfway still counts. Progress arriving from another device mid-sitting drops the
    cards that device has already answered.
 
 5. **Sync.** Progress is `progress.json` in the private `learn-french-data` repo, read and
@@ -68,14 +62,16 @@ ladder, grades, gaps and retiring are specified in `../ladder.md` and not repeat
    write) that each browser stores once. On open the browser shows its own copy, fetches the
    repo, and either merges and pushes (if it had unsaved work) or takes the repo copy. Merging
    is per card by timestamp, gaps and sessions by id. Reads and writes take turns, an answer given
-   while a save is in flight goes out with the next one, and leaving the page saves at once. Every push is a commit, so `git log` in
-   `data/` is the record of what reached the repo. On `localhost` nothing leaves the browser.
+   while a save is in flight goes out with the next one, and leaving the page saves at once. Every
+   push is a commit, so `git log` in `data/` is the record of what reached the repo. On `localhost`
+   nothing leaves the browser.
 
    The dot in the masthead: grey saved, pale violet syncing, hollow offline and retrying every
-   20 seconds (also GitHub asking it to slow down), red not saving with the reason on the home page. While it is red or hollow,
-   every review since lives in that browser only. The repo file is read whole, and the API
-   returns files up to 1 MB; it was 288 KB at 1,331 cards (2026-12-19). When it nears the limit, drop the
-   indent in all three writers (`app.js`, `mark_known.py`, `pull_forward.py`) together.
+   20 seconds (also GitHub asking it to slow down), red not saving with the reason on the home page.
+   While it is red or hollow, every review since lives in that browser only.
+
+   The API returns files up to 1 MB; `progress.json` was 299 KB on 2026-12-20. When it nears the limit,
+   drop the indent in all three writers (`app.js`, `mark_known.py`, `pull_forward.py`) together.
 
 6. **The Words page** (2026-11-26). Every word in one group, closed until tapped: one group
    per tutor lesson (the `# LNN · Title` blocks of `lessons.txt`), Asking questions, 23 topics
