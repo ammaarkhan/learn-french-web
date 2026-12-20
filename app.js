@@ -76,6 +76,7 @@ const state = {
   groupOf: {}, // dedupe key -> group slug
   rank: {}, // dedupe key -> place in the 300 most frequent verbs, from priority.json
   openGroups: new Set(), // groups expanded on the Words page
+  openWeek: null, // the week whose hours are broken down, by its Monday
   token: localStorage.getItem(LS.token) || "",
   prog: null, // { data, sha, dirty }
   hours: null, // hours.json: minutes of French per week, read only
@@ -1131,6 +1132,7 @@ function chartHours() {
   const ms = (w) => Date.parse(w.start + "T00:00:00Z");
   const all = (w) => w.learn + w.setup;
   const hrs = (min) => (min / 60).toFixed(1);
+  const clock = (min) => [min >= 60 ? `${Math.floor(min / 60)} h` : "", min % 60 ? `${min % 60} min` : ""].filter(Boolean).join(" ");
   const max = Math.max(...weeks.map(all), 1);
   const rows = [];
   for (let i = weeks.length - 1; i >= 0; i--) {
@@ -1142,15 +1144,26 @@ function chartHours() {
       i = j;
       continue;
     }
-    const tip = `${show(ms(w))} to ${show(ms(w) + 6 * DAY)} · ${hrs(w.learn)} h learning${
-      w.setup ? `, ${hrs(w.setup)} h videos and setup` : ""
-    }`;
     const bar = (min, cls) => (min ? `<span class="${cls}" style="width:${((min / max) * 100).toFixed(1)}%"></span>` : "");
-    rows.push(`<div class="hr-row" data-tip="${esc(tip)}">
+    const parts = w.parts || []; // a copy saved before 12-20 has none
+    const open = parts.length > 0 && state.openWeek === w.start;
+    rows.push(`<button class="hr-row" data-week="${esc(w.start)}" aria-expanded="${open}"${parts.length ? "" : " disabled"}>
       <span class="cal-lbl cal-week">${show(ms(w))}</span>
       <span class="hr-bar">${bar(w.learn, "hr-learn")}${bar(w.setup, "hr-setup")}</span>
       <span class="hr-n">${hrs(all(w))} h</span>
-    </div>`);
+      <span class="hr-more" aria-hidden="true">${parts.length ? (open ? "–" : "+") : ""}</span>
+    </button>`);
+    if (open) {
+      rows.push(`<div class="hr-parts">
+        <p class="hr-span">${show(ms(w))} to ${show(ms(w) + 6 * DAY)}</p>
+        ${parts
+          .map(
+            (p) => `<p class="hr-part"><span><span class="hr-key ${p.setup ? "hr-setup" : "hr-learn"}"></span>${esc(p.name)}</span>
+          <span class="hr-n">${clock(p.min)}</span></p>`
+          )
+          .join("")}
+      </div>`);
+    }
   }
   const total = Math.round(weeks.reduce((a, w) => a + all(w), 0) / 60);
   return `<div class="chart-block">
@@ -1158,7 +1171,7 @@ function chartHours() {
       <h2 class="chart-title">Time on French</h2>
       <span class="meta">${total} hours since August</span>
     </div>
-    <p class="chart-note">Week by week, this week first.<br>
+    <p class="chart-note">Week by week, this week first. Tap a week to see what it was made of.<br>
       <span class="hr-lbl"><span class="hr-key hr-learn"></span>Learning</span>
       <span class="hr-lbl"><span class="hr-key hr-setup"></span>Videos and setup</span></p>
     <div class="hours">${rows.join("")}</div>
@@ -1612,7 +1625,7 @@ function reveal() {
 // ---------- events ----------
 
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-go], [data-start], [data-more], [data-practice], [data-reveal], [data-grade], [data-retire], [data-ok], [data-say], [data-mute], [data-group]");
+  const t = e.target.closest("[data-go], [data-start], [data-more], [data-practice], [data-reveal], [data-grade], [data-retire], [data-ok], [data-say], [data-mute], [data-group], [data-week]");
   if (!t) return;
   e.preventDefault();
   if (t.dataset.say !== undefined) return speak(sayable(wordOf(currentId())));
@@ -1626,6 +1639,12 @@ document.addEventListener("click", (e) => {
     const g = t.dataset.group;
     state.openGroups.has(g) ? state.openGroups.delete(g) : state.openGroups.add(g);
     return render();
+  }
+  if (t.dataset.week) {
+    const w = t.dataset.week;
+    state.openWeek = state.openWeek === w ? null : w;
+    render();
+    return document.querySelector(`[data-week="${w}"]`)?.focus({ preventScroll: true });
   }
   if (t.dataset.ok !== undefined) return dismissNotice();
   if (t.dataset.start !== undefined) return startSession();

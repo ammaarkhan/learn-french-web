@@ -92,7 +92,8 @@ ladder, grades, gaps and retiring are specified in `../ladder.md` and not repeat
    the last five weeks, Monday first, above the rung chart (his call, 2026-12-20). The number is the cards answered
    that UTC day, from the session log, replays included; the shade steps at 50 and 150; today is outlined. The
    label counts every day since the first. *Time on French*: hours per week since 2026-08-17, this week first, learning
-   apart from videos and setup; empty weeks in a row share a line. Read from `hours.json` in the data repo, written by
+   apart from videos and setup; empty weeks in a row share a line. Tapping a week opens
+   its breakdown by activity, one week at a time. Read from `hours.json` in the data repo, written by
    `hours.py` there; each browser keeps the last copy. *Last saved*: the last push that landed,
    from any device. *Words unlocked both ways*: words whose first card has reached rung 3, so the
    english-to-french card is in play. *Open gaps*: gap words whose card has not passed twice since, parked words left out because they are never asked (his call, 2026-12-20).
