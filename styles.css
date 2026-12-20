@@ -636,6 +636,7 @@ a:focus-visible {
 @media (max-width: 30rem) {
   .grades { grid-template-columns: repeat(2, 1fr); }
   .page { padding-top: 2.2rem; }
+  .chart-block .chart-head { flex-wrap: wrap; row-gap: 0.15rem; }
   /* A long label drops under the word instead of pushing the page sideways. */
   .row { flex-wrap: wrap; row-gap: 0.3rem; }
   .row-main { flex: 1 1 11rem; min-width: 0; overflow-wrap: anywhere; }
@@ -761,29 +762,43 @@ a:focus-visible {
   .src-row { grid-template-columns: 1fr 3.4rem; grid-template-areas: "name total" "bar bar" "note note"; }
 }
 
-/* activity strip */
+/* activity: a calendar, weeks down, Monday to Sunday across */
 
-.weeks {
+.cal {
   display: grid;
-  grid-template-columns: repeat(56, 1fr);
-  gap: 3px;
-  align-items: end;
-  height: 40px;
+  grid-template-columns: 3.7rem repeat(7, 1fr);
+  gap: 5px;
+  align-items: center;
 }
 
+.cal-lbl {
+  font-family: var(--mono);
+  font-size: 0.88rem;
+  text-align: center;
+  color: var(--ink-soft);
+}
+
+.cal-week { text-align: left; white-space: nowrap; }
+
 .day {
-  height: 100%;
-  border-radius: 2px;
-  background: var(--paper-lift);
-  border: 1px solid var(--rule);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.6rem;
+  border-radius: 6px;
+  font-family: var(--mono);
+  font-size: 0.92rem;
+  color: var(--ink);
   cursor: default;
   transition: filter 140ms ease;
 }
 
-.day:hover { filter: brightness(1.15); }
-.day.today { outline: 1px solid var(--ink); outline-offset: 1px; }
-
-.day.on { border-color: transparent; }
+.day:hover { filter: brightness(1.06); }
+.day.d0 { background: rgba(255, 255, 255, 0.5); box-shadow: inset 0 0 0 1px var(--rule); }
+.day.d1 { background: var(--r1); }
+.day.d2 { background: var(--r2); }
+.day.d3 { background: var(--r5); color: #fff; }
+.day.today { outline: 2px solid var(--ink); outline-offset: 2px; }
 
 /* tooltip */
 

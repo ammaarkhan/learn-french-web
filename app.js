@@ -1074,36 +1074,49 @@ function chartRungs() {
   </div>`;
 }
 
-/* Reps per day for the last 8 weeks. Consistency, without counting a streak at you. */
+/* The last five weeks as a calendar, one square a day, Monday first, with the number of cards
+   written in it (Ammaar, 2026-12-20: the old strip of 56 thin bars was hard to read). Steps are
+   fixed, so one huge day does not wash out the rest. Consistency, without counting a streak. */
+const WEEKS = 5;
+const dayDepth = (n) => (!n ? 0 : n < 50 ? 1 : n < 150 ? 2 : 3);
+
 function chartActivity() {
   const byDay = {};
-  for (const ses of P().sessions) byDay[ses.date] = (byDay[ses.date] || 0) + ses.reps;
+  for (const ses of P().sessions) if (ses.reps) byDay[ses.date] = (byDay[ses.date] || 0) + ses.reps;
 
-  /* Day keys are UTC throughout (iso/todayISO are UTC), so step back in UTC too.
-     Parsing "T00:00:00" as local and re-serialising shifted every cell a day west. */
+  /* Day keys are UTC throughout (iso/todayISO are UTC), so step and label in UTC too. */
+  const DAY = 86400000;
   const todayMs = Date.parse(todayISO() + "T00:00:00Z");
-  const max = Math.max(...Object.values(byDay), 1);
+  const monday = todayMs - ((new Date(todayMs).getUTCDay() + 6) % 7) * DAY;
+  const show = (ms, opts) => new Date(ms).toLocaleDateString("en-GB", { timeZone: "UTC", ...opts });
 
-  let cells = "";
-  for (let i = 55; i >= 0; i--) {
-    const key = iso(new Date(todayMs - i * 86400000));
-    const n = byDay[key] || 0;
-    const step = n ? Math.min(MAX_RUNG, Math.max(1, Math.ceil((n / max) * MAX_RUNG))) : 0;
-    const h = n ? Math.max(18, Math.round((n / max) * 100)) : 12;
-    const style = ` style="height:${h}%${n ? `;background:var(--r${step});border-color:transparent` : ""}"`;
-    cells += `<span class="day${i === 0 ? " today" : ""}"${style} data-tip="${key} · ${n} ${
-      n === 1 ? "card" : "cards"
-    }"></span>`;
+  let cells = `<span></span>` + [..."MTWTFSS"].map((d) => `<span class="cal-lbl">${d}</span>`).join("");
+  for (let w = WEEKS - 1; w >= 0; w--) {
+    const start = monday - w * 7 * DAY;
+    cells += `<span class="cal-lbl cal-week">${show(start, { day: "numeric", month: "short" })}</span>`;
+    for (let d = 0; d < 7; d++) {
+      const ms = start + d * DAY;
+      if (ms > todayMs) {
+        cells += `<span></span>`;
+        continue;
+      }
+      const n = byDay[iso(new Date(ms))] || 0;
+      const tip = `${show(ms, { weekday: "short", day: "numeric", month: "short" })} · ${
+        n ? `${n} ${n === 1 ? "card" : "cards"}` : "no cards"
+      }`;
+      cells += `<span class="day d${dayDepth(n)}${ms === todayMs ? " today" : ""}" data-tip="${tip}">${n || ""}</span>`;
+    }
   }
 
-  const total = Object.values(byDay).reduce((a, b) => a + b, 0);
-  const days = Object.keys(byDay).length;
+  const keys = Object.keys(byDay).sort();
+  const since = keys.length ? ` since ${show(Date.parse(keys[0] + "T00:00:00Z"), { month: "long" })}` : "";
   return `<div class="chart-block">
     <div class="chart-head">
       <h2 class="chart-title">Every day you turned up</h2>
-      <span class="meta">${total} ${total === 1 ? "card" : "cards"} over ${days} ${days === 1 ? "day" : "days"}</span>
+      <span class="meta">${keys.length} ${keys.length === 1 ? "day" : "days"}${since}</span>
     </div>
-    <div class="weeks">${cells}</div>
+    <p class="chart-note">The last five weeks. The number is how many cards you did that day. Darker means more.</p>
+    <div class="cal">${cells}</div>
   </div>`;
 }
 
@@ -1153,8 +1166,8 @@ function viewToday() {
     }</p>
 
     ${chartSources()}
-    ${chartRungs()}
     ${chartActivity()}
+    ${chartRungs()}
 
     <div class="stats">
       <div>
