@@ -643,11 +643,12 @@ function grade(id, g, requeue = false) {
    cannot disagree about it and a later miss reopens the old entries along with the new one. */
 const gapOpen = (g) => !isKnown(g.id) && (card(g.id).streak || 0) < GAP_CLOSES_AT;
 
-/* One row per card: the latest miss, and how many times it has been missed. */
+/* One row per card: the latest miss, and how many times it has been missed. Parked words are left
+   out: they are never asked, so their gaps could never close (his call, 2026-12-20). */
 function openGaps() {
   const rows = new Map();
   for (const g of P().gaps) {
-    if (!gapOpen(g) || !wordOf(g.id)) continue;
+    if (!gapOpen(g) || !wordOf(g.id) || isParked(g.id)) continue;
     const r = rows.get(g.id);
     if (r) r.n += 1;
     else rows.set(g.id, { ...g, fr: wordOf(g.id).fr, en: wordOf(g.id).en, n: 1 }); // today's gloss, not the one stored with the miss

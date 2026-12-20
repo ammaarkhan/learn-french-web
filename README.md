@@ -95,7 +95,7 @@ ladder, grades, gaps and retiring are specified in `../ladder.md` and not repeat
    every answered card by its rung, rung 0 with 1d, retired words last. *Activity*: reps per
    UTC day from the session log, replays included. *Last saved*: the last push that landed,
    from any device. *Words unlocked both ways*: words whose first card has reached rung 3, so the
-   english-to-french card is in play. *Open gaps*: gap words whose card has not passed twice since.
+   english-to-french card is in play. *Open gaps*: gap words whose card has not passed twice since, parked words left out because they are never asked (his call, 2026-12-20).
 
 **"Why does it show N due?"** `python3 ../data/due.py` prints the number the home page should
 show, new words included, by source and rung. A different number on screen means a device holds reviews the repo has not

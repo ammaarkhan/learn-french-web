@@ -5362,8 +5362,8 @@
       "id": "w311",
       "fr": "pause",
       "pos": "n.f.",
-      "en": "pause, break; rest",
-      "note": "",
+      "en": "break, pause",
+      "note": "faire une pause = to take a break",
       "ipa": "/poz/",
       "added": "2026-09-08",
       "ex": {
@@ -5375,7 +5375,8 @@
         ],
         "src": "hand"
       },
-      "src": "duolingo"
+      "src": "duolingo",
+      "en_src": "hand"
     },
     {
       "id": "w312",
@@ -10873,26 +10874,6 @@
       "src": "duolingo"
     },
     {
-      "id": "w596",
-      "fr": "une fois",
-      "pos": "",
-      "en": "once",
-      "note": "",
-      "ipa": "",
-      "added": "2026-09-08",
-      "en_src": "hand",
-      "ex": {
-        "fr": "Je me douche une fois par jour.",
-        "en": "I shower once a day.",
-        "hl": [
-          17,
-          21
-        ],
-        "src": "tatoeba"
-      },
-      "src": "duolingo"
-    },
-    {
       "id": "w597",
       "fr": "la salle de sport",
       "pos": "",
@@ -10936,8 +10917,8 @@
       "id": "w599",
       "fr": "fois",
       "pos": "n.f.",
-      "en": "time",
-      "note": "",
+      "en": "time (as in \"three times\")",
+      "note": "une fois = once, deux fois = twice",
       "ipa": "/fwa/",
       "added": "2026-09-08",
       "ex": {
@@ -10949,7 +10930,8 @@
         ],
         "src": "hand"
       },
-      "src": "duolingo"
+      "src": "duolingo",
+      "en_src": "hand"
     },
     {
       "id": "w600",
@@ -11705,26 +11687,6 @@
         "hl": [
           7,
           15
-        ],
-        "src": "hand"
-      },
-      "src": "duolingo"
-    },
-    {
-      "id": "w639",
-      "fr": "une pause",
-      "pos": "",
-      "en": "break",
-      "note": "faire une pause = to take a break",
-      "ipa": "",
-      "added": "2026-09-08",
-      "en_src": "hand",
-      "ex": {
-        "fr": "Je prends une pause.",
-        "en": "I'm taking a break.",
-        "hl": [
-          10,
-          19
         ],
         "src": "hand"
       },
