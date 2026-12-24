@@ -11221,19 +11221,20 @@
       "rank": 614,
       "fr": "moins",
       "pos": "adv.",
-      "en": "minus; negative",
+      "en": "less; minus",
       "ipa": "/mwɛ̃/",
       "note": "",
       "situation": null,
       "ex": {
-        "fr": "Dix moins deux égale huit.",
-        "en": "Ten minus two equals eight.",
+        "fr": "Je mange moins le soir.",
+        "en": "I eat less in the evening.",
         "hl": [
-          4,
-          9
+          9,
+          14
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 615,
@@ -11258,9 +11259,9 @@
       "rank": 616,
       "fr": "mieux",
       "pos": "adv.",
-      "en": "more, -er",
+      "en": "better",
       "ipa": "/mjø/",
-      "note": "",
+      "note": "goes with a verb: je parle mieux",
       "situation": null,
       "ex": {
         "fr": "Ça va mieux aujourd'hui.",
@@ -11270,7 +11271,8 @@
           11
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 617,
@@ -21374,19 +21376,20 @@
       "rank": 1163,
       "fr": "autant",
       "pos": "adv.",
-      "en": "so much; just as well, might as well/may as well",
+      "en": "as much, as many; so much",
       "ipa": "/otɑ̃/",
       "note": "",
       "situation": null,
       "ex": {
-        "fr": "Ne bois pas autant de bière.",
-        "en": "Don't drink so much beer.",
+        "fr": "Je travaille autant que toi.",
+        "en": "I work as much as you.",
         "hl": [
-          12,
-          18
+          13,
+          19
         ],
-        "src": "tatoeba"
-      }
+        "src": "hand"
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1164,
@@ -21858,19 +21861,20 @@
       "rank": 1189,
       "fr": "meilleur",
       "pos": "adj.",
-      "en": "best",
+      "en": "better; best",
       "ipa": "/mɛjœʁ/",
-      "note": "",
+      "note": "goes with a noun and agrees: meilleure",
       "situation": null,
       "ex": {
-        "fr": "Il est mon meilleur ami.",
-        "en": "He's my best friend.",
+        "fr": "Ce café est meilleur que l'autre.",
+        "en": "This coffee is better than the other one.",
         "hl": [
-          11,
-          19
+          12,
+          20
         ],
-        "src": "tatoeba"
-      }
+        "src": "hand"
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1190,
@@ -24467,19 +24471,20 @@
       "rank": 1329,
       "fr": "pire",
       "pos": "adj.",
-      "en": "the worst",
+      "en": "worse; the worst",
       "ipa": "/piʁ/",
       "note": "",
       "situation": null,
       "ex": {
-        "fr": "Ce restaurant est le pire de la ville.",
-        "en": "This restaurant is the worst in the city.",
+        "fr": "La circulation est pire le soir.",
+        "en": "The traffic is worse in the evening.",
         "hl": [
-          21,
-          25
+          19,
+          23
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 1330,

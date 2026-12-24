@@ -15818,6 +15818,44 @@
         "src": "hand"
       },
       "en_src": "hand"
+    },
+    {
+      "id": "w853",
+      "fr": "en forme",
+      "pos": "loc.",
+      "en": "fit, in good shape",
+      "note": "être en forme",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "J'aime être en forme.",
+        "en": "I like to be fit.",
+        "hl": [
+          12,
+          20
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w854",
+      "fr": "instantané",
+      "pos": "adj.",
+      "en": "instant, immediate",
+      "note": "feminine: instantanée",
+      "ipa": "/ɛ̃stɑ̃tane/",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "Avec internet, tout est instantané.",
+        "en": "With the internet, everything is instant.",
+        "hl": [
+          24,
+          34
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
     }
   ]
 }
