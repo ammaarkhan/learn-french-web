@@ -15476,6 +15476,348 @@
         "src": "hand"
       },
       "en_src": "hand"
+    },
+    {
+      "id": "w835",
+      "fr": "j'étais",
+      "pos": "v.",
+      "en": "I was",
+      "note": "imparfait of être; background or feeling",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "J'étais fatigué après le travail.",
+        "en": "I was tired after work.",
+        "hl": [
+          0,
+          7
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w836",
+      "fr": "j'avais",
+      "pos": "v.",
+      "en": "I had, I used to have",
+      "note": "imparfait of avoir; j'ai eu = I had, one event",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "J'avais un vélo rouge.",
+        "en": "I had a red bike.",
+        "hl": [
+          0,
+          7
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w837",
+      "fr": "je faisais",
+      "pos": "v.",
+      "en": "I used to do",
+      "note": "imparfait of faire",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "Je faisais du sport tous les jours.",
+        "en": "I used to do sport every day.",
+        "hl": [
+          0,
+          10
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w838",
+      "fr": "j'allais",
+      "pos": "v.",
+      "en": "I used to go",
+      "note": "imparfait of aller",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "J'allais à l'école à pied.",
+        "en": "I used to go to school on foot.",
+        "hl": [
+          0,
+          8
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w839",
+      "fr": "j'habitais",
+      "pos": "v.",
+      "en": "I used to live",
+      "note": "imparfait of habiter",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "J'habitais près d'un grand parc.",
+        "en": "I used to live near a big park.",
+        "hl": [
+          0,
+          10
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w840",
+      "fr": "je jouais",
+      "pos": "v.",
+      "en": "I used to play",
+      "note": "imparfait of jouer",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "Je jouais au cricket avec mes amis.",
+        "en": "I used to play cricket with my friends.",
+        "hl": [
+          0,
+          9
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w841",
+      "fr": "je parlais",
+      "pos": "v.",
+      "en": "I used to speak",
+      "note": "imparfait of parler",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "Je parlais anglais à la maison.",
+        "en": "I used to speak English at home.",
+        "hl": [
+          0,
+          10
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w842",
+      "fr": "je regardais",
+      "pos": "v.",
+      "en": "I used to watch",
+      "note": "imparfait of regarder",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "Je regardais la télé le soir.",
+        "en": "I used to watch TV in the evening.",
+        "hl": [
+          0,
+          12
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w843",
+      "fr": "j'aimais",
+      "pos": "v.",
+      "en": "I used to like",
+      "note": "imparfait of aimer",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "J'aimais beaucoup les bonbons.",
+        "en": "I used to like sweets a lot.",
+        "hl": [
+          0,
+          8
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w844",
+      "fr": "je prenais",
+      "pos": "v.",
+      "en": "I used to take",
+      "note": "imparfait of prendre",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "Je prenais le bus tous les matins.",
+        "en": "I used to take the bus every morning.",
+        "hl": [
+          0,
+          10
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w845",
+      "fr": "je buvais",
+      "pos": "v.",
+      "en": "I used to drink",
+      "note": "imparfait of boire",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "Je buvais du lait le matin.",
+        "en": "I used to drink milk in the morning.",
+        "hl": [
+          0,
+          9
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w846",
+      "fr": "je lisais",
+      "pos": "v.",
+      "en": "I used to read",
+      "note": "imparfait of lire",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "Je lisais un livre chaque semaine.",
+        "en": "I used to read a book every week.",
+        "hl": [
+          0,
+          9
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w847",
+      "fr": "je finissais",
+      "pos": "v.",
+      "en": "I used to finish",
+      "note": "imparfait of finir",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "Je finissais les cours à midi.",
+        "en": "I used to finish classes at noon.",
+        "hl": [
+          0,
+          12
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w848",
+      "fr": "j'écrivais",
+      "pos": "v.",
+      "en": "I used to write",
+      "note": "imparfait of écrire",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "J'écrivais des lettres à ma grand-mère.",
+        "en": "I used to write letters to my grandmother.",
+        "hl": [
+          0,
+          10
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w849",
+      "fr": "je voulais",
+      "pos": "v.",
+      "en": "I wanted",
+      "note": "imparfait of vouloir",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "Je voulais un chien.",
+        "en": "I wanted a dog.",
+        "hl": [
+          0,
+          10
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w850",
+      "fr": "il y avait",
+      "pos": "v.",
+      "en": "there was, there were",
+      "note": "imparfait of il y a",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "Il y avait beaucoup de monde.",
+        "en": "There were a lot of people.",
+        "hl": [
+          0,
+          10
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w851",
+      "fr": "un jour",
+      "pos": "loc.",
+      "en": "one day",
+      "note": "starts an event: passé composé",
+      "ipa": "/ʒuʁ/",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "Un jour, j'ai trouvé un chat.",
+        "en": "One day, I found a cat.",
+        "hl": [
+          0,
+          7
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w852",
+      "fr": "ce jour-là",
+      "pos": "loc.",
+      "en": "that day",
+      "note": "points to one day in the past",
+      "ipa": "",
+      "added": "2026-12-24",
+      "ex": {
+        "fr": "Ce jour-là, il a plu.",
+        "en": "That day, it rained.",
+        "hl": [
+          0,
+          10
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
     }
   ]
 }

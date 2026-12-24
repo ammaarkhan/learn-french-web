@@ -574,3 +574,46 @@ sécurité
 bruit
 ascenseur
 parapluie
+
+# L11 · Souvenirs
+# The imparfait: 15 verbs in the je form, the signal words, childhood, plus the words from his text
+j'étais
+j'avais
+je faisais
+j'allais
+j'habitais
+je jouais
+je parlais
+je regardais
+j'aimais
+je prenais
+je buvais
+je lisais
+je finissais
+j'écrivais
+je voulais
+c'était
+il y avait
+un jour
+ce jour-là
+tous les jours
+autrefois
+soudain
+souvent
+hier
+avant
+d'habitude
+enfance
+souvenir
+quartier
+immeuble
+lycée
+école
+timide
+heureux
+curieux
+content
+peur
+trouver
+pleurer
+mur
