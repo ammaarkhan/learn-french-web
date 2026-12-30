@@ -41425,7 +41425,7 @@
       "rank": 2244,
       "fr": "cependant",
       "pos": "adv.",
-      "en": "meanwhile; however, nevertheless, yet, notwithstanding",
+      "en": "however",
       "ipa": "/səpɑ̃dɑ̃/",
       "note": "",
       "situation": null,
@@ -41437,7 +41437,8 @@
           24
         ],
         "src": "hand"
-      }
+      },
+      "en_src": "hand"
     },
     {
       "rank": 2245,
