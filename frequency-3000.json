@@ -14876,19 +14876,20 @@
       "rank": 811,
       "fr": "discuter",
       "pos": "v.",
-      "en": "to argue, to debate; to discuss",
+      "en": "to chat, to discuss; to argue",
       "ipa": "/diskyte/",
       "note": "",
       "situation": null,
       "ex": {
-        "fr": "Pas le temps de discuter.",
-        "en": "There's no time to argue.",
+        "fr": "Ils aiment discuter après le dîner.",
+        "en": "They like to chat after dinner.",
         "hl": [
-          16,
-          24
+          11,
+          19
         ],
-        "src": "tatoeba"
-      }
+        "src": "hand"
+      },
+      "en_src": "hand"
     },
     {
       "rank": 812,
