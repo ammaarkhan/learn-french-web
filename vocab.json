@@ -15856,6 +15856,272 @@
         "src": "hand"
       },
       "en_src": "hand"
+    },
+    {
+      "id": "w855",
+      "fr": "la démarche",
+      "pos": "n.f.",
+      "en": "official step, process",
+      "note": "les démarches = the paperwork",
+      "ipa": "/demaʁʃ/",
+      "added": "2026-12-30",
+      "ex": {
+        "fr": "La démarche est simple et rapide.",
+        "en": "The process is simple and quick.",
+        "hl": [
+          3,
+          11
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w856",
+      "fr": "le bail",
+      "pos": "n.m.",
+      "en": "lease",
+      "note": "plural: les baux",
+      "ipa": "/baj/",
+      "added": "2026-12-30",
+      "ex": {
+        "fr": "Nous signons le bail demain.",
+        "en": "We are signing the lease tomorrow.",
+        "hl": [
+          16,
+          20
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w857",
+      "fr": "le forfait",
+      "pos": "n.m.",
+      "en": "phone plan",
+      "note": "also a set-price package, like a ski pass",
+      "ipa": "/fɔʁfɛ/",
+      "added": "2026-12-30",
+      "ex": {
+        "fr": "J'ai un forfait à trente dollars.",
+        "en": "I have a thirty-dollar phone plan.",
+        "hl": [
+          8,
+          15
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w858",
+      "fr": "le virement",
+      "pos": "n.m.",
+      "en": "bank transfer",
+      "note": "faire un virement = to make a transfer",
+      "ipa": "/viʁəmɑ̃/",
+      "added": "2026-12-30",
+      "ex": {
+        "fr": "Je fais un virement à ma mère.",
+        "en": "I am making a bank transfer to my mother.",
+        "hl": [
+          11,
+          19
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w859",
+      "fr": "le formulaire",
+      "pos": "n.m.",
+      "en": "form (to fill in)",
+      "note": "remplir un formulaire = to fill in a form",
+      "ipa": "/fɔʁmylɛʁ/",
+      "added": "2026-12-30",
+      "ex": {
+        "fr": "Je dois remplir un formulaire.",
+        "en": "I have to fill in a form.",
+        "hl": [
+          19,
+          29
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w860",
+      "fr": "la facture",
+      "pos": "n.f.",
+      "en": "bill, invoice",
+      "note": "in a restaurant: l'addition",
+      "ipa": "/faktyʁ/",
+      "added": "2026-12-30",
+      "ex": {
+        "fr": "Je paie la facture de téléphone.",
+        "en": "I am paying the phone bill.",
+        "hl": [
+          11,
+          18
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w861",
+      "fr": "les frais bancaires",
+      "pos": "n.m.pl.",
+      "en": "bank fees",
+      "note": "les frais = fees, always plural",
+      "ipa": "",
+      "added": "2026-12-30",
+      "ex": {
+        "fr": "Les frais bancaires sont trop chers.",
+        "en": "The bank fees are too expensive.",
+        "hl": [
+          4,
+          19
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w862",
+      "fr": "le compte bancaire",
+      "pos": "n.m.",
+      "en": "bank account",
+      "note": "ouvrir un compte = to open an account",
+      "ipa": "",
+      "added": "2026-12-30",
+      "ex": {
+        "fr": "Je veux ouvrir un compte bancaire.",
+        "en": "I want to open a bank account.",
+        "hl": [
+          18,
+          33
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w863",
+      "fr": "la pièce d'identité",
+      "pos": "n.f.",
+      "en": "ID, identity document",
+      "note": "",
+      "ipa": "",
+      "added": "2026-12-30",
+      "ex": {
+        "fr": "Vous avez une pièce d'identité ?",
+        "en": "Do you have ID?",
+        "hl": [
+          14,
+          30
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w864",
+      "fr": "le justificatif de domicile",
+      "pos": "n.m.",
+      "en": "proof of address",
+      "note": "a lease or a bill works",
+      "ipa": "",
+      "added": "2026-12-30",
+      "ex": {
+        "fr": "J'ai un justificatif de domicile.",
+        "en": "I have proof of address.",
+        "hl": [
+          8,
+          32
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w865",
+      "fr": "résilier",
+      "pos": "v.",
+      "en": "to cancel (a contract)",
+      "note": "",
+      "ipa": "/ʁezilje/",
+      "added": "2026-12-30",
+      "ex": {
+        "fr": "Je veux résilier mon contrat.",
+        "en": "I want to cancel my contract.",
+        "hl": [
+          8,
+          16
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w866",
+      "fr": "illimité",
+      "pos": "adj.",
+      "en": "unlimited",
+      "note": "feminine: illimitée",
+      "ipa": "/ilimite/",
+      "added": "2026-12-30",
+      "ex": {
+        "fr": "Mon forfait est illimité.",
+        "en": "My phone plan is unlimited.",
+        "hl": [
+          16,
+          24
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w867",
+      "fr": "pourriez-vous",
+      "pos": "loc.",
+      "en": "could you (polite)",
+      "note": "+ infinitive",
+      "ipa": "",
+      "added": "2026-12-30",
+      "ex": {
+        "fr": "Pourriez-vous répéter, s'il vous plaît ?",
+        "en": "Could you repeat, please?",
+        "hl": [
+          0,
+          13
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
+    },
+    {
+      "id": "w868",
+      "fr": "j'aimerais",
+      "pos": "loc.",
+      "en": "I would like (from the verb to like)",
+      "note": "+ infinitive. Same use as je voudrais",
+      "ipa": "",
+      "added": "2026-12-30",
+      "ex": {
+        "fr": "J'aimerais visiter l'appartement.",
+        "en": "I would like to visit the flat.",
+        "hl": [
+          0,
+          10
+        ],
+        "src": "hand"
+      },
+      "en_src": "hand"
     }
   ]
 }
